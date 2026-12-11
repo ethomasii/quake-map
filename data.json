@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T06:11:34.825752+00:00",
+  "generated_at": "2026-12-11T08:01:14.271579+00:00",
   "points": [
     {
       "title": "M 6.4 - Fiji region",
@@ -342,6 +342,15 @@
       "lat": -59.6402,
       "lon": -23.9314,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - 16 km ESE of Shi Yomi, India",
+      "subtitle": "16 km ESE of Shi Yomi, India",
+      "body": "Mag: 4.8; Time Utc: 2026-12-11 05:46 UTC; Depth Km: 10",
+      "lat": 28.4659,
+      "lon": 94.5294,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
       "color": "#f97316"
     },
     {
@@ -930,15 +939,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 7 km ESE of Mazo Cruz, Peru",
-      "subtitle": "7 km ESE of Mazo Cruz, Peru",
-      "body": "Mag: 4.4; Time Utc: 2026-12-04 06:34 UTC; Depth Km: 209.67",
-      "lat": -16.7595,
-      "lon": -69.6496,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - 69 km SSE of Shikotan, Russia",
       "subtitle": "69 km SSE of Shikotan, Russia",
       "body": "Mag: 4.3; Time Utc: 2026-12-11 02:03 UTC; Depth Km: 69.74",
@@ -1083,6 +1083,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.2 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 4.2; Time Utc: 2026-12-11 03:15 UTC; Depth Km: 5",
+      "lat": 51.886,
+      "lon": 177.422,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylqbik",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.2 - 26 km S of Marand, Iran",
       "subtitle": "26 km S of Marand, Iran",
       "body": "Mag: 4.2; Time Utc: 2026-12-11 00:49 UTC; Depth Km: 10",
@@ -1215,6 +1224,15 @@
       "lat": 38.4525,
       "lon": -116.5107,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927872",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.1 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 4.1; Time Utc: 2026-12-11 05:42 UTC; Depth Km: 11.8",
+      "lat": 51.694,
+      "lon": 177.162,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yluyhr",
       "color": "#f97316"
     },
     {
@@ -1449,6 +1467,15 @@
       "lat": 36.02967,
       "lon": -117.77433,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588184",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.7 - 235 km WSW of Adak, Alaska",
+      "subtitle": "235 km WSW of Adak, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-10 22:53 UTC; Depth Km: 3.5",
+      "lat": 51.481,
+      "lon": -179.98,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhhxq",
       "color": "#eab308"
     },
     {
@@ -1848,15 +1875,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-04 07:26 UTC; Depth Km: 9.3",
-      "lat": 51.654,
-      "lon": 177.196,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzaguu",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 53 km ESE of Punta Cana, Dominican Republic",
       "subtitle": "53 km ESE of Punta Cana, Dominican Republic",
       "body": "Mag: 3.38; Time Utc: 2026-12-08 06:51 UTC; Depth Km: 96.79",
@@ -2046,15 +2064,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 296 km ESE of Attu Station, Alaska",
-      "subtitle": "296 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-04 07:04 UTC; Depth Km: 4.2",
-      "lat": 51.513,
-      "lon": 176.94,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyznzv",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 62 km N of Charlotte Amalie, U.S. Virgin Islands",
       "subtitle": "62 km N of Charlotte Amalie, U.S. Virgin Islands",
       "body": "Mag: 3.29; Time Utc: 2026-12-09 15:39 UTC; Depth Km: 20.45",
@@ -2127,11 +2136,11 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 7 km NNW of Chase, Alaska",
-      "subtitle": "7 km NNW of Chase, Alaska",
+      "title": "M 3.2 - 8 km NNW of Chase, Alaska",
+      "subtitle": "8 km NNW of Chase, Alaska",
       "body": "Mag: 3.2; Time Utc: 2026-12-10 16:47 UTC; Depth Km: 68.2",
-      "lat": 62.509,
-      "lon": -150.176,
+      "lat": 62.514,
+      "lon": -150.179,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykvcln",
       "color": "#eab308"
     },
@@ -2367,15 +2376,6 @@
       "lat": 33.84,
       "lon": -118.49867,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585784",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 59 km N of Tierras Nuevas Poniente, Puerto Rico",
-      "subtitle": "59 km N of Tierras Nuevas Poniente, Puerto Rico",
-      "body": "Mag: 3.15; Time Utc: 2026-12-04 06:28 UTC; Depth Km: 23.51",
-      "lat": 19.0021666666667,
-      "lon": -66.4548333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540778",
       "color": "#eab308"
     },
     {
@@ -2811,15 +2811,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 140 km S of Unalaska, Alaska",
-      "subtitle": "140 km S of Unalaska, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-04 07:14 UTC; Depth Km: 14.9",
-      "lat": 52.615,
-      "lon": -166.585,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyzwht",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 22 km NNE of Vieques, Puerto Rico",
       "subtitle": "22 km NNE of Vieques, Puerto Rico",
       "body": "Mag: 2.99; Time Utc: 2026-12-04 22:42 UTC; Depth Km: 79.36",
@@ -3234,6 +3225,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 1 km WNW of Cabo Rojo, Puerto Rico",
+      "subtitle": "1 km WNW of Cabo Rojo, Puerto Rico",
+      "body": "Mag: 2.72; Time Utc: 2026-12-11 06:49 UTC; Depth Km: 7.69",
+      "lat": 18.091,
+      "lon": -67.164,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541353",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 17 km NW of Parkfield, CA",
       "subtitle": "17 km NW of Parkfield, CA",
       "body": "Mag: 2.71; Time Utc: 2026-12-11 03:09 UTC; Depth Km: 4.16",
@@ -3540,6 +3540,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 9 km NNW of Minto, Alaska",
+      "subtitle": "9 km NNW of Minto, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-11 06:40 UTC; Depth Km: 9.9",
+      "lat": 65.235,
+      "lon": -149.416,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylwwnd",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 104 km SSE of False Pass, Alaska",
       "subtitle": "104 km SSE of False Pass, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-10 04:07 UTC; Depth Km: 0.8",
@@ -3834,6 +3843,24 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 50 km W of Happy Valley, Alaska",
+      "subtitle": "50 km W of Happy Valley, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-11 07:46 UTC; Depth Km: 93.4",
+      "lat": 60.006,
+      "lon": -152.623,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylzcgf",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 76 km ENE of Lime Village, Alaska",
+      "subtitle": "76 km ENE of Lime Village, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-11 07:02 UTC; Depth Km: 5",
+      "lat": 61.727,
+      "lon": -154.214,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylxpyt",
       "color": "#22c55e"
     },
     {
