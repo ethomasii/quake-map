@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T13:01:22.498753+00:00",
+  "generated_at": "2026-12-11T14:01:19.586974+00:00",
   "points": [
     {
       "title": "M 6.4 - Fiji region",
@@ -84,6 +84,15 @@
       "color": "#dc2626"
     },
     {
+      "title": "M 5.1 - 238 km W of Adak, Alaska",
+      "subtitle": "238 km W of Adak, Alaska",
+      "body": "Mag: 5.1; Time Utc: 2026-12-11 13:20 UTC; Depth Km: 10",
+      "lat": 51.6345,
+      "lon": 179.9356,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+      "color": "#dc2626"
+    },
+    {
       "title": "M 5.1 - Pulau Pulau Tanimbar, Indonesia",
       "subtitle": "Pulau Pulau Tanimbar, Indonesia",
       "body": "Mag: 5.1; Time Utc: 2026-12-10 16:22 UTC; Depth Km: 10",
@@ -126,6 +135,15 @@
       "lat": 51.4854,
       "lon": 176.4513,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.0 - 77 km ENE of Mutsu, Japan",
+      "subtitle": "77 km ENE of Mutsu, Japan",
+      "body": "Mag: 5; Time Utc: 2026-12-11 12:58 UTC; Depth Km: 88.95",
+      "lat": 41.6642,
+      "lon": 141.998,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
       "color": "#dc2626"
     },
     {
@@ -1497,15 +1515,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 230 km ESE of Attu Station, Alaska",
-      "subtitle": "230 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-04 13:38 UTC; Depth Km: 35",
-      "lat": 51.8984,
-      "lon": 176.1945,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufyd",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
       "subtitle": "9 km WSW of Hermosa Beach, CA",
       "body": "Mag: 3.65; Time Utc: 2026-12-07 22:58 UTC; Depth Km: 11.16",
@@ -1539,15 +1548,6 @@
       "lat": 51.672,
       "lon": 176.874,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygnenk",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 270 km ESE of Attu Station, Alaska",
-      "subtitle": "270 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-04 13:13 UTC; Depth Km: 10",
-      "lat": 51.5718,
-      "lon": 176.5526,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufrh",
       "color": "#eab308"
     },
     {
@@ -2268,15 +2268,6 @@
       "lat": 51.8888,
       "lon": -177.1736,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufrj",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 35 km W of Adak, Alaska",
-      "subtitle": "35 km W of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-04 13:46 UTC; Depth Km: 5",
-      "lat": 51.908,
-      "lon": -177.1403,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufrb",
       "color": "#eab308"
     },
     {
@@ -3081,15 +3072,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 233 km W of Adak, Alaska",
-      "subtitle": "233 km W of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-04 13:00 UTC; Depth Km: 11.2",
-      "lat": 51.518,
-      "lon": -179.966,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzlkih",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 18 km SW of Toms Place, CA",
       "subtitle": "18 km SW of Toms Place, CA",
       "body": "Mag: 2.77; Time Utc: 2026-12-06 09:52 UTC; Depth Km: 3.22",
@@ -3375,15 +3357,6 @@
       "lat": 52.067,
       "lon": -168.996,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzpbvr",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 72 km SSE of Adak, Alaska",
-      "subtitle": "72 km SSE of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-04 13:55 UTC; Depth Km: 15.2",
-      "lat": 51.287,
-      "lon": -176.187,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xznfuo",
       "color": "#22c55e"
     },
     {
