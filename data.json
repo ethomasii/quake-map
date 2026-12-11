@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T10:01:31.211793+00:00",
+  "generated_at": "2026-12-11T11:01:26.557705+00:00",
   "points": [
     {
       "title": "M 6.4 - Fiji region",
@@ -1542,15 +1542,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 278 km ESE of Attu Station, Alaska",
-      "subtitle": "278 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-04 10:38 UTC; Depth Km: 11.2",
-      "lat": 51.755,
-      "lon": 176.856,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgqwx",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
       "subtitle": "9 km WSW of Hermosa Beach, CA",
       "body": "Mag: 3.65; Time Utc: 2026-12-07 22:58 UTC; Depth Km: 11.16",
@@ -1593,15 +1584,6 @@
       "lat": 51.5718,
       "lon": 176.5526,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufrh",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 279 km ESE of Attu Station, Alaska",
-      "subtitle": "279 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-04 10:20 UTC; Depth Km: 8.3",
-      "lat": 51.939,
-      "lon": 177.017,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgbyh",
       "color": "#eab308"
     },
     {
@@ -2784,15 +2766,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 7 km WNW of Port Clarence, Alaska",
-      "subtitle": "7 km WNW of Port Clarence, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-04 10:54 UTC; Depth Km: 1.2",
-      "lat": 65.277,
-      "lon": -167.0,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzhfez",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 22 km NNE of Vieques, Puerto Rico",
       "subtitle": "22 km NNE of Vieques, Puerto Rico",
       "body": "Mag: 2.99; Time Utc: 2026-12-04 22:42 UTC; Depth Km: 79.36",
@@ -3180,15 +3153,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 129 km SE of Nikolski, Alaska",
-      "subtitle": "129 km SE of Nikolski, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-04 10:03 UTC; Depth Km: 6",
-      "lat": 52.056,
-      "lon": -167.617,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfmwu",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 18 km SW of Toms Place, CA",
       "subtitle": "18 km SW of Toms Place, CA",
       "body": "Mag: 2.77; Time Utc: 2026-12-06 09:52 UTC; Depth Km: 3.22",
@@ -3222,6 +3186,15 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 7 km NNW of Minto, Alaska",
+      "subtitle": "7 km NNW of Minto, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-11 10:08 UTC; Depth Km: 7.7",
+      "lat": 65.21,
+      "lon": -149.413,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymduyo",
       "color": "#22c55e"
     },
     {
@@ -3465,15 +3438,6 @@
       "lat": 51.287,
       "lon": -176.187,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xznfuo",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 61 km SSW of Nikolski, Alaska",
-      "subtitle": "61 km SSW of Nikolski, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-04 10:15 UTC; Depth Km: 23.7",
-      "lat": 52.462,
-      "lon": -169.317,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfxfy",
       "color": "#22c55e"
     },
     {
@@ -3744,15 +3708,6 @@
       "lat": 52.605,
       "lon": -166.516,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzjdhd",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 143 km S of Unalaska, Alaska",
-      "subtitle": "143 km S of Unalaska, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-04 10:09 UTC; Depth Km: 1.9",
-      "lat": 52.585,
-      "lon": -166.503,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzfrqs",
       "color": "#22c55e"
     },
     {
@@ -4131,24 +4086,6 @@
       "lat": 54.0678,
       "lon": -162.6635,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy2",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 76 km SE of Akutan, Alaska",
-      "subtitle": "76 km SE of Akutan, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-04 10:45 UTC; Depth Km: 25.3",
-      "lat": 53.641,
-      "lon": -164.966,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgwvz",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 134 km S of Unalaska, Alaska",
-      "subtitle": "134 km S of Unalaska, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-04 10:24 UTC; Depth Km: 11.3",
-      "lat": 52.667,
-      "lon": -166.45,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgfec",
       "color": "#22c55e"
     },
     {
