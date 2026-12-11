@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T11:01:26.557705+00:00",
+  "generated_at": "2026-12-11T12:01:19.534224+00:00",
   "points": [
     {
       "title": "M 6.4 - Fiji region",
@@ -135,15 +135,6 @@
       "lat": 51.4854,
       "lon": 176.4513,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.1 - west of Macquarie Island",
-      "subtitle": "west of Macquarie Island",
-      "body": "Mag: 5.1; Time Utc: 2026-12-04 11:07 UTC; Depth Km: 10",
-      "lat": -54.2123,
-      "lon": 144.0112,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
       "color": "#dc2626"
     },
     {
@@ -867,6 +858,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 288 km WNW of Houma, Tonga",
+      "subtitle": "288 km WNW of Houma, Tonga",
+      "body": "Mag: 4.4; Time Utc: 2026-12-11 09:04 UTC; Depth Km: 539.61",
+      "lat": -20.3282,
+      "lon": -177.9251,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5kn",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - 6 km NE of Poblado 10, Mexico",
       "subtitle": "6 km NE of Poblado 10, Mexico",
       "body": "Mag: 4.4; Time Utc: 2026-12-11 07:13 UTC; Depth Km: 155.96",
@@ -1332,24 +1332,6 @@
       "lat": 51.4785,
       "lon": 179.9484,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy0",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 296 km ESE of Attu Station, Alaska",
-      "subtitle": "296 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-04 11:22 UTC; Depth Km: 10",
-      "lat": 51.6853,
-      "lon": 177.0889,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufrc",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 291 km ESE of Attu Station, Alaska",
-      "subtitle": "291 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-04 11:14 UTC; Depth Km: 10",
-      "lat": 52.1376,
-      "lon": 177.3253,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufra",
       "color": "#f97316"
     },
     {
@@ -2325,15 +2307,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-04 11:02 UTC; Depth Km: 10.3",
-      "lat": 51.733,
-      "lon": 177.374,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzhmdb",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
       "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
       "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
@@ -2757,15 +2730,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 87 km SE of Akutan, Alaska",
-      "subtitle": "87 km SE of Akutan, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-04 11:22 UTC; Depth Km: 10",
-      "lat": 53.689,
-      "lon": -164.6718,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uftx",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 22 km NNE of Vieques, Puerto Rico",
       "subtitle": "22 km NNE of Vieques, Puerto Rico",
       "body": "Mag: 2.99; Time Utc: 2026-12-04 22:42 UTC; Depth Km: 79.36",
@@ -3186,6 +3150,15 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 8 km NNW of Minto, Alaska",
+      "subtitle": "8 km NNW of Minto, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-11 11:54 UTC; Depth Km: 10.6",
+      "lat": 65.22,
+      "lon": -149.399,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymhisw",
       "color": "#22c55e"
     },
     {
@@ -3699,15 +3672,6 @@
       "lat": 52.549,
       "lon": -166.507,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzjtgo",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 141 km S of Unalaska, Alaska",
-      "subtitle": "141 km S of Unalaska, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-04 11:53 UTC; Depth Km: 3",
-      "lat": 52.605,
-      "lon": -166.516,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzjdhd",
       "color": "#22c55e"
     },
     {
