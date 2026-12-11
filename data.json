@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T08:01:14.271579+00:00",
+  "generated_at": "2026-12-11T09:01:35.643475+00:00",
   "points": [
     {
       "title": "M 6.4 - Fiji region",
@@ -1533,15 +1533,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 21 km NNE of Miches, Dominican Republic",
-      "subtitle": "21 km NNE of Miches, Dominican Republic",
-      "body": "Mag: 3.67; Time Utc: 2026-12-04 08:10 UTC; Depth Km: 39",
-      "lat": 19.1483,
-      "lon": -68.9436,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026338000",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
       "subtitle": "9 km WSW of Hermosa Beach, CA",
       "body": "Mag: 3.65; Time Utc: 2026-12-07 22:58 UTC; Depth Km: 11.16",
@@ -1719,15 +1710,6 @@
       "lat": 51.6216,
       "lon": -174.7138,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufyj",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-04 08:59 UTC; Depth Km: 5.8",
-      "lat": 51.945,
-      "lon": 177.076,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzdjis",
       "color": "#eab308"
     },
     {
@@ -2583,15 +2565,6 @@
       "lat": 50.821,
       "lon": -177.085,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzeudc",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 122 km SSE of Old Harbor, Alaska",
-      "subtitle": "122 km SSE of Old Harbor, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-04 08:23 UTC; Depth Km: 6.7",
-      "lat": 56.26,
-      "lon": -152.259,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzcejn",
       "color": "#eab308"
     },
     {
@@ -4176,15 +4149,6 @@
       "lat": 52.667,
       "lon": -166.45,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzgfec",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 80 km S of Port Graham, Alaska",
-      "subtitle": "80 km S of Port Graham, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-04 08:06 UTC; Depth Km: 35.9",
-      "lat": 58.63,
-      "lon": -151.931,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzbpfu",
       "color": "#22c55e"
     },
     {
