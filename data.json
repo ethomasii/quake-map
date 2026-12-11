@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T12:01:19.534224+00:00",
+  "generated_at": "2026-12-11T13:01:22.498753+00:00",
   "points": [
     {
       "title": "M 6.4 - Fiji region",
@@ -54,15 +54,6 @@
       "lat": 3.8238,
       "lon": 122.9091,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.3 - 113 km WNW of Lata, Solomon Islands",
-      "subtitle": "113 km WNW of Lata, Solomon Islands",
-      "body": "Mag: 5.3; Time Utc: 2026-12-04 12:47 UTC; Depth Km: 10",
-      "lat": -10.5212,
-      "lon": 164.7775,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
       "color": "#dc2626"
     },
     {
@@ -1362,15 +1353,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.0 - 108 km SSW of Adak, Alaska",
-      "subtitle": "108 km SSW of Adak, Alaska",
-      "body": "Mag: 4; Time Utc: 2026-12-04 12:25 UTC; Depth Km: 10",
-      "lat": 50.9599,
-      "lon": -177.1683,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufrf",
-      "color": "#f97316"
-    },
-    {
       "title": "M 3.9 - 126 km S of Unalaska, Alaska",
       "subtitle": "126 km S of Unalaska, Alaska",
       "body": "Mag: 3.9; Time Utc: 2026-12-05 01:51 UTC; Depth Km: 22.1",
@@ -2016,15 +1998,6 @@
       "lat": 56.287,
       "lon": -149.3565,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufrw",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-04 12:28 UTC; Depth Km: 1.9",
-      "lat": 51.479,
-      "lon": 176.97,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzkiit",
       "color": "#eab308"
     },
     {
@@ -3666,15 +3639,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 147 km S of Unalaska, Alaska",
-      "subtitle": "147 km S of Unalaska, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-04 12:10 UTC; Depth Km: 2",
-      "lat": 52.549,
-      "lon": -166.507,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzjtgo",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 6 km E of Calumet, Oklahoma",
       "subtitle": "6 km E of Calumet, Oklahoma",
       "body": "Mag: 2.58; Time Utc: 2026-12-05 00:27 UTC; Depth Km: 6.41",
@@ -3717,6 +3681,15 @@
       "lat": 17.8775,
       "lon": -66.41,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541193",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 8 km NW of Pinnacles, CA",
+      "subtitle": "8 km NW of Pinnacles, CA",
+      "body": "Mag: 2.51; Time Utc: 2026-12-11 12:47 UTC; Depth Km: 7.39",
+      "lat": 36.5828323364258,
+      "lon": -121.212997436523,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
       "color": "#22c55e"
     },
     {
@@ -4041,15 +4014,6 @@
       "lat": 52.652,
       "lon": -166.446,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xzoeed",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 100 km SSE of False Pass, Alaska",
-      "subtitle": "100 km SSE of False Pass, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-04 12:37 UTC; Depth Km: 5.46",
-      "lat": 54.0678,
-      "lon": -162.6635,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy2",
       "color": "#22c55e"
     },
     {
