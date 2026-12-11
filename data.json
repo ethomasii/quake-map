@@ -1,16 +1,7 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T22:01:18.560753+00:00",
+  "generated_at": "2026-12-11T23:01:16.818165+00:00",
   "points": [
-    {
-      "title": "M 6.4 - Fiji region",
-      "subtitle": "Fiji region",
-      "body": "Mag: 6.4; Time Utc: 2026-12-04 22:15 UTC; Depth Km: 571",
-      "lat": -21.8333,
-      "lon": -179.6413,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
-      "color": "#7f1d1d"
-    },
     {
       "title": "M 6.1 - southern East Pacific Rise",
       "subtitle": "southern East Pacific Rise",
@@ -1263,12 +1254,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.1 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-11 19:44 UTC; Depth Km: 8.2",
-      "lat": 51.459,
-      "lon": 176.985,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxavi",
+      "title": "M 4.1 - 289 km ESE of Attu Station, Alaska",
+      "subtitle": "289 km ESE of Attu Station, Alaska",
+      "body": "Mag: 4.1; Time Utc: 2026-12-11 19:44 UTC; Depth Km: 52.38",
+      "lat": 51.642,
+      "lon": 176.9357,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pp",
       "color": "#f97316"
     },
     {
@@ -1395,6 +1386,15 @@
       "lat": 52.743,
       "lon": -166.653,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yalcqa",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.9 - 0 km S of La Romana, Dominican Republic",
+      "subtitle": "0 km S of La Romana, Dominican Republic",
+      "body": "Mag: 3.85; Time Utc: 2026-12-11 00:35 UTC; Depth Km: 92",
+      "lat": 18.4195,
+      "lon": -68.9716,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345002",
       "color": "#eab308"
     },
     {
@@ -2253,15 +2253,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-04 22:06 UTC; Depth Km: 6.2",
-      "lat": 51.503,
-      "lon": -179.977,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yadpth",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
       "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
       "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
@@ -2665,15 +2656,6 @@
       "lon": 179.4851,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy9",
       "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 22 km NNE of Vieques, Puerto Rico",
-      "subtitle": "22 km NNE of Vieques, Puerto Rico",
-      "body": "Mag: 2.99; Time Utc: 2026-12-04 22:42 UTC; Depth Km: 79.36",
-      "lat": 18.6205,
-      "lon": -65.7601666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540818",
-      "color": "#22c55e"
     },
     {
       "title": "M 3.0 - 8 km WSW of Manhattan Beach, CA",
@@ -3393,6 +3375,24 @@
       "lat": 18.0896666666667,
       "lon": -67.1613333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541248",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 13 km NW of Puerto Real, Puerto Rico",
+      "subtitle": "13 km NW of Puerto Real, Puerto Rico",
+      "body": "Mag: 2.65; Time Utc: 2026-12-11 21:53 UTC; Depth Km: 61.78",
+      "lat": 18.1501666666667,
+      "lon": -67.2841666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 60 km S of Glacier View, Alaska",
+      "subtitle": "60 km S of Glacier View, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-11 22:41 UTC; Depth Km: 24.2",
+      "lat": 61.27,
+      "lon": -147.54,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncxwu",
       "color": "#22c55e"
     },
     {
