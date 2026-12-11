@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T21:01:24.130899+00:00",
+  "generated_at": "2026-12-11T22:01:18.560753+00:00",
   "points": [
     {
       "title": "M 6.4 - Fiji region",
@@ -873,15 +873,6 @@
       "lat": 49.9926,
       "lon": 155.9043,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 28 km S of Pandeglang, Indonesia",
-      "subtitle": "28 km S of Pandeglang, Indonesia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-04 21:37 UTC; Depth Km: 67.34",
-      "lat": -6.5642,
-      "lon": 106.0604,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb",
       "color": "#f97316"
     },
     {
@@ -2172,6 +2163,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 156 km SSE of Nikolski, Alaska",
+      "subtitle": "156 km SSE of Nikolski, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-06 23:31 UTC; Depth Km: 16.9",
+      "lat": 51.642,
+      "lon": -167.963,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydymrh",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 234 km WSW of Adak, Alaska",
       "subtitle": "234 km WSW of Adak, Alaska",
       "body": "Mag: 3.2; Time Utc: 2026-12-06 20:19 UTC; Depth Km: 8.1",
@@ -3000,6 +3000,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 114 km ESE of Akutan, Alaska",
+      "subtitle": "114 km ESE of Akutan, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-06 22:56 UTC; Depth Km: 14.3",
+      "lat": 53.666,
+      "lon": -164.22,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydxhyv",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 54 km SSE of Denali National Park, Alaska",
       "subtitle": "54 km SSE of Denali National Park, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-06 10:55 UTC; Depth Km: 133.8",
@@ -3258,6 +3267,15 @@
       "lat": 61.645,
       "lon": -147.71,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yeqeyh",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 142 km S of Unalaska, Alaska",
+      "subtitle": "142 km S of Unalaska, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-06 22:51 UTC; Depth Km: 1.1",
+      "lat": 52.605,
+      "lon": -166.274,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydxdnl",
       "color": "#22c55e"
     },
     {
@@ -3522,6 +3540,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 113 km ESE of Akutan, Alaska",
+      "subtitle": "113 km ESE of Akutan, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-06 23:12 UTC; Depth Km: 5.8",
+      "lat": 53.626,
+      "lon": -164.271,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydxwap",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 59 km S of Perryville, Alaska",
       "subtitle": "59 km S of Perryville, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-06 14:57 UTC; Depth Km: 21.4",
@@ -3564,15 +3591,6 @@
       "lat": 62.276,
       "lon": -149.797,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybvxuq",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 26 km ESE of Kasilof, Alaska",
-      "subtitle": "26 km ESE of Kasilof, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-04 21:49 UTC; Depth Km: 57.8",
-      "lat": 60.209,
-      "lon": -150.874,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yadaui",
       "color": "#22c55e"
     },
     {
