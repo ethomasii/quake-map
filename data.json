@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T17:01:27.634953+00:00",
+  "generated_at": "2026-12-12T18:01:23.107343+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -3027,6 +3027,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 62 km S of Whites City, New Mexico",
+      "subtitle": "62 km S of Whites City, New Mexico",
+      "body": "Mag: 2.7; Time Utc: 2026-12-12 14:16 UTC; Depth Km: 9.54",
+      "lat": 31.6153,
+      "lon": -104.4443,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v6",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 28 km NW of Petersville, Alaska",
       "subtitle": "28 km NW of Petersville, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-12 08:35 UTC; Depth Km: 85.4",
@@ -3645,6 +3654,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 52 km ESE of Pedro Bay, Alaska",
+      "subtitle": "52 km ESE of Pedro Bay, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-12 17:11 UTC; Depth Km: 125.3",
+      "lat": 59.667,
+      "lon": -153.199,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yonyeh",
       "color": "#22c55e"
     },
     {
