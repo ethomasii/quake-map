@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T15:01:22.583808+00:00",
+  "generated_at": "2026-12-12T16:01:33.367778+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -253,6 +253,15 @@
       "lon": -99.14,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 196 km NNW of Houma, Tonga",
+      "subtitle": "196 km NNW of Houma, Tonga",
+      "body": "Mag: 4.9; Time Utc: 2026-12-12 15:35 UTC; Depth Km: 272.08",
+      "lat": -19.6296,
+      "lon": -176.2355,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 12 km ESE of Bukid, Philippines",
@@ -837,15 +846,6 @@
       "lat": -0.0184,
       "lon": 123.7545,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug08",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 83 km SSE of Mil\u2019kovo, Russia",
-      "subtitle": "83 km SSE of Mil\u2019kovo, Russia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-05 15:45 UTC; Depth Km: 132.25",
-      "lat": 54.0502,
-      "lon": 159.2687,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
       "color": "#f97316"
     },
     {
@@ -1497,6 +1497,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.6 - 234 km WSW of Adak, Alaska",
+      "subtitle": "234 km WSW of Adak, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-11 16:08 UTC; Depth Km: 4.3",
+      "lat": 51.493,
+      "lon": -179.974,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ympvat",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-08 22:41 UTC; Depth Km: 10",
@@ -1542,12 +1551,30 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.5 - 128 km SSW of Adak, Alaska",
+      "subtitle": "128 km SSW of Adak, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-12 03:34 UTC; Depth Km: 17.9",
+      "lat": 50.84,
+      "lon": -177.441,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynmsiz",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.5 - 23 km SSW of Larsen Bay, Alaska",
       "subtitle": "23 km SSW of Larsen Bay, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-12 02:20 UTC; Depth Km: 53.2",
       "lat": 57.341,
       "lon": -154.094,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynkfsm",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.5 - 234 km WSW of Adak, Alaska",
+      "subtitle": "234 km WSW of Adak, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-11 22:59 UTC; Depth Km: 0.8",
+      "lat": 51.493,
+      "lon": -179.966,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yndnlf",
       "color": "#eab308"
     },
     {
@@ -1632,11 +1659,20 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 4 km W of Minto, Alaska",
-      "subtitle": "4 km W of Minto, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-11 20:08 UTC; Depth Km: 5",
-      "lat": 65.157,
-      "lon": -149.439,
+      "title": "M 3.4 - 235 km W of Adak, Alaska",
+      "subtitle": "235 km W of Adak, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-11 22:28 UTC; Depth Km: 5.4",
+      "lat": 51.509,
+      "lon": -179.986,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncmnr",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 5 km NW of Minto, Alaska",
+      "subtitle": "5 km NW of Minto, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-11 20:08 UTC; Depth Km: 1.4",
+      "lat": 65.18,
+      "lon": -149.431,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxval",
       "color": "#eab308"
     },
@@ -1809,6 +1845,15 @@
       "lat": 18.2,
       "lon": -67.2613333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540998",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 128 km ESE of McCarthy, Alaska",
+      "subtitle": "128 km ESE of McCarthy, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-12 15:13 UTC; Depth Km: 5",
+      "lat": 61.141,
+      "lon": -140.608,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yokaec",
       "color": "#eab308"
     },
     {
@@ -2181,15 +2226,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 9 km WSW of Hermosa Beach, CA",
-      "subtitle": "9 km WSW of Hermosa Beach, CA",
-      "body": "Mag: 3.15; Time Utc: 2026-12-05 15:16 UTC; Depth Km: 10.69",
-      "lat": 33.84,
-      "lon": -118.49867,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585784",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 9 km WSW of Manhattan Beach, CA",
       "subtitle": "9 km WSW of Manhattan Beach, CA",
       "body": "Mag: 3.13; Time Utc: 2026-12-07 03:20 UTC; Depth Km: 11.39",
@@ -2415,6 +2451,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 15 km S of Susitna North, Alaska",
+      "subtitle": "15 km S of Susitna North, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-11 20:09 UTC; Depth Km: 49.8",
+      "lat": 62.023,
+      "lon": -149.836,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxwgi",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 83 km ESE of Egegik, Alaska",
       "subtitle": "83 km ESE of Egegik, Alaska",
       "body": "Mag: 3; Time Utc: 2026-12-11 15:29 UTC; Depth Km: 133.6",
@@ -2604,15 +2649,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 15 km S of Susitna North, Alaska",
-      "subtitle": "15 km S of Susitna North, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-11 20:09 UTC; Depth Km: 48.4",
-      "lat": 62.024,
-      "lon": -149.838,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxwgi",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 100 km W of Akhiok, Alaska",
       "subtitle": "100 km W of Akhiok, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-11 14:42 UTC; Depth Km: 10.9",
@@ -2799,6 +2835,15 @@
       "lat": 43.5382,
       "lon": -126.9699,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ts",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 Explosion - Prva Iskra Factory Explosion - 0 km NNE of Bari\u010d, Serbia",
+      "subtitle": "Prva Iskra Factory Explosion - 0 km NNE of Bari\u010d, Serbia",
+      "body": "Mag: 2.8; Time Utc: 2026-12-12 02:40 UTC; Depth Km: 0",
+      "lat": 44.657,
+      "lon": 20.2615,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5tx",
       "color": "#22c55e"
     },
     {
@@ -3600,6 +3645,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 132 km ESE of McCarthy, Alaska",
+      "subtitle": "132 km ESE of McCarthy, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-12 15:17 UTC; Depth Km: 5",
+      "lat": 61.146,
+      "lon": -140.531,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yokdkv",
       "color": "#22c55e"
     },
     {
