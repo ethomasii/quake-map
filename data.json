@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T13:01:23.039275+00:00",
+  "generated_at": "2026-12-12T14:01:19.449070+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -81,6 +81,15 @@
       "lat": -22.0207,
       "lon": 170.2432,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.1 - Reykjanes Ridge",
+      "subtitle": "Reykjanes Ridge",
+      "body": "Mag: 5.1; Time Utc: 2026-12-12 13:09 UTC; Depth Km: 10",
+      "lat": 58.9597,
+      "lon": -30.9467,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
       "color": "#dc2626"
     },
     {
@@ -345,15 +354,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.9 - 96 km SE of Ozernovskiy, Russia",
-      "subtitle": "96 km SE of Ozernovskiy, Russia",
-      "body": "Mag: 4.9; Time Utc: 2026-12-05 13:55 UTC; Depth Km: 56.24",
-      "lat": 50.957,
-      "lon": 157.5846,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.8 - 29 km SW of San Luque\u00f1o, Mexico",
       "subtitle": "29 km SW of San Luque\u00f1o, Mexico",
       "body": "Mag: 4.8; Time Utc: 2026-12-12 07:59 UTC; Depth Km: 81.95",
@@ -432,15 +432,6 @@
       "lat": -32.3153,
       "lon": -178.2411,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - 237 km SSE of Sarangani, Philippines",
-      "subtitle": "237 km SSE of Sarangani, Philippines",
-      "body": "Mag: 4.8; Time Utc: 2026-12-05 13:06 UTC; Depth Km: 10",
-      "lat": 3.4155,
-      "lon": 126.2691,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
       "color": "#f97316"
     },
     {
@@ -1920,15 +1911,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 28 km WSW of Nanwalek, Alaska",
-      "subtitle": "28 km WSW of Nanwalek, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-05 13:38 UTC; Depth Km: 62.4",
-      "lat": 59.222,
-      "lon": -152.337,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybirwg",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 62 km N of Charlotte Amalie, U.S. Virgin Islands",
       "subtitle": "62 km N of Charlotte Amalie, U.S. Virgin Islands",
       "body": "Mag: 3.29; Time Utc: 2026-12-09 15:39 UTC; Depth Km: 20.45",
@@ -2565,15 +2547,6 @@
       "lat": 51.785,
       "lon": -167.956,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybsmwj",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 272 km WSW of Adak, Alaska",
-      "subtitle": "272 km WSW of Adak, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-05 13:56 UTC; Depth Km: 64.02",
-      "lat": 51.4487,
-      "lon": 179.4851,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy9",
       "color": "#eab308"
     },
     {
@@ -3276,6 +3249,15 @@
       "lat": 59.887,
       "lon": -153.196,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybuvvr",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 47 km W of Petrolia, CA",
+      "subtitle": "47 km W of Petrolia, CA",
+      "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
+      "lat": 40.3385009765625,
+      "lon": -124.835334777832,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477301",
       "color": "#22c55e"
     },
     {
