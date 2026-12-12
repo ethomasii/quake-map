@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T07:01:28.451613+00:00",
+  "generated_at": "2026-12-12T08:01:17.897512+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -500,9 +500,9 @@
     {
       "title": "M 4.7 - South Sandwich Islands region",
       "subtitle": "South Sandwich Islands region",
-      "body": "Mag: 4.7; Time Utc: 2026-12-05 09:17 UTC; Depth Km: 116",
-      "lat": -58.0161,
-      "lon": -26.1258,
+      "body": "Mag: 4.7; Time Utc: 2026-12-05 09:17 UTC; Depth Km: 106.76",
+      "lat": -58.0236,
+      "lon": -25.8486,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
       "color": "#f97316"
     },
@@ -831,21 +831,21 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 23 km W of Palora, Ecuador",
-      "subtitle": "23 km W of Palora, Ecuador",
-      "body": "Mag: 4.5; Time Utc: 2026-12-05 09:12 UTC; Depth Km: 151.38",
-      "lat": -1.7153,
-      "lon": -78.172,
+      "title": "M 4.5 - 18 km W of Palora, Ecuador",
+      "subtitle": "18 km W of Palora, Ecuador",
+      "body": "Mag: 4.5; Time Utc: 2026-12-05 09:12 UTC; Depth Km: 150.26",
+      "lat": -1.7296,
+      "lon": -78.1291,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi",
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 131 km S of Severo-Kuril\u2019sk, Russia",
-      "subtitle": "131 km S of Severo-Kuril\u2019sk, Russia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-05 07:12 UTC; Depth Km: 35",
-      "lat": 49.4939,
-      "lon": 156.1021,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufw1",
+      "title": "M 4.5 - 6 km SE of Pondaguitan, Philippines",
+      "subtitle": "6 km SE of Pondaguitan, Philippines",
+      "body": "Mag: 4.5; Time Utc: 2026-12-05 09:03 UTC; Depth Km: 70.06",
+      "lat": 6.3273,
+      "lon": 126.2271,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwh",
       "color": "#f97316"
     },
     {
@@ -1314,15 +1314,6 @@
       "lat": 51.6954,
       "lon": 176.8655,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufya",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 240 km WSW of Adak, Alaska",
-      "subtitle": "240 km WSW of Adak, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-05 07:57 UTC; Depth Km: 10.69",
-      "lat": 51.4785,
-      "lon": 179.9484,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy0",
       "color": "#f97316"
     },
     {
@@ -3609,6 +3600,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 143 km ESE of Chignik, Alaska",
+      "subtitle": "143 km ESE of Chignik, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-12 07:04 UTC; Depth Km: 2.5",
+      "lat": 55.975,
+      "lon": -156.16,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yntssx",
       "color": "#22c55e"
     },
     {
