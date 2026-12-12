@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T14:01:19.449070+00:00",
+  "generated_at": "2026-12-12T15:01:22.583808+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -849,6 +849,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 136 km ESE of McCarthy, Alaska",
+      "subtitle": "136 km ESE of McCarthy, Alaska",
+      "body": "Mag: 4.4; Time Utc: 2026-12-12 14:29 UTC; Depth Km: 5",
+      "lat": 61.177,
+      "lon": -140.425,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoioes",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina",
       "subtitle": "90 km W of San Antonio de los Cobres, Argentina",
       "body": "Mag: 4.4; Time Utc: 2026-12-12 09:37 UTC; Depth Km: 172.13",
@@ -1317,15 +1326,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.1 - 281 km ESE of Attu Station, Alaska",
-      "subtitle": "281 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-05 14:37 UTC; Depth Km: 10",
-      "lat": 51.6954,
-      "lon": 176.8655,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufya",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.0 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
       "body": "Mag: 4; Time Utc: 2026-12-11 16:02 UTC; Depth Km: 13.3",
@@ -1440,6 +1440,15 @@
       "lat": 36.02967,
       "lon": -117.77433,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588184",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.7 - 51 km NE of Chase, Alaska",
+      "subtitle": "51 km NE of Chase, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-12 14:22 UTC; Depth Km: 5",
+      "lat": 62.813,
+      "lon": -149.478,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoiihb",
       "color": "#eab308"
     },
     {
@@ -2367,6 +2376,15 @@
       "lat": 19.0268333333333,
       "lon": -64.9638333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540978",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 40 km N of Brenas, Puerto Rico",
+      "subtitle": "40 km N of Brenas, Puerto Rico",
+      "body": "Mag: 3.05; Time Utc: 2026-12-12 13:51 UTC; Depth Km: 45.7",
+      "lat": 18.8373333333333,
+      "lon": -66.337,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541453",
       "color": "#eab308"
     },
     {
@@ -3582,6 +3600,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 9 km NW of Minto, Alaska",
+      "subtitle": "9 km NW of Minto, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-12 14:33 UTC; Depth Km: 7.3",
+      "lat": 65.224,
+      "lon": -149.471,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoirej",
       "color": "#22c55e"
     },
     {
