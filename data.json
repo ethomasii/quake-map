@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T03:01:22.724142+00:00",
+  "generated_at": "2026-12-12T04:01:18.969832+00:00",
   "points": [
     {
       "title": "M 6.1 - southern East Pacific Rise",
@@ -525,12 +525,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - 232 km E of Lospalos, Timor Leste",
-      "subtitle": "232 km E of Lospalos, Timor Leste",
-      "body": "Mag: 4.7; Time Utc: 2026-12-05 03:36 UTC; Depth Km: 10",
-      "lat": -8.2088,
-      "lon": 129.0866,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
+      "title": "M 4.6 - 247 km SSW of Cilacap, Indonesia",
+      "subtitle": "247 km SSW of Cilacap, Indonesia",
+      "body": "Mag: 4.6; Time Utc: 2026-12-12 03:25 UTC; Depth Km: 10",
+      "lat": -9.706,
+      "lon": 107.9608,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj",
       "color": "#f97316"
     },
     {
@@ -1431,15 +1431,6 @@
       "lat": 51.741,
       "lon": 176.661,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybhkqe",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.8 - 38 km W of Adak, Alaska",
-      "subtitle": "38 km W of Adak, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-05 03:04 UTC; Depth Km: 2.9",
-      "lat": 51.888,
-      "lon": -177.189,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yanntv",
       "color": "#eab308"
     },
     {
@@ -2826,15 +2817,6 @@
       "lat": 19.9365,
       "lon": -155.468333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75081957",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 11 km NNW of Wai\u2018\u014dhinu, Hawaii",
-      "subtitle": "11 km NNW of Wai\u2018\u014dhinu, Hawaii",
-      "body": "Mag: 2.86; Time Utc: 2026-12-05 03:02 UTC; Depth Km: 0.06",
-      "lat": 19.1711666666667,
-      "lon": -155.653833333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080437",
       "color": "#22c55e"
     },
     {
