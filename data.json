@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T20:01:17.645792+00:00",
+  "generated_at": "2026-12-12T21:01:16.948403+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -253,6 +253,15 @@
       "lon": -99.14,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 41 km WSW of Panguna, Papua New Guinea",
+      "subtitle": "41 km WSW of Panguna, Papua New Guinea",
+      "body": "Mag: 4.9; Time Utc: 2026-12-12 20:37 UTC; Depth Km: 124.72",
+      "lat": -6.4178,
+      "lon": 155.1248,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 196 km NNW of Houma, Tonga",
@@ -543,6 +552,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.6 - 54 km S of Shikotan, Russia",
+      "subtitle": "54 km S of Shikotan, Russia",
+      "body": "Mag: 4.6; Time Utc: 2026-12-12 16:57 UTC; Depth Km: 51.44",
+      "lat": 43.318,
+      "lon": 146.8204,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vw",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.6 - 179 km NW of Tobelo, Indonesia",
       "subtitle": "179 km NW of Tobelo, Indonesia",
       "body": "Mag: 4.6; Time Utc: 2026-12-12 08:17 UTC; Depth Km: 46.58",
@@ -687,12 +705,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 103 km NNE of Tatsug\u014d, Japan",
-      "subtitle": "103 km NNE of Tatsug\u014d, Japan",
-      "body": "Mag: 4.6; Time Utc: 2026-12-05 20:28 UTC; Depth Km: 74.38",
-      "lat": 29.3134,
-      "lon": 129.9919,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
+      "title": "M 4.5 - west of Macquarie Island",
+      "subtitle": "west of Macquarie Island",
+      "body": "Mag: 4.5; Time Utc: 2026-12-12 16:47 UTC; Depth Km: 10",
+      "lat": -59.016,
+      "lon": 148.7497,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wg",
       "color": "#f97316"
     },
     {
@@ -3600,15 +3618,6 @@
       "lat": 65.531,
       "lon": -143.944,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycijgx",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 13 km NNE of Susitna North, Alaska",
-      "subtitle": "13 km NNE of Susitna North, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-05 20:15 UTC; Depth Km: 0",
-      "lat": 62.276,
-      "lon": -149.797,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybvxuq",
       "color": "#22c55e"
     },
     {
