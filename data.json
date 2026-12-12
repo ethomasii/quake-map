@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T04:01:18.969832+00:00",
+  "generated_at": "2026-12-12T05:01:28.768243+00:00",
   "points": [
     {
       "title": "M 6.1 - southern East Pacific Rise",
@@ -333,15 +333,6 @@
       "lat": 50.957,
       "lon": 157.5846,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 77 km ESE of Pangai, Tonga",
-      "subtitle": "77 km ESE of Pangai, Tonga",
-      "body": "Mag: 4.9; Time Utc: 2026-12-05 04:15 UTC; Depth Km: 10",
-      "lat": -20.1677,
-      "lon": -173.7192,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
       "color": "#f97316"
     },
     {
@@ -2223,15 +2214,6 @@
       "lat": 51.5,
       "lon": -179.973,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycfkzc",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 249 km SE of Chiniak, Alaska",
-      "subtitle": "249 km SE of Chiniak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-05 04:07 UTC; Depth Km: 5",
-      "lat": 56.081,
-      "lon": -149.293,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yapoxo",
       "color": "#eab308"
     },
     {
