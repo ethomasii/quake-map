@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T21:01:16.948403+00:00",
+  "generated_at": "2026-12-12T22:01:21.033720+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -372,6 +372,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.8 - 131 km WSW of Nikolski, Alaska",
+      "subtitle": "131 km WSW of Nikolski, Alaska",
+      "body": "Mag: 4.8; Time Utc: 2026-12-12 21:22 UTC; Depth Km: 48.68",
+      "lat": 52.339,
+      "lon": -170.5318,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.8 - Reykjanes Ridge",
       "subtitle": "Reykjanes Ridge",
       "body": "Mag: 4.8; Time Utc: 2026-12-12 14:02 UTC; Depth Km: 10",
@@ -543,15 +552,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - 88 km NW of Campo Verde, Peru",
-      "subtitle": "88 km NW of Campo Verde, Peru",
-      "body": "Mag: 4.7; Time Utc: 2026-12-05 21:55 UTC; Depth Km: 10",
-      "lat": -8.0127,
-      "lon": -75.459,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.6 - 54 km S of Shikotan, Russia",
       "subtitle": "54 km S of Shikotan, Russia",
       "body": "Mag: 4.6; Time Utc: 2026-12-12 16:57 UTC; Depth Km: 51.44",
@@ -681,8 +681,8 @@
       "title": "M 4.6 - 120 km NNE of Cabodiongan, Philippines",
       "subtitle": "120 km NNE of Cabodiongan, Philippines",
       "body": "Mag: 4.6; Time Utc: 2026-12-06 22:22 UTC; Depth Km: 10",
-      "lat": 13.6002,
-      "lon": 125.613,
+      "lat": 13.5785,
+      "lon": 125.6555,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b",
       "color": "#f97316"
     },
@@ -702,6 +702,15 @@
       "lat": -9.8613,
       "lon": 154.8414,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 268 km NW of Abepura, Indonesia",
+      "subtitle": "268 km NW of Abepura, Indonesia",
+      "body": "Mag: 4.5; Time Utc: 2026-12-12 19:38 UTC; Depth Km: 10",
+      "lat": -1.1657,
+      "lon": 138.6842,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd",
       "color": "#f97316"
     },
     {
@@ -984,15 +993,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 13 km WSW of Yablochnyy, Russia",
-      "subtitle": "13 km WSW of Yablochnyy, Russia",
-      "body": "Mag: 4.4; Time Utc: 2026-12-05 21:55 UTC; Depth Km: 10",
-      "lat": 47.1105,
-      "lon": 141.8845,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug01",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - 287 km WNW of Houma, Tonga",
       "subtitle": "287 km WNW of Houma, Tonga",
       "body": "Mag: 4.3; Time Utc: 2026-12-12 19:16 UTC; Depth Km: 527.07",
@@ -1269,15 +1269,6 @@
       "lat": 65.579,
       "lon": -143.958,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ychaxe",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 52 km NNE of Calama, Chile",
-      "subtitle": "52 km NNE of Calama, Chile",
-      "body": "Mag: 4.2; Time Utc: 2026-12-05 21:24 UTC; Depth Km: 130.25",
-      "lat": -22.0107,
-      "lon": -68.7375,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzs",
       "color": "#f97316"
     },
     {
@@ -2442,15 +2433,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 38 km WSW of Monument, New Mexico",
-      "subtitle": "38 km WSW of Monument, New Mexico",
-      "body": "Mag: 3.1; Time Utc: 2026-12-05 21:24 UTC; Depth Km: 1.23",
-      "lat": 32.4373,
-      "lon": -103.6057,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzp",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 29 km WSW of Stella, Puerto Rico",
       "subtitle": "29 km WSW of Stella, Puerto Rico",
       "body": "Mag: 3.07; Time Utc: 2026-12-05 22:45 UTC; Depth Km: 9.63",
@@ -2649,15 +2631,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 64 km ESE of Pope-Vannoy Landing, Alaska",
-      "subtitle": "64 km ESE of Pope-Vannoy Landing, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-05 21:20 UTC; Depth Km: 105.6",
-      "lat": 59.258,
-      "lon": -153.528,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybycwd",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 8 km WSW of Manhattan Beach, CA",
       "subtitle": "8 km WSW of Manhattan Beach, CA",
       "body": "Mag: 2.97; Time Utc: 2026-12-08 00:43 UTC; Depth Km: 12.33",
@@ -2682,6 +2655,15 @@
       "lat": 41.5643333333333,
       "lon": -109.873,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167541",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 14 km NNW of Lee Vining, CA",
+      "subtitle": "14 km NNW of Lee Vining, CA",
+      "body": "Mag: 2.9; Time Utc: 2026-12-12 21:49 UTC; Depth Km: 10.82",
+      "lat": 38.0625,
+      "lon": -119.204330444336,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477451",
       "color": "#22c55e"
     },
     {
@@ -3339,15 +3321,6 @@
       "lat": 62.037,
       "lon": -147.172,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycdvpl",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 54 km WNW of Anchor Point, Alaska",
-      "subtitle": "54 km WNW of Anchor Point, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-05 21:24 UTC; Depth Km: 96.4",
-      "lat": 59.922,
-      "lon": -152.765,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybyfrc",
       "color": "#22c55e"
     },
     {
