@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T01:01:20.200074+00:00",
+  "generated_at": "2026-12-12T02:01:22.160007+00:00",
   "points": [
     {
       "title": "M 6.1 - southern East Pacific Rise",
@@ -126,6 +126,15 @@
       "lat": 51.4854,
       "lon": 176.4513,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.0 - 178 km NW of Tobelo, Indonesia",
+      "subtitle": "178 km NW of Tobelo, Indonesia",
+      "body": "Mag: 5; Time Utc: 2026-12-12 01:20 UTC; Depth Km: 35",
+      "lat": 2.7403,
+      "lon": 126.7571,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
       "color": "#dc2626"
     },
     {
@@ -1092,15 +1101,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 92 km NNW of Hirara, Japan",
-      "subtitle": "92 km NNW of Hirara, Japan",
-      "body": "Mag: 4.3; Time Utc: 2026-12-05 01:55 UTC; Depth Km: 121.59",
-      "lat": 25.5043,
-      "lon": 124.8054,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufua",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.2 - 82 km W of San Antonio de los Cobres, Argentina",
       "subtitle": "82 km W of San Antonio de los Cobres, Argentina",
       "body": "Mag: 4.2; Time Utc: 2026-12-11 07:02 UTC; Depth Km: 178.2",
@@ -1233,15 +1233,6 @@
       "lat": 51.6602,
       "lon": 176.7048,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy1",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 281 km ESE of Attu Station, Alaska",
-      "subtitle": "281 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-05 01:38 UTC; Depth Km: 7.2",
-      "lat": 51.725,
-      "lon": 176.882,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yakrpn",
       "color": "#f97316"
     },
     {
@@ -1387,15 +1378,6 @@
       "lon": 176.944,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwx",
       "color": "#f97316"
-    },
-    {
-      "title": "M 3.9 - 126 km S of Unalaska, Alaska",
-      "subtitle": "126 km S of Unalaska, Alaska",
-      "body": "Mag: 3.9; Time Utc: 2026-12-05 01:51 UTC; Depth Km: 22.1",
-      "lat": 52.743,
-      "lon": -166.653,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yalcqa",
-      "color": "#eab308"
     },
     {
       "title": "M 3.9 - 0 km S of La Romana, Dominican Republic",
@@ -2244,15 +2226,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 9 km W of Anchor Point, Alaska",
-      "subtitle": "9 km W of Anchor Point, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-05 01:01 UTC; Depth Km: 73.6",
-      "lat": 59.77,
-      "lon": -152.008,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajldb",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
       "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
       "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
@@ -2502,6 +2475,15 @@
       "lat": 18.0276666666667,
       "lon": -66.8695,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540953",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 85 km WSW of Karluk, Alaska",
+      "subtitle": "85 km WSW of Karluk, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-12 01:15 UTC; Depth Km: 5",
+      "lat": 57.372,
+      "lon": -155.838,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynibyb",
       "color": "#eab308"
     },
     {
@@ -2817,15 +2799,6 @@
       "lat": 56.0334,
       "lon": -149.9781,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhha",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 16 km SW of Susitna, Alaska",
-      "subtitle": "16 km SW of Susitna, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-05 01:08 UTC; Depth Km: 59.1",
-      "lat": 61.433,
-      "lon": -150.712,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajqdj",
       "color": "#22c55e"
     },
     {
@@ -3411,6 +3384,15 @@
       "lat": 18.1501666666667,
       "lon": -67.2841666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 36 km SE of Malaga, New Mexico",
+      "subtitle": "36 km SE of Malaga, New Mexico",
+      "body": "Mag: 2.6; Time Utc: 2026-12-12 00:50 UTC; Depth Km: 9.92",
+      "lat": 32.0001,
+      "lon": -103.7933,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ru",
       "color": "#22c55e"
     },
     {
