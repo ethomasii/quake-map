@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T06:01:24.924137+00:00",
+  "generated_at": "2026-12-12T07:01:28.451613+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1380,6 +1380,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.8 - 29 km NNW of Valpara\u00edso, Chile",
+      "subtitle": "29 km NNW of Valpara\u00edso, Chile",
+      "body": "Mag: 3.8; Time Utc: 2026-12-11 23:26 UTC; Depth Km: 30.05",
+      "lat": -32.786,
+      "lon": -71.7427,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rf",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.8 - 235 km WSW of Adak, Alaska",
       "subtitle": "235 km WSW of Adak, Alaska",
       "body": "Mag: 3.8; Time Utc: 2026-12-10 06:13 UTC; Depth Km: 7.05",
@@ -1629,15 +1638,6 @@
       "lat": 51.3258,
       "lon": 178.6308,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1k",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-05 06:39 UTC; Depth Km: 9.54",
-      "lat": 51.5069,
-      "lon": -179.9683,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxx",
       "color": "#eab308"
     },
     {
@@ -3006,15 +3006,6 @@
       "lat": 51.4935,
       "lon": -179.9894,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy5",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-05 06:59 UTC; Depth Km: 10.17",
-      "lat": 51.5048,
-      "lon": -179.9842,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxy",
       "color": "#22c55e"
     },
     {
