@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T11:01:29.951087+00:00",
+  "generated_at": "2026-12-12T12:01:20.791437+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -30,12 +30,30 @@
       "color": "#dc2626"
     },
     {
+      "title": "M 5.4 - 199 km NW of Tobelo, Indonesia",
+      "subtitle": "199 km NW of Tobelo, Indonesia",
+      "body": "Mag: 5.4; Time Utc: 2026-12-12 11:20 UTC; Depth Km: 51.34",
+      "lat": 2.803,
+      "lon": 126.5693,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+      "color": "#dc2626"
+    },
+    {
       "title": "M 5.3 - 268 km SSE of Tabiauan, Philippines",
       "subtitle": "268 km SSE of Tabiauan, Philippines",
       "body": "Mag: 5.3; Time Utc: 2026-12-09 11:07 UTC; Depth Km: 544.1",
       "lat": 3.8238,
       "lon": 122.9091,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.2 - 129 km ENE of Moc\u00edmboa, Mozambique",
+      "subtitle": "129 km ENE of Moc\u00edmboa, Mozambique",
+      "body": "Mag: 5.2; Time Utc: 2026-12-12 11:17 UTC; Depth Km: 10",
+      "lat": -10.8544,
+      "lon": 41.4425,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
       "color": "#dc2626"
     },
     {
@@ -822,11 +840,11 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 101 km N of Baukau, Timor Leste",
-      "subtitle": "101 km N of Baukau, Timor Leste",
-      "body": "Mag: 4.5; Time Utc: 2026-12-06 07:15 UTC; Depth Km: 13.9",
-      "lat": -7.5563,
-      "lon": 126.4171,
+      "title": "M 4.5 - 98 km N of Baukau, Timor Leste",
+      "subtitle": "98 km N of Baukau, Timor Leste",
+      "body": "Mag: 4.5; Time Utc: 2026-12-06 07:15 UTC; Depth Km: 10.15",
+      "lat": -7.5879,
+      "lon": 126.3714,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p",
       "color": "#f97316"
     },
@@ -846,6 +864,15 @@
       "lat": 54.0502,
       "lon": 159.2687,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina",
+      "subtitle": "90 km W of San Antonio de los Cobres, Argentina",
+      "body": "Mag: 4.4; Time Utc: 2026-12-12 09:37 UTC; Depth Km: 172.13",
+      "lat": -24.3403,
+      "lon": -67.1992,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3",
       "color": "#f97316"
     },
     {
@@ -1191,11 +1218,11 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 21 km ENE of La Playa, Mexico",
-      "subtitle": "21 km ENE of La Playa, Mexico",
+      "title": "M 4.2 - 20 km ENE of La Playa, Mexico",
+      "subtitle": "20 km ENE of La Playa, Mexico",
       "body": "Mag: 4.2; Time Utc: 2026-12-06 08:42 UTC; Depth Km: 10",
-      "lat": 23.1023,
-      "lon": -109.4659,
+      "lat": 23.102,
+      "lon": -109.47,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug32",
       "color": "#f97316"
     },
@@ -1605,15 +1632,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 124 km SW of Adak, Alaska",
-      "subtitle": "124 km SW of Adak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-06 07:22 UTC; Depth Km: 18.8",
-      "lat": 51.174,
-      "lon": -178.033,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycseaw",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.5 - 238 km WSW of Adak, Alaska",
       "subtitle": "238 km WSW of Adak, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-05 23:24 UTC; Depth Km: 5",
@@ -1818,15 +1836,6 @@
       "lat": 18.997,
       "lon": -64.7858333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540913",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 62 km NNE of Punta Cana, Dominican Republic",
-      "subtitle": "62 km NNE of Punta Cana, Dominican Republic",
-      "body": "Mag: 3.33; Time Utc: 2026-12-05 11:54 UTC; Depth Km: 64.52",
-      "lat": 19.0743333333333,
-      "lon": -68.1101666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540873",
       "color": "#eab308"
     },
     {
@@ -2154,6 +2163,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 113 km WSW of Adak, Alaska",
+      "subtitle": "113 km WSW of Adak, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-06 07:22 UTC; Depth Km: 35",
+      "lat": 51.3345,
+      "lon": -178.019,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjw",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 235 km WSW of Adak, Alaska",
       "subtitle": "235 km WSW of Adak, Alaska",
       "body": "Mag: 3.2; Time Utc: 2026-12-06 04:39 UTC; Depth Km: 1.9",
@@ -2367,15 +2385,6 @@
       "lat": 51.125,
       "lon": -179.138,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydncpa",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 186 km WSW of Adak, Alaska",
-      "subtitle": "186 km WSW of Adak, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-06 06:51 UTC; Depth Km: 11.4",
-      "lat": 51.041,
-      "lon": -178.96,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycrdpk",
       "color": "#eab308"
     },
     {
@@ -2721,11 +2730,11 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 31 km S of Circle, Alaska",
-      "subtitle": "31 km S of Circle, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-06 06:46 UTC; Depth Km: 9.23",
-      "lat": 65.5501,
-      "lon": -143.9375,
+      "title": "M 2.9 - 33 km SSE of Circle, Alaska",
+      "subtitle": "33 km SSE of Circle, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-06 06:46 UTC; Depth Km: 9.42",
+      "lat": 65.5342,
+      "lon": -143.9128,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2h",
       "color": "#22c55e"
     },
@@ -3542,10 +3551,19 @@
     {
       "title": "M 2.6 - 36 km W of Adak, Alaska",
       "subtitle": "36 km W of Adak, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-06 07:24 UTC; Depth Km: 2.1",
-      "lat": 51.886,
-      "lon": -177.168,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycsfht",
+      "body": "Mag: 2.6; Time Utc: 2026-12-06 07:24 UTC; Depth Km: 3.07",
+      "lat": 51.8754,
+      "lon": -177.1622,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw2",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 184 km WSW of Adak, Alaska",
+      "subtitle": "184 km WSW of Adak, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-06 06:51 UTC; Depth Km: 15.4",
+      "lat": 51.0148,
+      "lon": -178.904,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjp",
       "color": "#22c55e"
     },
     {
@@ -3618,6 +3636,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 79 km N of Chickaloon, Alaska",
+      "subtitle": "79 km N of Chickaloon, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-12 11:26 UTC; Depth Km: 36.3",
+      "lat": 62.502,
+      "lon": -148.295,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoclbw",
       "color": "#22c55e"
     },
     {
