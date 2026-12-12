@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T02:01:22.160007+00:00",
+  "generated_at": "2026-12-12T03:01:22.724142+00:00",
   "points": [
     {
       "title": "M 6.1 - southern East Pacific Rise",
@@ -867,15 +867,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 77 km SSW of Severo-Kuril\u2019sk, Russia",
-      "subtitle": "77 km SSW of Severo-Kuril\u2019sk, Russia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-05 02:36 UTC; Depth Km: 80.49",
-      "lat": 49.9926,
-      "lon": 155.9043,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 74 km NNE of Maketu, New Zealand",
       "subtitle": "74 km NNE of Maketu, New Zealand",
       "body": "Mag: 4.4; Time Utc: 2026-12-11 19:14 UTC; Depth Km: 229.03",
@@ -963,6 +954,15 @@
       "lat": 47.1105,
       "lon": 141.8845,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug01",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 96 km WSW of San Antonio de los Cobres, Argentina",
+      "subtitle": "96 km WSW of San Antonio de los Cobres, Argentina",
+      "body": "Mag: 4.3; Time Utc: 2026-12-12 02:03 UTC; Depth Km: 184.73",
+      "lat": -24.477,
+      "lon": -67.2237,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s4",
       "color": "#f97316"
     },
     {
@@ -1560,6 +1560,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.5 - 23 km SSW of Larsen Bay, Alaska",
+      "subtitle": "23 km SSW of Larsen Bay, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-12 02:20 UTC; Depth Km: 53.2",
+      "lat": 57.341,
+      "lon": -154.094,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynkfsm",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.5 - 235 km WSW of Adak, Alaska",
       "subtitle": "235 km WSW of Adak, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-10 10:23 UTC; Depth Km: 5",
@@ -1800,6 +1809,15 @@
       "lat": 51.4923,
       "lon": -179.9715,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy4",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 39 km ESE of Boca de Yuma, Dominican Republic",
+      "subtitle": "39 km ESE of Boca de Yuma, Dominican Republic",
+      "body": "Mag: 3.38; Time Utc: 2026-12-12 02:07 UTC; Depth Km: 124.94",
+      "lat": 18.207,
+      "lon": -68.2836666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541418",
       "color": "#eab308"
     },
     {
