@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T12:01:20.791437+00:00",
+  "generated_at": "2026-12-12T13:01:23.039275+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -687,15 +687,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 55 km NNE of Tocopilla, Chile",
-      "subtitle": "55 km NNE of Tocopilla, Chile",
-      "body": "Mag: 4.6; Time Utc: 2026-12-05 12:46 UTC; Depth Km: 76.26",
-      "lat": -21.6024,
-      "lon": -70.0635,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - Kuril Islands",
       "subtitle": "Kuril Islands",
       "body": "Mag: 4.5; Time Utc: 2026-12-11 01:44 UTC; Depth Km: 10",
@@ -1254,15 +1245,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - D'Entrecasteaux Islands region",
-      "subtitle": "D'Entrecasteaux Islands region",
-      "body": "Mag: 4.2; Time Utc: 2026-12-05 12:43 UTC; Depth Km: 10",
-      "lat": -10.018,
-      "lon": 154.21,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5mh",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 76 km NE of Tonopah, Nevada",
       "subtitle": "76 km NE of Tonopah, Nevada",
       "body": "Mag: 4.11; Time Utc: 2026-12-06 23:30 UTC; Depth Km: 10",
@@ -1440,15 +1422,6 @@
       "lat": 51.639,
       "lon": 176.926,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycxsnt",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.8 - 272 km ESE of Attu Station, Alaska",
-      "subtitle": "272 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-05 12:59 UTC; Depth Km: 10",
-      "lat": 51.7114,
-      "lon": 176.7307,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy8",
       "color": "#eab308"
     },
     {
@@ -1782,15 +1755,6 @@
       "lat": 52.6358,
       "lon": -166.5337,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjk",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-05 12:35 UTC; Depth Km: 3.53",
-      "lat": 51.5076,
-      "lon": -179.9764,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy7",
       "color": "#eab308"
     },
     {
@@ -3636,6 +3600,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 53 km E of Pedro Bay, Alaska",
+      "subtitle": "53 km E of Pedro Bay, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-12 12:38 UTC; Depth Km: 134.3",
+      "lat": 59.847,
+      "lon": -153.167,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoevzz",
       "color": "#22c55e"
     },
     {
