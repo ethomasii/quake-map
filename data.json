@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T18:01:23.107343+00:00",
+  "generated_at": "2026-12-12T19:01:18.439355+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -867,15 +867,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 136 km ESE of McCarthy, Alaska",
-      "subtitle": "136 km ESE of McCarthy, Alaska",
-      "body": "Mag: 4.4; Time Utc: 2026-12-12 14:29 UTC; Depth Km: 5",
-      "lat": 61.177,
-      "lon": -140.425,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoioes",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina",
       "subtitle": "90 km W of San Antonio de los Cobres, Argentina",
       "body": "Mag: 4.4; Time Utc: 2026-12-12 09:37 UTC; Depth Km: 172.13",
@@ -1119,12 +1110,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 19 km W of Ashk\u0101sham, Afghanistan",
-      "subtitle": "19 km W of Ashk\u0101sham, Afghanistan",
-      "body": "Mag: 4.3; Time Utc: 2026-12-05 18:39 UTC; Depth Km: 161.63",
-      "lat": 36.6771,
-      "lon": 71.317,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufys",
+      "title": "M 4.2 - 132 km ESE of McCarthy, Alaska",
+      "subtitle": "132 km ESE of McCarthy, Alaska",
+      "body": "Mag: 4.2; Time Utc: 2026-12-12 14:29 UTC; Depth Km: 5",
+      "lat": 61.1471,
+      "lon": -140.5278,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v8",
       "color": "#f97316"
     },
     {
@@ -1650,12 +1641,12 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-05 18:23 UTC; Depth Km: 35",
-      "lat": 51.3258,
-      "lon": 178.6308,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1k",
+      "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
+      "subtitle": "26 km SE of La Romana, Dominican Republic",
+      "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
+      "lat": 18.236,
+      "lon": -68.8225,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541468",
       "color": "#eab308"
     },
     {
@@ -1665,6 +1656,15 @@
       "lat": 39.303,
       "lon": -119.067,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927962",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 129 km ESE of McCarthy, Alaska",
+      "subtitle": "129 km ESE of McCarthy, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-12 15:13 UTC; Depth Km: 1.68",
+      "lat": 61.1924,
+      "lon": -140.5607,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vg",
       "color": "#eab308"
     },
     {
@@ -1854,15 +1854,6 @@
       "lat": 18.2,
       "lon": -67.2613333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540998",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 128 km ESE of McCarthy, Alaska",
-      "subtitle": "128 km ESE of McCarthy, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-12 15:13 UTC; Depth Km: 5",
-      "lat": 61.141,
-      "lon": -140.608,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yokaec",
       "color": "#eab308"
     },
     {
@@ -2610,15 +2601,6 @@
       "lat": 59.258,
       "lon": -153.528,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybycwd",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 142 km SSE of Nikolski, Alaska",
-      "subtitle": "142 km SSE of Nikolski, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-05 18:33 UTC; Depth Km: 20",
-      "lat": 51.785,
-      "lon": -167.956,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybsmwj",
       "color": "#eab308"
     },
     {
@@ -3654,6 +3636,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 20 km NW of Susitna, Alaska",
+      "subtitle": "20 km NW of Susitna, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-12 18:31 UTC; Depth Km: 55.1",
+      "lat": 61.678,
+      "lon": -150.769,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoqqeh",
       "color": "#22c55e"
     },
     {
