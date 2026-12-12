@@ -1,16 +1,7 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T05:01:28.768243+00:00",
+  "generated_at": "2026-12-12T06:01:24.924137+00:00",
   "points": [
-    {
-      "title": "M 6.1 - southern East Pacific Rise",
-      "subtitle": "southern East Pacific Rise",
-      "body": "Mag: 6.1; Time Utc: 2026-12-05 05:49 UTC; Depth Km: 10",
-      "lat": -56.0877,
-      "lon": -124.3657,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
-      "color": "#7f1d1d"
-    },
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
       "subtitle": "western Indian-Antarctic Ridge",
@@ -2226,15 +2217,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 36 km N of Cruz Bay, U.S. Virgin Islands",
-      "subtitle": "36 km N of Cruz Bay, U.S. Virgin Islands",
-      "body": "Mag: 3.18; Time Utc: 2026-12-05 05:38 UTC; Depth Km: 49.33",
-      "lat": 18.6576666666667,
-      "lon": -64.736,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540838",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 9 km WSW of Hermosa Beach, CA",
       "subtitle": "9 km WSW of Hermosa Beach, CA",
       "body": "Mag: 3.15; Time Utc: 2026-12-05 15:16 UTC; Depth Km: 10.69",
@@ -3600,15 +3582,6 @@
       "lat": 38.7678337097168,
       "lon": -122.733001708984,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475666",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 37 km W of Adak, Alaska",
-      "subtitle": "37 km W of Adak, Alaska",
-      "body": "Mag: 2.55; Time Utc: 2026-12-05 05:15 UTC; Depth Km: 1.68",
-      "lat": 51.899,
-      "lon": -177.177333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94533613",
       "color": "#22c55e"
     },
     {
