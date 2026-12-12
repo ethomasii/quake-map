@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T16:01:33.367778+00:00",
+  "generated_at": "2026-12-12T17:01:27.634953+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -360,6 +360,24 @@
       "lat": -10.0884,
       "lon": 154.1613,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - Reykjanes Ridge",
+      "subtitle": "Reykjanes Ridge",
+      "body": "Mag: 4.8; Time Utc: 2026-12-12 14:02 UTC; Depth Km: 10",
+      "lat": 58.9085,
+      "lon": -31.2237,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - Reykjanes Ridge",
+      "subtitle": "Reykjanes Ridge",
+      "body": "Mag: 4.8; Time Utc: 2026-12-12 13:44 UTC; Depth Km: 10",
+      "lat": 58.8612,
+      "lon": -30.8914,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz",
       "color": "#f97316"
     },
     {
@@ -1314,15 +1332,6 @@
       "lat": 25.9402,
       "lon": 95.929,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug0b",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 184 km ESE of Labasa, Fiji",
-      "subtitle": "184 km ESE of Labasa, Fiji",
-      "body": "Mag: 4.1; Time Utc: 2026-12-05 16:49 UTC; Depth Km: 572.23",
-      "lat": -17.0312,
-      "lon": -179.0199,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy6",
       "color": "#f97316"
     },
     {
@@ -2790,15 +2799,6 @@
       "lat": 17.9248333333333,
       "lon": -66.8448333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541013",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 10 km WSW of Manhattan Beach, CA",
-      "subtitle": "10 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 2.84; Time Utc: 2026-12-05 16:50 UTC; Depth Km: 10.66",
-      "lat": 33.8385,
-      "lon": -118.507,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585872",
       "color": "#22c55e"
     },
     {
