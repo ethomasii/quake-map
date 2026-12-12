@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T09:01:30.042962+00:00",
+  "generated_at": "2026-12-12T10:01:21.880046+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -228,6 +228,15 @@
       "color": "#dc2626"
     },
     {
+      "title": "M 4.9 - 12 km ESE of Bukid, Philippines",
+      "subtitle": "12 km ESE of Bukid, Philippines",
+      "body": "Mag: 4.9; Time Utc: 2026-12-12 09:27 UTC; Depth Km: 207.32",
+      "lat": 5.5154,
+      "lon": 125.4989,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.9 - 120 km SSE of Sarangani, Philippines",
       "subtitle": "120 km SSE of Sarangani, Philippines",
       "body": "Mag: 4.9; Time Utc: 2026-12-11 16:24 UTC; Depth Km: 88.83",
@@ -417,6 +426,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+      "subtitle": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+      "body": "Mag: 4.7; Time Utc: 2026-12-12 07:01 UTC; Depth Km: 38.48",
+      "lat": 39.5336,
+      "lon": 49.3624,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.7 - 145 km S of Isangel, Vanuatu",
       "subtitle": "145 km S of Isangel, Vanuatu",
       "body": "Mag: 4.7; Time Utc: 2026-12-11 19:02 UTC; Depth Km: 35",
@@ -504,15 +522,6 @@
       "lat": 15.8995,
       "lon": -94.8877,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - South Sandwich Islands region",
-      "subtitle": "South Sandwich Islands region",
-      "body": "Mag: 4.7; Time Utc: 2026-12-05 09:17 UTC; Depth Km: 106.76",
-      "lat": -58.0236,
-      "lon": -25.8486,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
       "color": "#f97316"
     },
     {
@@ -662,9 +671,9 @@
     {
       "title": "M 4.6 - 55 km NNE of Tocopilla, Chile",
       "subtitle": "55 km NNE of Tocopilla, Chile",
-      "body": "Mag: 4.6; Time Utc: 2026-12-05 12:46 UTC; Depth Km: 69.56",
-      "lat": -21.605,
-      "lon": -70.0729,
+      "body": "Mag: 4.6; Time Utc: 2026-12-05 12:46 UTC; Depth Km: 76.26",
+      "lat": -21.6024,
+      "lon": -70.0635,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
       "color": "#f97316"
     },
@@ -846,24 +855,6 @@
       "lat": 54.0502,
       "lon": 159.2687,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 18 km W of Palora, Ecuador",
-      "subtitle": "18 km W of Palora, Ecuador",
-      "body": "Mag: 4.5; Time Utc: 2026-12-05 09:12 UTC; Depth Km: 150.26",
-      "lat": -1.7296,
-      "lon": -78.1291,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 6 km SE of Pondaguitan, Philippines",
-      "subtitle": "6 km SE of Pondaguitan, Philippines",
-      "body": "Mag: 4.5; Time Utc: 2026-12-05 09:03 UTC; Depth Km: 70.06",
-      "lat": 6.3273,
-      "lon": 126.2271,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwh",
       "color": "#f97316"
     },
     {
@@ -1431,15 +1422,6 @@
       "lat": 51.741,
       "lon": 176.661,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybhkqe",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.8 - 57 km NNW of Atka, Alaska",
-      "subtitle": "57 km NNW of Atka, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-05 09:27 UTC; Depth Km: 204.39",
-      "lat": 52.6895,
-      "lon": -174.459,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5mf",
       "color": "#eab308"
     },
     {
@@ -2655,6 +2637,15 @@
       "lat": 41.5643333333333,
       "lon": -109.873,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167541",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 68 km SSW of Kaktovik, Alaska",
+      "subtitle": "68 km SSW of Kaktovik, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-12 08:13 UTC; Depth Km: 18.51",
+      "lat": 69.531,
+      "lon": -143.9981,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ti",
       "color": "#22c55e"
     },
     {
@@ -3942,6 +3933,15 @@
       "lat": 51.9005,
       "lon": -177.193,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94538148",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 77 km E of Maneadero, B.C., MX",
+      "subtitle": "77 km E of Maneadero, B.C., MX",
+      "body": "Mag: 2.46; Time Utc: 2026-12-12 09:16 UTC; Depth Km: 4.86",
+      "lat": 31.58783,
+      "lon": -115.766,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589152",
       "color": "#22c55e"
     },
     {
