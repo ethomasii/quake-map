@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-11T23:01:16.818165+00:00",
+  "generated_at": "2026-12-12T01:01:20.200074+00:00",
   "points": [
     {
       "title": "M 6.1 - southern East Pacific Rise",
@@ -1254,6 +1254,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.1 - 36 km W of Adak, Alaska",
+      "subtitle": "36 km W of Adak, Alaska",
+      "body": "Mag: 4.1; Time Utc: 2026-12-12 00:14 UTC; Depth Km: 5",
+      "lat": 51.871,
+      "lon": -177.1658,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rr",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.1 - 289 km ESE of Attu Station, Alaska",
       "subtitle": "289 km ESE of Attu Station, Alaska",
       "body": "Mag: 4.1; Time Utc: 2026-12-11 19:44 UTC; Depth Km: 52.38",
@@ -1449,15 +1458,6 @@
       "lat": 51.888,
       "lon": -177.189,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yanntv",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.8 - 36 km SSW of Covenant Life, Alaska",
-      "subtitle": "36 km SSW of Covenant Life, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-04 23:50 UTC; Depth Km: 5",
-      "lat": 59.095,
-      "lon": -136.173,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahchd",
       "color": "#eab308"
     },
     {
@@ -1794,6 +1794,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-06 09:23 UTC; Depth Km: 6.5",
+      "lat": 51.742,
+      "lon": 177.247,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycwfhh",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.4 - 145 km S of Unalaska, Alaska",
       "subtitle": "145 km S of Unalaska, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-06 06:27 UTC; Depth Km: 5.9",
@@ -1980,15 +1989,6 @@
       "lat": 59.222,
       "lon": -152.337,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybirwg",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-05 00:12 UTC; Depth Km: 3.47",
-      "lat": 51.4922,
-      "lon": -179.9826,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvc",
       "color": "#eab308"
     },
     {
@@ -2208,6 +2208,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 234 km WSW of Adak, Alaska",
+      "subtitle": "234 km WSW of Adak, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-06 04:09 UTC; Depth Km: 8.2",
+      "lat": 51.508,
+      "lon": -179.968,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yclteq",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 33 km SSE of Perryville, Alaska",
       "subtitle": "33 km SSE of Perryville, Alaska",
       "body": "Mag: 3.2; Time Utc: 2026-12-06 03:28 UTC; Depth Km: 46.7",
@@ -2241,15 +2250,6 @@
       "lat": 59.77,
       "lon": -152.008,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yajldb",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 40 km SSW of Covenant Life, Alaska",
-      "subtitle": "40 km SSW of Covenant Life, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-04 23:10 UTC; Depth Km: 5",
-      "lat": 59.085,
-      "lon": -136.299,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaftsd",
       "color": "#eab308"
     },
     {
@@ -2622,6 +2622,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 231 km WSW of Adak, Alaska",
+      "subtitle": "231 km WSW of Adak, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-06 10:52 UTC; Depth Km: 11.4",
+      "lat": 51.509,
+      "lon": -179.93,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yczeke",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 33 km NE of Girdwood, Alaska",
       "subtitle": "33 km NE of Girdwood, Alaska",
       "body": "Mag: 3; Time Utc: 2026-12-06 02:14 UTC; Depth Km: 9.9",
@@ -2772,6 +2781,24 @@
       "lat": 65.5501,
       "lon": -143.9375,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2h",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 245 km W of Adak, Alaska",
+      "subtitle": "245 km W of Adak, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-06 05:14 UTC; Depth Km: 29.1",
+      "lat": 51.559,
+      "lon": 179.856,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycnwyq",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 232 km WSW of Adak, Alaska",
+      "subtitle": "232 km WSW of Adak, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-06 04:01 UTC; Depth Km: 13.1",
+      "lat": 51.491,
+      "lon": -179.935,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yclmco",
       "color": "#22c55e"
     },
     {
@@ -3015,6 +3042,15 @@
       "lat": 52.631,
       "lon": -166.541,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycqula",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 237 km W of Adak, Alaska",
+      "subtitle": "237 km W of Adak, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-06 04:28 UTC; Depth Km: 15.5",
+      "lat": 51.513,
+      "lon": 179.983,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycmjrt",
       "color": "#22c55e"
     },
     {
@@ -3342,15 +3378,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 31 km N of Paxson, Alaska",
-      "subtitle": "31 km N of Paxson, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-04 23:58 UTC; Depth Km: 1.1",
-      "lat": 63.369,
-      "lon": -145.531,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahiql",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 2 km S of Pinnacles, CA",
       "subtitle": "2 km S of Pinnacles, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-07 19:10 UTC; Depth Km: 0.23",
@@ -3591,15 +3618,6 @@
       "lat": 62.276,
       "lon": -149.797,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybvxuq",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 6 km E of Calumet, Oklahoma",
-      "subtitle": "6 km E of Calumet, Oklahoma",
-      "body": "Mag: 2.58; Time Utc: 2026-12-05 00:27 UTC; Depth Km: 6.41",
-      "lat": 35.61283333,
-      "lon": -98.04683333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026xtoy",
       "color": "#22c55e"
     },
     {
