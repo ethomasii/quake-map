@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T19:01:18.439355+00:00",
+  "generated_at": "2026-12-12T20:01:17.645792+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -453,15 +453,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - south of the Kermadec Islands",
-      "subtitle": "south of the Kermadec Islands",
-      "body": "Mag: 4.8; Time Utc: 2026-12-05 19:22 UTC; Depth Km: 10",
-      "lat": -32.3153,
-      "lon": -178.2411,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
       "subtitle": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
       "body": "Mag: 4.7; Time Utc: 2026-12-12 07:01 UTC; Depth Km: 38.48",
@@ -702,6 +693,15 @@
       "lat": 29.3134,
       "lon": 129.9919,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 173 km N of Lospalos, Timor Leste",
+      "subtitle": "173 km N of Lospalos, Timor Leste",
+      "body": "Mag: 4.5; Time Utc: 2026-12-12 16:16 UTC; Depth Km: 388.99",
+      "lat": -6.9536,
+      "lon": 126.96,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq",
       "color": "#f97316"
     },
     {
@@ -972,6 +972,15 @@
       "lat": 47.1105,
       "lon": 141.8845,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug01",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 287 km WNW of Houma, Tonga",
+      "subtitle": "287 km WNW of Houma, Tonga",
+      "body": "Mag: 4.3; Time Utc: 2026-12-12 19:16 UTC; Depth Km: 527.07",
+      "lat": -20.2988,
+      "lon": -177.9017,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wb",
       "color": "#f97316"
     },
     {
@@ -1323,6 +1332,24 @@
       "lat": 25.9402,
       "lon": 95.929,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug0b",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.0 - 46 km WSW of Santa Cruz, Chile",
+      "subtitle": "46 km WSW of Santa Cruz, Chile",
+      "body": "Mag: 4; Time Utc: 2026-12-12 16:35 UTC; Depth Km: 37.56",
+      "lat": -34.7793,
+      "lon": -71.8452,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vs",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.0 - 77 km NNW of Bela, Pakistan",
+      "subtitle": "77 km NNW of Bela, Pakistan",
+      "body": "Mag: 4; Time Utc: 2026-12-12 15:29 UTC; Depth Km: 36.84",
+      "lat": 26.89,
+      "lon": 66.055,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vh",
       "color": "#f97316"
     },
     {
@@ -1800,6 +1827,15 @@
       "lat": 52.6358,
       "lon": -166.5337,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjk",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 143 km NNE of Cruz Bay, U.S. Virgin Islands",
+      "subtitle": "143 km NNE of Cruz Bay, U.S. Virgin Islands",
+      "body": "Mag: 3.38; Time Utc: 2026-12-12 18:23 UTC; Depth Km: 29.42",
+      "lat": 19.5331666666667,
+      "lon": -64.2766666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541478",
       "color": "#eab308"
     },
     {
@@ -3294,15 +3330,6 @@
       "lat": 59.922,
       "lon": -152.765,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybyfrc",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 52 km ENE of Pedro Bay, Alaska",
-      "subtitle": "52 km ENE of Pedro Bay, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-05 19:43 UTC; Depth Km: 127.4",
-      "lat": 59.887,
-      "lon": -153.196,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybuvvr",
       "color": "#22c55e"
     },
     {
