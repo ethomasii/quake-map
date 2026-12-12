@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T08:01:17.897512+00:00",
+  "generated_at": "2026-12-12T09:01:30.042962+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -327,6 +327,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.8 - 29 km SW of San Luque\u00f1o, Mexico",
+      "subtitle": "29 km SW of San Luque\u00f1o, Mexico",
+      "body": "Mag: 4.8; Time Utc: 2026-12-12 07:59 UTC; Depth Km: 81.95",
+      "lat": 15.835,
+      "lon": -94.057,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.8 - 53 km E of Onagawa Ch\u014d, Japan",
       "subtitle": "53 km E of Onagawa Ch\u014d, Japan",
       "body": "Mag: 4.8; Time Utc: 2026-12-11 07:40 UTC; Depth Km: 55.52",
@@ -489,11 +498,11 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - 40 km SSE of San Mateo del Mar, Mexico",
-      "subtitle": "40 km SSE of San Mateo del Mar, Mexico",
-      "body": "Mag: 4.7; Time Utc: 2026-12-05 10:40 UTC; Depth Km: 50.22",
-      "lat": 15.863,
-      "lon": -94.8575,
+      "title": "M 4.7 - 35 km SSE of San Mateo del Mar, Mexico",
+      "subtitle": "35 km SSE of San Mateo del Mar, Mexico",
+      "body": "Mag: 4.7; Time Utc: 2026-12-05 10:40 UTC; Depth Km: 50.53",
+      "lat": 15.8995,
+      "lon": -94.8877,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
       "color": "#f97316"
     },
@@ -657,6 +666,15 @@
       "lat": -21.605,
       "lon": -70.0729,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - South Sandwich Islands region",
+      "subtitle": "South Sandwich Islands region",
+      "body": "Mag: 4.6; Time Utc: 2026-12-05 10:23 UTC; Depth Km: 10",
+      "lat": -59.3787,
+      "lon": -24.5172,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5mg",
       "color": "#f97316"
     },
     {
@@ -1209,12 +1227,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 274 km ESE of Attu Station, Alaska",
-      "subtitle": "274 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-05 08:06 UTC; Depth Km: 10",
-      "lat": 51.6602,
-      "lon": 176.7048,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy1",
+      "title": "M 4.2 - D'Entrecasteaux Islands region",
+      "subtitle": "D'Entrecasteaux Islands region",
+      "body": "Mag: 4.2; Time Utc: 2026-12-05 12:43 UTC; Depth Km: 10",
+      "lat": -10.018,
+      "lon": 154.21,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5mh",
       "color": "#f97316"
     },
     {
@@ -1416,6 +1434,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.8 - 57 km NNW of Atka, Alaska",
+      "subtitle": "57 km NNW of Atka, Alaska",
+      "body": "Mag: 3.8; Time Utc: 2026-12-05 09:27 UTC; Depth Km: 204.39",
+      "lat": 52.6895,
+      "lon": -174.459,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5mf",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.8 - 26 km WNW of Ludlow, CA",
       "subtitle": "26 km WNW of Ludlow, CA",
       "body": "Mag: 3.78; Time Utc: 2026-12-10 03:09 UTC; Depth Km: 1.61",
@@ -1476,15 +1503,6 @@
       "lat": 51.7094,
       "lon": 176.912,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1n",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.7 - 236 km WSW of Adak, Alaska",
-      "subtitle": "236 km WSW of Adak, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-05 12:35 UTC; Depth Km: 1.1",
-      "lat": 51.472,
-      "lon": -179.986,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybgoxv",
       "color": "#eab308"
     },
     {
@@ -1769,10 +1787,10 @@
     {
       "title": "M 3.4 - 234 km WSW of Adak, Alaska",
       "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-05 08:09 UTC; Depth Km: 8.49",
-      "lat": 51.4923,
-      "lon": -179.9715,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy4",
+      "body": "Mag: 3.4; Time Utc: 2026-12-05 12:35 UTC; Depth Km: 3.53",
+      "lat": 51.5076,
+      "lon": -179.9764,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy7",
       "color": "#eab308"
     },
     {
@@ -2991,15 +3009,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-05 08:44 UTC; Depth Km: 9.77",
-      "lat": 51.4935,
-      "lon": -179.9894,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy5",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 18 km SW of Toms Place, CA",
       "subtitle": "18 km SW of Toms Place, CA",
       "body": "Mag: 2.77; Time Utc: 2026-12-06 09:52 UTC; Depth Km: 3.22",
@@ -3024,6 +3033,15 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 28 km NW of Petersville, Alaska",
+      "subtitle": "28 km NW of Petersville, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-12 08:35 UTC; Depth Km: 85.4",
+      "lat": 62.645,
+      "lon": -151.223,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynwsse",
       "color": "#22c55e"
     },
     {
@@ -3330,6 +3348,15 @@
       "lat": 18.1501666666667,
       "lon": -67.2841666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 38 km SSE of Pedro Bay, Alaska",
+      "subtitle": "38 km SSE of Pedro Bay, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-12 08:47 UTC; Depth Km: 134.1",
+      "lat": 59.489,
+      "lon": -153.755,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynxcvr",
       "color": "#22c55e"
     },
     {
