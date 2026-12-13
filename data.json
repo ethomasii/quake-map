@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T05:01:17.600300+00:00",
+  "generated_at": "2026-12-13T06:01:26.309713+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1281,15 +1281,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 292 km ESE of Attu Station, Alaska",
-      "subtitle": "292 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-06 05:33 UTC; Depth Km: 10",
-      "lat": 51.6079,
-      "lon": 176.9547,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1u",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 76 km NE of Tonopah, Nevada",
       "subtitle": "76 km NE of Tonopah, Nevada",
       "body": "Mag: 4.11; Time Utc: 2026-12-06 23:30 UTC; Depth Km: 10",
@@ -1584,15 +1575,6 @@
       "lat": 51.672,
       "lon": 176.874,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygnenk",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 136 km S of Unalaska, Alaska",
-      "subtitle": "136 km S of Unalaska, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-06 05:08 UTC; Depth Km: 10.4",
-      "lat": 52.645,
-      "lon": -166.6034,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1r",
       "color": "#eab308"
     },
     {
@@ -2712,15 +2694,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-06 05:45 UTC; Depth Km: 11.18",
-      "lat": 51.5081,
-      "lon": -179.9832,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjg",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 15 km SW of Pa\u2018auilo, Hawaii",
       "subtitle": "15 km SW of Pa\u2018auilo, Hawaii",
       "body": "Mag: 2.86; Time Utc: 2026-12-07 21:52 UTC; Depth Km: 32.05",
@@ -3222,15 +3195,6 @@
       "lat": 52.588,
       "lon": -166.59,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycqcxo",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 234 km W of Adak, Alaska",
-      "subtitle": "234 km W of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-06 05:14 UTC; Depth Km: 10",
-      "lat": 51.5185,
-      "lon": -179.9779,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rg",
       "color": "#22c55e"
     },
     {
@@ -3906,15 +3870,6 @@
       "lat": 52.6805,
       "lon": -166.5885,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjn",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 52 km E of Ugashik, Alaska",
-      "subtitle": "52 km E of Ugashik, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 05:09 UTC; Depth Km: 122.9",
-      "lat": 57.579,
-      "lon": -156.53,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycnstm",
       "color": "#22c55e"
     },
     {
