@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T17:01:23.477195+00:00",
+  "generated_at": "2026-12-13T18:01:18.043679+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -54,15 +54,6 @@
       "lat": 65.228,
       "lon": -149.4,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.2 - 57 km NW of Baa, Indonesia",
-      "subtitle": "57 km NW of Baa, Indonesia",
-      "body": "Mag: 5.2; Time Utc: 2026-12-06 17:33 UTC; Depth Km: 55.58",
-      "lat": -10.3308,
-      "lon": 122.7149,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
       "color": "#dc2626"
     },
     {
@@ -381,6 +372,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.8 - 150 km W of Houma, Tonga",
+      "subtitle": "150 km W of Houma, Tonga",
+      "body": "Mag: 4.8; Time Utc: 2026-12-13 17:13 UTC; Depth Km: 232.82",
+      "lat": -21.2741,
+      "lon": -176.7433,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.8 - 131 km WSW of Nikolski, Alaska",
       "subtitle": "131 km WSW of Nikolski, Alaska",
       "body": "Mag: 4.8; Time Utc: 2026-12-12 21:22 UTC; Depth Km: 48.68",
@@ -459,6 +459,15 @@
       "lat": 52.2657,
       "lon": 158.6338,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - 19 km WNW of \u014ctsuchi, Japan",
+      "subtitle": "19 km WNW of \u014ctsuchi, Japan",
+      "body": "Mag: 4.7; Time Utc: 2026-12-13 16:53 UTC; Depth Km: 66.05",
+      "lat": 39.4607,
+      "lon": 141.7133,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
       "color": "#f97316"
     },
     {
@@ -1632,15 +1641,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 126 km S of Unalaska, Alaska",
-      "subtitle": "126 km S of Unalaska, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-06 17:33 UTC; Depth Km: 5.38",
-      "lat": 52.7434,
-      "lon": -166.6786,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5y",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
       "subtitle": "26 km SE of La Romana, Dominican Republic",
       "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
@@ -1836,15 +1836,6 @@
       "lat": 18.0758333333333,
       "lon": -68.1155,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541078",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 12 km NNE of Cabazon, CA",
-      "subtitle": "12 km NNE of Cabazon, CA",
-      "body": "Mag: 3.35; Time Utc: 2026-12-13 03:54 UTC; Depth Km: 15",
-      "lat": 34.016,
-      "lon": -116.74084,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472",
       "color": "#eab308"
     },
     {
@@ -2145,6 +2136,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.1 - 12 km NNE of Cabazon, CA",
+      "subtitle": "12 km NNE of Cabazon, CA",
+      "body": "Mag: 3.14; Time Utc: 2026-12-13 03:54 UTC; Depth Km: 15.76",
+      "lat": 34.01767,
+      "lon": -116.738,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 9 km WSW of Manhattan Beach, CA",
       "subtitle": "9 km WSW of Manhattan Beach, CA",
       "body": "Mag: 3.13; Time Utc: 2026-12-07 03:20 UTC; Depth Km: 11.39",
@@ -2295,15 +2295,6 @@
       "lat": 31.669,
       "lon": -104.198,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yaclpu",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 192 km WSW of Adak, Alaska",
-      "subtitle": "192 km WSW of Adak, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-06 17:50 UTC; Depth Km: 20.5",
-      "lat": 51.125,
-      "lon": -179.138,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydncpa",
       "color": "#eab308"
     },
     {
@@ -2694,6 +2685,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 91 km NNW of Karluk, Alaska",
+      "subtitle": "91 km NNW of Karluk, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-13 17:22 UTC; Depth Km: 114.7",
+      "lat": 58.352,
+      "lon": -154.942,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqkigt",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 49 km WNW of Anchor Point, Alaska",
       "subtitle": "49 km WNW of Anchor Point, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-13 06:40 UTC; Depth Km: 103",
@@ -3072,15 +3072,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 115 km E of Chignik, Alaska",
-      "subtitle": "115 km E of Chignik, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-06 17:39 UTC; Depth Km: 9.1",
-      "lat": 56.37,
-      "lon": -156.542,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydmtjb",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3150,6 +3141,15 @@
       "lat": 57.612,
       "lon": -156.104,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 77 km E of Maneadero, B.C., MX",
+      "subtitle": "77 km E of Maneadero, B.C., MX",
+      "body": "Mag: 2.6; Time Utc: 2026-12-12 09:16 UTC; Depth Km: 4.76",
+      "lat": 31.58817,
+      "lon": -115.76767,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589152",
       "color": "#22c55e"
     },
     {
@@ -3780,15 +3780,6 @@
       "lat": 51.9005,
       "lon": -177.193,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94538148",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 77 km E of Maneadero, B.C., MX",
-      "subtitle": "77 km E of Maneadero, B.C., MX",
-      "body": "Mag: 2.46; Time Utc: 2026-12-12 09:16 UTC; Depth Km: 4.86",
-      "lat": 31.58783,
-      "lon": -115.766,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589152",
       "color": "#22c55e"
     },
     {
