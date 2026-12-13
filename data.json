@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T16:01:17.708837+00:00",
+  "generated_at": "2026-12-13T17:01:23.477195+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -531,15 +531,6 @@
       "lat": 13.0304,
       "lon": 51.0584,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - Antarctic Peninsula",
-      "subtitle": "Antarctic Peninsula",
-      "body": "Mag: 4.7; Time Utc: 2026-12-06 16:17 UTC; Depth Km: 10",
-      "lat": -64.822,
-      "lon": -62.0425,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m",
       "color": "#f97316"
     },
     {
@@ -1125,15 +1116,6 @@
       "lat": 2.222,
       "lon": -99.2813,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhg7",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.3 - 282 km ESE of Attu Station, Alaska",
-      "subtitle": "282 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.3; Time Utc: 2026-12-06 16:02 UTC; Depth Km: 10",
-      "lat": 51.5576,
-      "lon": 176.7428,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5w",
       "color": "#f97316"
     },
     {
@@ -1809,15 +1791,6 @@
       "lat": 51.5509,
       "lon": 176.8936,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5z",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 59 km SSE of Boca de Yuma, Dominican Republic",
-      "subtitle": "59 km SSE of Boca de Yuma, Dominican Republic",
-      "body": "Mag: 3.4; Time Utc: 2026-12-06 16:44 UTC; Depth Km: 18.62",
-      "lat": 17.8901666666667,
-      "lon": -68.3835,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540928",
       "color": "#eab308"
     },
     {
