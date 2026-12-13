@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T15:01:30.417761+00:00",
+  "generated_at": "2026-12-13T16:01:17.708837+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -3105,15 +3105,6 @@
       "lat": 56.37,
       "lon": -156.542,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydmtjb",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 41 km E of Eagle Village, Alaska",
-      "subtitle": "41 km E of Eagle Village, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-06 15:36 UTC; Depth Km: 57",
-      "lat": 64.812,
-      "lon": -140.242,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydiqcg",
       "color": "#22c55e"
     },
     {
