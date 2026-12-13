@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T22:01:23.586971+00:00",
+  "generated_at": "2026-12-13T23:01:19.843206+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -12,11 +12,11 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.4 - 72 km ENE of Dingxi, China",
-      "subtitle": "72 km ENE of Dingxi, China",
+      "title": "M 5.4 - 79 km ENE of Dingxi, China",
+      "subtitle": "79 km ENE of Dingxi, China",
       "body": "Mag: 5.4; Time Utc: 2026-12-13 21:13 UTC; Depth Km: 10",
-      "lat": 35.9115,
-      "lon": 105.3053,
+      "lat": 35.8989,
+      "lon": 105.4051,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
       "color": "#dc2626"
     },
@@ -54,6 +54,15 @@
       "lat": 3.8238,
       "lon": 122.9091,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.2 - 2 km WSW of San Crist\u00f3bal Amatl\u00e1n, Mexico",
+      "subtitle": "2 km WSW of San Crist\u00f3bal Amatl\u00e1n, Mexico",
+      "body": "Mag: 5.2; Time Utc: 2026-12-13 22:09 UTC; Depth Km: 10",
+      "lat": 16.3067,
+      "lon": -96.4317,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
       "color": "#dc2626"
     },
     {
@@ -693,15 +702,6 @@
       "lat": -0.1038,
       "lon": 123.1042,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.6 - 120 km NNE of Cabodiongan, Philippines",
-      "subtitle": "120 km NNE of Cabodiongan, Philippines",
-      "body": "Mag: 4.6; Time Utc: 2026-12-06 22:22 UTC; Depth Km: 10",
-      "lat": 13.5785,
-      "lon": 125.6555,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b",
       "color": "#f97316"
     },
     {
@@ -2703,6 +2703,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 6 km N of Minto, Alaska",
+      "subtitle": "6 km N of Minto, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-13 22:06 UTC; Depth Km: 9.9",
+      "lat": 65.208,
+      "lon": -149.37,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtuqv",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 91 km NNW of Karluk, Alaska",
       "subtitle": "91 km NNW of Karluk, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-13 17:22 UTC; Depth Km: 114.7",
@@ -3081,15 +3090,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 142 km S of Unalaska, Alaska",
-      "subtitle": "142 km S of Unalaska, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-06 22:51 UTC; Depth Km: 1.1",
-      "lat": 52.605,
-      "lon": -166.274,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydxdnl",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3348,15 +3348,6 @@
       "lat": 53.626,
       "lon": -164.271,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydxwap",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 113 km ESE of Akutan, Alaska",
-      "subtitle": "113 km ESE of Akutan, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-06 22:56 UTC; Depth Km: 24.32",
-      "lat": 53.6724,
-      "lon": -164.2387,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5qs",
       "color": "#22c55e"
     },
     {
