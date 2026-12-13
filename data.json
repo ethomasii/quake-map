@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T02:01:21.609421+00:00",
+  "generated_at": "2026-12-13T03:01:24.757620+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -271,6 +271,15 @@
       "lon": -99.14,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 28 km SSW of Mendi, Papua New Guinea",
+      "subtitle": "28 km SSW of Mendi, Papua New Guinea",
+      "body": "Mag: 4.9; Time Utc: 2026-12-13 01:51 UTC; Depth Km: 10",
+      "lat": -6.381,
+      "lon": 143.5522,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 41 km WSW of Panguna, Papua New Guinea",
@@ -2613,15 +2622,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 33 km NE of Girdwood, Alaska",
-      "subtitle": "33 km NE of Girdwood, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-06 02:14 UTC; Depth Km: 9.9",
-      "lat": 61.119,
-      "lon": -148.655,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ychxkd",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 8 km WSW of Manhattan Beach, CA",
       "subtitle": "8 km WSW of Manhattan Beach, CA",
       "body": "Mag: 2.97; Time Utc: 2026-12-08 00:43 UTC; Depth Km: 12.33",
@@ -3573,15 +3573,6 @@
       "lat": 51.0148,
       "lon": -178.904,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjp",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 33 km S of Circle, Alaska",
-      "subtitle": "33 km S of Circle, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-06 02:28 UTC; Depth Km: 1.1",
-      "lat": 65.531,
-      "lon": -143.944,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycijgx",
       "color": "#22c55e"
     },
     {
