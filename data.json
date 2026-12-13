@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T07:01:19.350351+00:00",
+  "generated_at": "2026-12-13T08:01:23.060783+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -912,15 +912,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 98 km N of Baukau, Timor Leste",
-      "subtitle": "98 km N of Baukau, Timor Leste",
-      "body": "Mag: 4.5; Time Utc: 2026-12-06 07:15 UTC; Depth Km: 10.15",
-      "lat": -7.5879,
-      "lon": 126.3714,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina",
       "subtitle": "90 km W of San Antonio de los Cobres, Argentina",
       "body": "Mag: 4.4; Time Utc: 2026-12-12 09:37 UTC; Depth Km: 172.13",
@@ -1542,15 +1533,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 236 km WSW of Adak, Alaska",
-      "subtitle": "236 km WSW of Adak, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-13 06:11 UTC; Depth Km: 5.9",
-      "lat": 51.503,
-      "lon": -179.997,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypnymf",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 80 km SSE of King Cove, Alaska",
       "subtitle": "80 km SSE of King Cove, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-13 02:25 UTC; Depth Km: 7",
@@ -1602,6 +1584,15 @@
       "lat": 18.0763,
       "lon": -65.3566,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345000",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.5 - 78 km SE of Perryville, Alaska",
+      "subtitle": "78 km SE of Perryville, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-13 07:42 UTC; Depth Km: 13.6",
+      "lat": 55.523,
+      "lon": -158.105,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqzfw",
       "color": "#eab308"
     },
     {
@@ -1701,6 +1692,24 @@
       "lat": 39.303,
       "lon": -119.067,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927962",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 233 km W of Adak, Alaska",
+      "subtitle": "233 km W of Adak, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-13 06:11 UTC; Depth Km: 13.66",
+      "lat": 51.5231,
+      "lon": -179.9703,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yq",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 214 km WSW of Adak, Alaska",
+      "subtitle": "214 km WSW of Adak, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-13 04:23 UTC; Depth Km: 7.3",
+      "lat": 50.864,
+      "lon": -179.263,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypkjlj",
       "color": "#eab308"
     },
     {
@@ -2208,15 +2217,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 113 km WSW of Adak, Alaska",
-      "subtitle": "113 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 07:22 UTC; Depth Km: 35",
-      "lat": 51.3345,
-      "lon": -178.019,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhjw",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
       "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
       "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
@@ -2241,6 +2241,15 @@
       "lat": 19.9605,
       "lon": -155.835333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083422",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 234 km W of Adak, Alaska",
+      "subtitle": "234 km W of Adak, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-13 06:34 UTC; Depth Km: 10.4",
+      "lat": 51.5171,
+      "lon": -179.9727,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yu",
       "color": "#eab308"
     },
     {
@@ -2604,6 +2613,24 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 8 km NNW of Harding-Birch Lakes, Alaska",
+      "subtitle": "8 km NNW of Harding-Birch Lakes, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-13 07:07 UTC; Depth Km: 5",
+      "lat": 64.438,
+      "lon": -146.667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yppvjg",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 28 km E of Atka, Alaska",
+      "subtitle": "28 km E of Atka, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-13 05:02 UTC; Depth Km: 10",
+      "lat": 52.2045,
+      "lon": -173.7887,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yt",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - 14 km NNW of Lee Vining, CA",
       "subtitle": "14 km NNW of Lee Vining, CA",
       "body": "Mag: 2.9; Time Utc: 2026-12-12 21:49 UTC; Depth Km: 10.82",
@@ -2736,6 +2763,15 @@
       "lat": 38.5798,
       "lon": -118.2024,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927916",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 49 km WNW of Anchor Point, Alaska",
+      "subtitle": "49 km WNW of Anchor Point, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-13 06:40 UTC; Depth Km: 103",
+      "lat": 59.959,
+      "lon": -152.63,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypoxpc",
       "color": "#22c55e"
     },
     {
@@ -2907,24 +2943,6 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 50 km WNW of Anchor Point, Alaska",
-      "subtitle": "50 km WNW of Anchor Point, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 06:40 UTC; Depth Km: 103.1",
-      "lat": 59.962,
-      "lon": -152.647,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypoxpc",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 27 km NE of Atka, Alaska",
-      "subtitle": "27 km NE of Atka, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 05:02 UTC; Depth Km: 7.3",
-      "lat": 52.337,
-      "lon": -173.87,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yplrah",
       "color": "#22c55e"
     },
     {
@@ -3456,24 +3474,6 @@
       "lat": 55.385,
       "lon": -159.025,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydhimi",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 64 km SSE of Kokhanok, Alaska",
-      "subtitle": "64 km SSE of Kokhanok, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-06 07:35 UTC; Depth Km: 131",
-      "lat": 58.886,
-      "lon": -154.456,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycsozx",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 36 km W of Adak, Alaska",
-      "subtitle": "36 km W of Adak, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-06 07:24 UTC; Depth Km: 3.07",
-      "lat": 51.8754,
-      "lon": -177.1622,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw2",
       "color": "#22c55e"
     },
     {
