@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T01:01:20.247994+00:00",
+  "generated_at": "2026-12-13T02:01:21.609421+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -153,6 +153,15 @@
       "lat": 51.4854,
       "lon": 176.4513,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.0 - Mariana Islands region",
+      "subtitle": "Mariana Islands region",
+      "body": "Mag: 5; Time Utc: 2026-12-13 01:15 UTC; Depth Km: 150.12",
+      "lat": 21.783,
+      "lon": 143.9904,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
       "color": "#dc2626"
     },
     {
@@ -714,6 +723,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 36 km WNW of Ollag\u00fce, Chile",
+      "subtitle": "36 km WNW of Ollag\u00fce, Chile",
+      "body": "Mag: 4.5; Time Utc: 2026-12-13 00:32 UTC; Depth Km: 138.38",
+      "lat": -21.1518,
+      "lon": -68.6009,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 268 km NW of Abepura, Indonesia",
       "subtitle": "268 km NW of Abepura, Indonesia",
       "body": "Mag: 4.5; Time Utc: 2026-12-12 19:38 UTC; Depth Km: 10",
@@ -1263,15 +1281,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 27 km S of Circle, Alaska",
-      "subtitle": "27 km S of Circle, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-06 01:48 UTC; Depth Km: 5",
-      "lat": 65.579,
-      "lon": -143.958,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ychaxe",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 76 km NE of Tonopah, Nevada",
       "subtitle": "76 km NE of Tonopah, Nevada",
       "body": "Mag: 4.11; Time Utc: 2026-12-06 23:30 UTC; Depth Km: 10",
@@ -1389,15 +1398,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 3.9 - 237 km W of Adak, Alaska",
-      "subtitle": "237 km W of Adak, Alaska",
-      "body": "Mag: 3.9; Time Utc: 2026-12-12 22:59 UTC; Depth Km: 4.6",
-      "lat": 51.508,
-      "lon": 179.986,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yozojn",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.9 - 0 km S of La Romana, Dominican Republic",
       "subtitle": "0 km S of La Romana, Dominican Republic",
       "body": "Mag: 3.85; Time Utc: 2026-12-11 00:35 UTC; Depth Km: 92",
@@ -1479,6 +1479,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.7 - 234 km WSW of Adak, Alaska",
+      "subtitle": "234 km WSW of Adak, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-12 22:59 UTC; Depth Km: 10",
+      "lat": 51.5047,
+      "lon": -179.9761,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xd",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 197 km SSE of Unalaska, Alaska",
       "subtitle": "197 km SSE of Unalaska, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-12 17:57 UTC; Depth Km: 22.1",
@@ -1539,15 +1548,6 @@
       "lat": 33.84033,
       "lon": -118.49833,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 236 km WSW of Adak, Alaska",
-      "subtitle": "236 km WSW of Adak, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-13 00:09 UTC; Depth Km: 6.8",
-      "lat": 51.495,
-      "lon": 179.997,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypbxgf",
       "color": "#eab308"
     },
     {
@@ -1701,6 +1701,15 @@
       "lat": 39.303,
       "lon": -119.067,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927962",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 236 km W of Adak, Alaska",
+      "subtitle": "236 km W of Adak, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-13 00:09 UTC; Depth Km: 10",
+      "lat": 51.5153,
+      "lon": 179.9984,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xf",
       "color": "#eab308"
     },
     {
@@ -2250,15 +2259,6 @@
       "lat": 55.636,
       "lon": -158.935,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yckjsb",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 01:04 UTC; Depth Km: 4.6",
-      "lat": 51.5,
-      "lon": -179.973,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycfkzc",
       "color": "#eab308"
     },
     {
@@ -2820,6 +2820,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 59 km S of Whites City, New Mexico",
+      "subtitle": "59 km S of Whites City, New Mexico",
+      "body": "Mag: 2.8; Time Utc: 2026-12-13 00:57 UTC; Depth Km: 5.02",
+      "lat": 31.641,
+      "lon": -104.408,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylfdsi",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 212 km WNW of Bandon, Oregon",
       "subtitle": "212 km WNW of Bandon, Oregon",
       "body": "Mag: 2.8; Time Utc: 2026-12-12 08:43 UTC; Depth Km: 10",
@@ -2970,15 +2979,6 @@
       "lat": 51.513,
       "lon": 179.983,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycmjrt",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 43 km W of Cantwell, Alaska",
-      "subtitle": "43 km W of Cantwell, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-06 01:22 UTC; Depth Km: 107.5",
-      "lat": 63.456,
-      "lon": -149.808,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycgegf",
       "color": "#22c55e"
     },
     {
