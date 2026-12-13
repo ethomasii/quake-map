@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T04:01:19.492324+00:00",
+  "generated_at": "2026-12-13T05:01:17.600300+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -2244,33 +2244,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 04:39 UTC; Depth Km: 1.9",
-      "lat": 51.489,
-      "lon": -179.987,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycmsyv",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 233 km WSW of Adak, Alaska",
-      "subtitle": "233 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 04:22 UTC; Depth Km: 1.3",
-      "lat": 51.489,
-      "lon": -179.946,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycmeqx",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 04:09 UTC; Depth Km: 8.2",
-      "lat": 51.508,
-      "lon": -179.968,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yclteq",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
       "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
       "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
@@ -2748,15 +2721,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 232 km WSW of Adak, Alaska",
-      "subtitle": "232 km WSW of Adak, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-06 04:01 UTC; Depth Km: 13.1",
-      "lat": 51.491,
-      "lon": -179.935,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yclmco",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 15 km SW of Pa\u2018auilo, Hawaii",
       "subtitle": "15 km SW of Pa\u2018auilo, Hawaii",
       "body": "Mag: 2.86; Time Utc: 2026-12-07 21:52 UTC; Depth Km: 32.05",
@@ -2961,15 +2925,6 @@
       "lat": 65.486,
       "lon": -143.982,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycqzae",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 237 km W of Adak, Alaska",
-      "subtitle": "237 km W of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-06 04:28 UTC; Depth Km: 15.5",
-      "lat": 51.513,
-      "lon": 179.983,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycmjrt",
       "color": "#22c55e"
     },
     {
