@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T03:01:24.757620+00:00",
+  "generated_at": "2026-12-13T04:01:19.492324+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1911,6 +1911,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - 12 km NNE of Cabazon, CA",
+      "subtitle": "12 km NNE of Cabazon, CA",
+      "body": "Mag: 3.35; Time Utc: 2026-12-13 03:54 UTC; Depth Km: 15",
+      "lat": 34.016,
+      "lon": -116.74084,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 73 km N of Cruz Bay, U.S. Virgin Islands",
       "subtitle": "73 km N of Cruz Bay, U.S. Virgin Islands",
       "body": "Mag: 3.34; Time Utc: 2026-12-06 06:57 UTC; Depth Km: 34.85",
@@ -2259,15 +2268,6 @@
       "lat": 51.508,
       "lon": -179.968,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yclteq",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 33 km SSE of Perryville, Alaska",
-      "subtitle": "33 km SSE of Perryville, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 03:28 UTC; Depth Km: 46.7",
-      "lat": 55.636,
-      "lon": -158.935,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yckjsb",
       "color": "#eab308"
     },
     {
@@ -2754,15 +2754,6 @@
       "lat": 51.491,
       "lon": -179.935,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yclmco",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 79 km SE of Cantwell, Alaska",
-      "subtitle": "79 km SE of Cantwell, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-06 03:06 UTC; Depth Km: 66",
-      "lat": 62.921,
-      "lon": -147.764,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycjqia",
       "color": "#22c55e"
     },
     {
@@ -3330,6 +3321,15 @@
       "lat": 18.1501666666667,
       "lon": -67.2841666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 44 km W of Nanwalek, Alaska",
+      "subtitle": "44 km W of Nanwalek, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-13 03:43 UTC; Depth Km: 72.6",
+      "lat": 59.423,
+      "lon": -152.7,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypjajo",
       "color": "#22c55e"
     },
     {
