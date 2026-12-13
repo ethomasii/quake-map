@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T18:01:18.043679+00:00",
+  "generated_at": "2026-12-13T19:01:14.022884+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -54,6 +54,15 @@
       "lat": 65.228,
       "lon": -149.4,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.1 - 144 km ESE of Kimbe, Papua New Guinea",
+      "subtitle": "144 km ESE of Kimbe, Papua New Guinea",
+      "body": "Mag: 5.1; Time Utc: 2026-12-13 18:15 UTC; Depth Km: 10",
+      "lat": -6.1878,
+      "lon": 151.2795,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
       "color": "#dc2626"
     },
     {
@@ -243,15 +252,6 @@
       "lat": 15.697,
       "lon": -91.8821,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.0 - west of the Galapagos Islands",
-      "subtitle": "west of the Galapagos Islands",
-      "body": "Mag: 5; Time Utc: 2026-12-06 18:31 UTC; Depth Km: 10",
-      "lat": 2.1259,
-      "lon": -99.14,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
       "color": "#dc2626"
     },
     {
@@ -1632,15 +1632,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-06 18:06 UTC; Depth Km: 8.4",
-      "lat": 52.11,
-      "lon": 177.181,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydnqzw",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
       "subtitle": "26 km SE of La Romana, Dominican Republic",
       "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
@@ -1971,15 +1962,6 @@
       "lat": 18.884,
       "lon": -65.025,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541233",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 83 km NW of San Antonio, Puerto Rico",
-      "subtitle": "83 km NW of San Antonio, Puerto Rico",
-      "body": "Mag: 3.24; Time Utc: 2026-12-06 18:53 UTC; Depth Km: 25.91",
-      "lat": 18.9853333333333,
-      "lon": -67.6958333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540938",
       "color": "#eab308"
     },
     {
@@ -3378,6 +3360,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.5 - 10 km W of Boonville, CA",
+      "subtitle": "10 km W of Boonville, CA",
+      "body": "Mag: 2.51; Time Utc: 2026-12-13 18:20 UTC; Depth Km: 2.45",
+      "lat": 39.0178337097168,
+      "lon": -123.479164123535,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477796",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.5 - 8 km NW of Pinnacles, CA",
       "subtitle": "8 km NW of Pinnacles, CA",
       "body": "Mag: 2.51; Time Utc: 2026-12-11 12:47 UTC; Depth Km: 7.39",
@@ -3699,33 +3690,6 @@
       "lat": 53.373,
       "lon": -165.286,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydpyvp",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 57 km S of Whites City, New Mexico",
-      "subtitle": "57 km S of Whites City, New Mexico",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 18:46 UTC; Depth Km: 5.79",
-      "lat": 31.66,
-      "lon": -104.413,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xzsnjm",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 53 km SSW of Adak, Alaska",
-      "subtitle": "53 km SSW of Adak, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 18:46 UTC; Depth Km: 36.5",
-      "lat": 51.402,
-      "lon": -176.791,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydoztu",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 64 km NNE of Petersville, Alaska",
-      "subtitle": "64 km NNE of Petersville, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 18:20 UTC; Depth Km: 104",
-      "lat": 63.052,
-      "lon": -150.441,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydodce",
       "color": "#22c55e"
     },
     {
