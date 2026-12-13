@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T19:01:14.022884+00:00",
+  "generated_at": "2026-12-13T20:01:19.558630+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -9,6 +9,15 @@
       "lat": -48.8764,
       "lon": 123.7123,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.5 - 293 km SE of Attu Station, Alaska",
+      "subtitle": "293 km SE of Attu Station, Alaska",
+      "body": "Mag: 5.5; Time Utc: 2026-12-13 19:45 UTC; Depth Km: 24.8",
+      "lat": 51.288,
+      "lon": 176.64,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqpcvr",
       "color": "#dc2626"
     },
     {
@@ -363,15 +372,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.9 - 123 km ENE of Turpan, China",
-      "subtitle": "123 km ENE of Turpan, China",
-      "body": "Mag: 4.9; Time Utc: 2026-12-06 19:26 UTC; Depth Km: 10",
-      "lat": 43.2151,
-      "lon": 90.6566,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.8 - 150 km W of Houma, Tonga",
       "subtitle": "150 km W of Houma, Tonga",
       "body": "Mag: 4.8; Time Utc: 2026-12-13 17:13 UTC; Depth Km: 232.82",
@@ -450,15 +450,6 @@
       "lat": -11.6247,
       "lon": 166.1964,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - 75 km SSE of Vilyuchinsk, Russia",
-      "subtitle": "75 km SSE of Vilyuchinsk, Russia",
-      "body": "Mag: 4.8; Time Utc: 2026-12-06 19:50 UTC; Depth Km: 75.9",
-      "lat": 52.2657,
-      "lon": 158.6338,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g",
       "color": "#f97316"
     },
     {
@@ -1767,24 +1758,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 54 km NW of Toyah, Texas",
-      "subtitle": "54 km NW of Toyah, Texas",
-      "body": "Mag: 3.4; Time Utc: 2026-12-06 19:42 UTC; Depth Km: 7.07",
-      "lat": 31.67,
-      "lon": -104.187,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xzuivf",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 291 km ESE of Attu Station, Alaska",
-      "subtitle": "291 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-06 19:14 UTC; Depth Km: 10",
-      "lat": 51.5509,
-      "lon": 176.8936,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5z",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 143 km NNE of Cruz Bay, U.S. Virgin Islands",
       "subtitle": "143 km NNE of Cruz Bay, U.S. Virgin Islands",
       "body": "Mag: 3.38; Time Utc: 2026-12-12 18:23 UTC; Depth Km: 29.42",
@@ -1908,15 +1881,6 @@
       "lat": 59.412,
       "lon": -138.527,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yeitpe",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-06 19:50 UTC; Depth Km: 9.5",
-      "lat": 51.952,
-      "lon": 177.388,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydrcpo",
       "color": "#eab308"
     },
     {
@@ -2307,15 +2271,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 1 km NNE of Palomas, Puerto Rico",
-      "subtitle": "1 km NNE of Palomas, Puerto Rico",
-      "body": "Mag: 3.02; Time Utc: 2026-12-06 19:30 UTC; Depth Km: 17.17",
-      "lat": 18.0276666666667,
-      "lon": -66.8695,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540953",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 59 km S of Whites City, New Mexico",
       "subtitle": "59 km S of Whites City, New Mexico",
       "body": "Mag: 3; Time Utc: 2026-12-13 08:44 UTC; Depth Km: 6.82",
@@ -2457,15 +2412,6 @@
       "lat": 51.8853,
       "lon": 177.1366,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhbj",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 54 km NW of Toyah, Texas",
-      "subtitle": "54 km NW of Toyah, Texas",
-      "body": "Mag: 3; Time Utc: 2026-12-06 19:28 UTC; Depth Km: 6.29",
-      "lat": 31.672,
-      "lon": -104.193,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xztxre",
       "color": "#eab308"
     },
     {
@@ -3672,24 +3618,6 @@
       "lat": 31.67,
       "lon": -104.193,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xzvfqd",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 60 km S of Whites City, New Mexico",
-      "subtitle": "60 km S of Whites City, New Mexico",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 19:47 UTC; Depth Km: 7.02",
-      "lat": 31.629,
-      "lon": -104.334,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xzunyo",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 90 km SSE of Akutan, Alaska",
-      "subtitle": "90 km SSE of Akutan, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 19:15 UTC; Depth Km: 18.5",
-      "lat": 53.373,
-      "lon": -165.286,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydpyvp",
       "color": "#22c55e"
     },
     {
