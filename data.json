@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T10:01:19.224595+00:00",
+  "generated_at": "2026-12-13T11:01:20.872150+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -495,15 +495,6 @@
       "lat": -9.7111,
       "lon": 154.4747,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - Fiji region",
-      "subtitle": "Fiji region",
-      "body": "Mag: 4.8; Time Utc: 2026-12-06 10:00 UTC; Depth Km: 587.51",
-      "lat": -21.7993,
-      "lon": -179.8082,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a",
       "color": "#f97316"
     },
     {
@@ -1026,15 +1017,6 @@
       "lat": 38.5892,
       "lon": 44.7077,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.4 - 33 km NNE of Isangel, Vanuatu",
-      "subtitle": "33 km NNE of Isangel, Vanuatu",
-      "body": "Mag: 4.4; Time Utc: 2026-12-06 10:05 UTC; Depth Km: 258.2",
-      "lat": -19.2728,
-      "lon": 169.4209,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ng",
       "color": "#f97316"
     },
     {
@@ -1701,15 +1683,6 @@
       "lat": 52.7434,
       "lon": -166.6786,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5y",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 291 km ESE of Attu Station, Alaska",
-      "subtitle": "291 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-06 10:08 UTC; Depth Km: 9.2",
-      "lat": 51.6536,
-      "lon": 176.9833,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhk0",
       "color": "#eab308"
     },
     {
@@ -2586,15 +2559,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 231 km WSW of Adak, Alaska",
-      "subtitle": "231 km WSW of Adak, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-06 10:52 UTC; Depth Km: 11.4",
-      "lat": 51.509,
-      "lon": -179.93,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yczeke",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 8 km WSW of Manhattan Beach, CA",
       "subtitle": "8 km WSW of Manhattan Beach, CA",
       "body": "Mag: 2.97; Time Utc: 2026-12-08 00:43 UTC; Depth Km: 12.33",
@@ -2934,15 +2898,6 @@
       "lat": 42.5155,
       "lon": -111.8379,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugqw",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 54 km SSE of Denali National Park, Alaska",
-      "subtitle": "54 km SSE of Denali National Park, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-06 10:55 UTC; Depth Km: 133.8",
-      "lat": 63.114,
-      "lon": -151.198,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yczgmi",
       "color": "#22c55e"
     },
     {
@@ -3537,6 +3492,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 46 km NNW of Petersville, Alaska",
+      "subtitle": "46 km NNW of Petersville, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-13 10:38 UTC; Depth Km: 109.2",
+      "lat": 62.897,
+      "lon": -151.016,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypwvua",
       "color": "#22c55e"
     },
     {
