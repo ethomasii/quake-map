@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T11:01:20.872150+00:00",
+  "generated_at": "2026-12-13T12:01:20.313808+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -489,15 +489,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - D'Entrecasteaux Islands region",
-      "subtitle": "D'Entrecasteaux Islands region",
-      "body": "Mag: 4.8; Time Utc: 2026-12-06 11:40 UTC; Depth Km: 10",
-      "lat": -9.7111,
-      "lon": 154.4747,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
       "subtitle": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
       "body": "Mag: 4.7; Time Utc: 2026-12-12 07:01 UTC; Depth Km: 38.48",
@@ -729,6 +720,15 @@
       "lat": -8.7882,
       "lon": 124.1377,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 110 km SW of Brisas Barra de Suchiate, Mexico",
+      "subtitle": "110 km SW of Brisas Barra de Suchiate, Mexico",
+      "body": "Mag: 4.5; Time Utc: 2026-12-13 10:34 UTC; Depth Km: 10",
+      "lat": 13.8559,
+      "lon": -92.98,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zs",
       "color": "#f97316"
     },
     {
@@ -2694,15 +2694,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 234 km W of Adak, Alaska",
-      "subtitle": "234 km W of Adak, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-06 11:13 UTC; Depth Km: 10",
-      "lat": 51.5207,
-      "lon": -179.9764,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhk2",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 15 km SW of Pa\u2018auilo, Hawaii",
       "subtitle": "15 km SW of Pa\u2018auilo, Hawaii",
       "body": "Mag: 2.86; Time Utc: 2026-12-07 21:52 UTC; Depth Km: 32.05",
@@ -3438,6 +3429,15 @@
       "lat": 55.385,
       "lon": -159.025,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydhimi",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 10 km E of P\u0101hala, Hawaii",
+      "subtitle": "10 km E of P\u0101hala, Hawaii",
+      "body": "Mag: 2.57; Time Utc: 2026-12-13 11:11 UTC; Depth Km: 29.8",
+      "lat": 19.2064990997314,
+      "lon": -155.380172729492,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084167",
       "color": "#22c55e"
     },
     {
