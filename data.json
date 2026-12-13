@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T13:01:29.180156+00:00",
+  "generated_at": "2026-12-13T14:01:16.491261+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -462,6 +462,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.7 - 43 km NNW of Malfa, Italy",
+      "subtitle": "43 km NNW of Malfa, Italy",
+      "body": "Mag: 4.7; Time Utc: 2026-12-13 13:27 UTC; Depth Km: 299.12",
+      "lat": 38.9154,
+      "lon": 14.5833,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
       "subtitle": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
       "body": "Mag: 4.7; Time Utc: 2026-12-12 07:01 UTC; Depth Km: 38.48",
@@ -531,15 +540,6 @@
       "lat": -64.822,
       "lon": -62.0425,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - 266 km ESE of Attu Station, Alaska",
-      "subtitle": "266 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.7; Time Utc: 2026-12-06 13:24 UTC; Depth Km: 10",
-      "lat": 51.6462,
-      "lon": 176.5695,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3u",
       "color": "#f97316"
     },
     {
@@ -696,12 +696,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 52 km NNW of Pante Makasar, Timor Leste",
-      "subtitle": "52 km NNW of Pante Makasar, Timor Leste",
-      "body": "Mag: 4.6; Time Utc: 2026-12-06 13:50 UTC; Depth Km: 126.5",
-      "lat": -8.7882,
-      "lon": 124.1377,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40",
+      "title": "M 4.5 - 253 km NNE of Lospalos, Timor Leste",
+      "subtitle": "253 km NNE of Lospalos, Timor Leste",
+      "body": "Mag: 4.5; Time Utc: 2026-12-13 13:06 UTC; Depth Km: 304.53",
+      "lat": -6.5506,
+      "lon": 128.169,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h",
       "color": "#f97316"
     },
     {
@@ -1974,15 +1974,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-06 13:13 UTC; Depth Km: 100.3",
-      "lat": 51.83,
-      "lon": 178.407,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yddwhs",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 20 km WNW of Aguadilla, Puerto Rico",
       "subtitle": "20 km WNW of Aguadilla, Puerto Rico",
       "body": "Mag: 3.29; Time Utc: 2026-12-13 12:27 UTC; Depth Km: 21.18",
@@ -2577,6 +2568,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 69 km ENE of Chignik, Alaska",
+      "subtitle": "69 km ENE of Chignik, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-13 13:01 UTC; Depth Km: 62.2",
+      "lat": 56.435,
+      "lon": -157.3,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqbqdg",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - 8 km NNW of Harding-Birch Lakes, Alaska",
       "subtitle": "8 km NNW of Harding-Birch Lakes, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-13 07:07 UTC; Depth Km: 5",
@@ -3141,15 +3141,6 @@
       "lat": 52.675,
       "lon": -166.543,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydgxlt",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 37 km W of Mentone, Texas",
-      "subtitle": "37 km W of Mentone, Texas",
-      "body": "Mag: 2.7; Time Utc: 2026-12-06 13:49 UTC; Depth Km: 7.91",
-      "lat": 31.714,
-      "lon": -103.994,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xziqck",
       "color": "#22c55e"
     },
     {
