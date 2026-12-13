@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T08:01:23.060783+00:00",
+  "generated_at": "2026-12-13T09:01:22.846219+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -81,6 +81,15 @@
       "lat": -22.0207,
       "lon": 170.2432,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.1 - 15 km SW of Lata, Solomon Islands",
+      "subtitle": "15 km SW of Lata, Solomon Islands",
+      "body": "Mag: 5.1; Time Utc: 2026-12-13 08:39 UTC; Depth Km: 10",
+      "lat": -10.8235,
+      "lon": 165.6932,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
       "color": "#dc2626"
     },
     {
@@ -570,6 +579,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.6 - 64 km SW of Merizo Village, Guam",
+      "subtitle": "64 km SW of Merizo Village, Guam",
+      "body": "Mag: 4.6; Time Utc: 2026-12-13 07:52 UTC; Depth Km: 6.99",
+      "lat": 12.8571,
+      "lon": 144.2507,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.6 - 54 km S of Shikotan, Russia",
       "subtitle": "54 km S of Shikotan, Russia",
       "body": "Mag: 4.6; Time Utc: 2026-12-12 16:57 UTC; Depth Km: 51.44",
@@ -1002,6 +1020,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 33 km NNE of Isangel, Vanuatu",
+      "subtitle": "33 km NNE of Isangel, Vanuatu",
+      "body": "Mag: 4.4; Time Utc: 2026-12-06 10:05 UTC; Depth Km: 258.2",
+      "lat": -19.2728,
+      "lon": 169.4209,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ng",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.3 - 287 km WNW of Houma, Tonga",
       "subtitle": "287 km WNW of Houma, Tonga",
       "body": "Mag: 4.3; Time Utc: 2026-12-12 19:16 UTC; Depth Km: 527.07",
@@ -1137,6 +1164,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.3 - 11 km W of Hihifo, Tonga",
+      "subtitle": "11 km W of Hihifo, Tonga",
+      "body": "Mag: 4.3; Time Utc: 2026-12-06 09:17 UTC; Depth Km: 105.99",
+      "lat": -15.9556,
+      "lon": -173.9061,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ne",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.2 - 23 km NNE of Semboku, Japan",
       "subtitle": "23 km NNE of Semboku, Japan",
       "body": "Mag: 4.2; Time Utc: 2026-12-12 22:09 UTC; Depth Km: 10",
@@ -1251,15 +1287,6 @@
       "lat": -28.9126,
       "lon": -71.4574,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug42",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 20 km ENE of La Playa, Mexico",
-      "subtitle": "20 km ENE of La Playa, Mexico",
-      "body": "Mag: 4.2; Time Utc: 2026-12-06 08:42 UTC; Depth Km: 10",
-      "lat": 23.102,
-      "lon": -109.47,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug32",
       "color": "#f97316"
     },
     {
@@ -1425,15 +1452,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.8 - 288 km ESE of Attu Station, Alaska",
-      "subtitle": "288 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-06 10:08 UTC; Depth Km: 5",
-      "lat": 51.639,
-      "lon": 176.926,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycxsnt",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.8 - 26 km WNW of Ludlow, CA",
       "subtitle": "26 km WNW of Ludlow, CA",
       "body": "Mag: 3.78; Time Utc: 2026-12-10 03:09 UTC; Depth Km: 1.61",
@@ -1587,6 +1605,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.5 - 9 km SSW of Port Lions, Alaska",
+      "subtitle": "9 km SSW of Port Lions, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-13 08:47 UTC; Depth Km: 47.3",
+      "lat": 57.786,
+      "lon": -152.92,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yptdzz",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.5 - 78 km SE of Perryville, Alaska",
       "subtitle": "78 km SE of Perryville, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-13 07:42 UTC; Depth Km: 13.6",
@@ -1674,6 +1701,15 @@
       "lat": 52.7434,
       "lon": -166.6786,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5y",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.5 - 291 km ESE of Attu Station, Alaska",
+      "subtitle": "291 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-06 10:08 UTC; Depth Km: 9.2",
+      "lat": 51.6536,
+      "lon": 176.9833,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhk0",
       "color": "#eab308"
     },
     {
@@ -2007,15 +2043,6 @@
       "lat": 51.83,
       "lon": 178.407,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yddwhs",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-06 11:13 UTC; Depth Km: 1.4",
-      "lat": 51.491,
-      "lon": -179.976,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yczwod",
       "color": "#eab308"
     },
     {
@@ -2424,6 +2451,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 59 km S of Whites City, New Mexico",
+      "subtitle": "59 km S of Whites City, New Mexico",
+      "body": "Mag: 3; Time Utc: 2026-12-13 08:44 UTC; Depth Km: 6.82",
+      "lat": 31.645,
+      "lon": -104.463,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylupuq",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 60 km S of Whites City, New Mexico",
       "subtitle": "60 km S of Whites City, New Mexico",
       "body": "Mag: 3; Time Utc: 2026-12-13 06:12 UTC; Depth Km: 6.41",
@@ -2538,15 +2574,6 @@
       "lat": 51.5171,
       "lon": -179.9725,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh4t",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 299 km ESE of Attu Station, Alaska",
-      "subtitle": "299 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-08 06:39 UTC; Depth Km: 10.9",
-      "lat": 51.915,
-      "lon": 177.319,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygiucw",
       "color": "#eab308"
     },
     {
@@ -2709,6 +2736,24 @@
       "lat": 51.5,
       "lon": -179.969,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygjqbf",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 298 km ESE of Attu Station, Alaska",
+      "subtitle": "298 km ESE of Attu Station, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-08 06:39 UTC; Depth Km: 12.42",
+      "lat": 51.9299,
+      "lon": 177.3112,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhbp",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 234 km W of Adak, Alaska",
+      "subtitle": "234 km W of Adak, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-06 11:13 UTC; Depth Km: 10",
+      "lat": 51.5207,
+      "lon": -179.9764,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhk2",
       "color": "#22c55e"
     },
     {
@@ -3195,15 +3240,6 @@
       "lat": 31.714,
       "lon": -103.994,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xziqck",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 88 km E of Akutan, Alaska",
-      "subtitle": "88 km E of Akutan, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-06 08:56 UTC; Depth Km: 9.6",
-      "lat": 54.133,
-      "lon": -164.424,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycvhtp",
       "color": "#22c55e"
     },
     {
