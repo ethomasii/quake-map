@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T20:01:19.558630+00:00",
+  "generated_at": "2026-12-13T21:01:17.316668+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -12,12 +12,12 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.5 - 293 km SE of Attu Station, Alaska",
-      "subtitle": "293 km SE of Attu Station, Alaska",
-      "body": "Mag: 5.5; Time Utc: 2026-12-13 19:45 UTC; Depth Km: 24.8",
-      "lat": 51.288,
-      "lon": 176.64,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqpcvr",
+      "title": "M 5.4 - 266 km ESE of Attu Station, Alaska",
+      "subtitle": "266 km ESE of Attu Station, Alaska",
+      "body": "Mag: 5.4; Time Utc: 2026-12-13 19:45 UTC; Depth Km: 10",
+      "lat": 51.7446,
+      "lon": 176.6626,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d",
       "color": "#dc2626"
     },
     {
@@ -579,6 +579,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.6 - 93 km WSW of Challapata, Bolivia",
+      "subtitle": "93 km WSW of Challapata, Bolivia",
+      "body": "Mag: 4.6; Time Utc: 2026-12-11 14:39 UTC; Depth Km: 208.34",
+      "lat": -19.1848,
+      "lon": -67.6071,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.6 - south of the Fiji Islands",
       "subtitle": "south of the Fiji Islands",
       "body": "Mag: 4.6; Time Utc: 2026-12-11 03:11 UTC; Depth Km: 601.71",
@@ -750,6 +759,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - south of the Fiji Islands",
+      "subtitle": "south of the Fiji Islands",
+      "body": "Mag: 4.5; Time Utc: 2026-12-11 13:38 UTC; Depth Km: 557.58",
+      "lat": -23.1421,
+      "lon": 179.0152,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lj",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - Kuril Islands",
       "subtitle": "Kuril Islands",
       "body": "Mag: 4.5; Time Utc: 2026-12-11 01:44 UTC; Depth Km: 10",
@@ -891,6 +909,15 @@
       "lat": 43.4193,
       "lon": 145.057,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - 38 km SSW of Adak, Alaska",
+      "subtitle": "38 km SSW of Adak, Alaska",
+      "body": "Mag: 4.4; Time Utc: 2026-12-13 14:50 UTC; Depth Km: 45.5",
+      "lat": 51.56,
+      "lon": -176.867,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqfglf",
       "color": "#f97316"
     },
     {
@@ -1362,6 +1389,24 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.8 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.8; Time Utc: 2026-12-13 14:09 UTC; Depth Km: 10.5",
+      "lat": 51.646,
+      "lon": 177.198,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdxai",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.8 - 235 km WSW of Adak, Alaska",
+      "subtitle": "235 km WSW of Adak, Alaska",
+      "body": "Mag: 3.8; Time Utc: 2026-12-13 11:30 UTC; Depth Km: 1.1",
+      "lat": 51.478,
+      "lon": -179.977,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypypbt",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.8 - 29 km NNW of Valpara\u00edso, Chile",
       "subtitle": "29 km NNW of Valpara\u00edso, Chile",
       "body": "Mag: 3.8; Time Utc: 2026-12-11 23:26 UTC; Depth Km: 30.05",
@@ -1485,6 +1530,24 @@
       "lat": 33.84033,
       "lon": -118.49833,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.6 - 285 km ESE of Attu Station, Alaska",
+      "subtitle": "285 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-13 13:28 UTC; Depth Km: 6.1",
+      "lat": 51.617,
+      "lon": 176.848,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqcnzg",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.6 - 98 km S of King Cove, Alaska",
+      "subtitle": "98 km S of King Cove, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-13 08:27 UTC; Depth Km: 1.1",
+      "lat": 54.178,
+      "lon": -162.304,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypsmig",
       "color": "#eab308"
     },
     {
@@ -2064,15 +2127,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 20:19 UTC; Depth Km: 8.1",
-      "lat": 51.508,
-      "lon": -179.972,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydsbqz",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
       "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
       "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
@@ -2106,6 +2160,15 @@
       "lat": 19.9605,
       "lon": -155.835333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083422",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 93 km NNE of Dawson City, Canada",
+      "subtitle": "93 km NNE of Dawson City, Canada",
+      "body": "Mag: 3.1; Time Utc: 2026-12-13 20:31 UTC; Depth Km: 5",
+      "lat": 64.792,
+      "lon": -138.494,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqqqgy",
       "color": "#eab308"
     },
     {
@@ -2280,6 +2343,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 8 km NNW of Harding-Birch Lakes, Alaska",
+      "subtitle": "8 km NNW of Harding-Birch Lakes, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-13 07:07 UTC; Depth Km: 5",
+      "lat": 64.438,
+      "lon": -146.689,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yppvjg",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 60 km S of Whites City, New Mexico",
       "subtitle": "60 km S of Whites City, New Mexico",
       "body": "Mag: 3; Time Utc: 2026-12-13 06:12 UTC; Depth Km: 6.41",
@@ -2448,15 +2520,6 @@
       "lat": 56.435,
       "lon": -157.3,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqbqdg",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 8 km NNW of Harding-Birch Lakes, Alaska",
-      "subtitle": "8 km NNW of Harding-Birch Lakes, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-13 07:07 UTC; Depth Km: 5",
-      "lat": 64.438,
-      "lon": -146.667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yppvjg",
       "color": "#22c55e"
     },
     {
@@ -3609,15 +3672,6 @@
       "lat": 51.326,
       "lon": -177.446,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydtqly",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 54 km NW of Toyah, Texas",
-      "subtitle": "54 km NW of Toyah, Texas",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 20:08 UTC; Depth Km: 6.39",
-      "lat": 31.67,
-      "lon": -104.193,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xzvfqd",
       "color": "#22c55e"
     },
     {
