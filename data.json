@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T14:01:16.491261+00:00",
+  "generated_at": "2026-12-13T15:01:30.417761+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1245,15 +1245,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 77 km WSW of Vallenar, Chile",
-      "subtitle": "77 km WSW of Vallenar, Chile",
-      "body": "Mag: 4.2; Time Utc: 2026-12-06 14:01 UTC; Depth Km: 49.94",
-      "lat": -28.9126,
-      "lon": -71.4574,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug42",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 76 km NE of Tonopah, Nevada",
       "subtitle": "76 km NE of Tonopah, Nevada",
       "body": "Mag: 4.11; Time Utc: 2026-12-06 23:30 UTC; Depth Km: 10",
@@ -2169,15 +2160,6 @@
       "lat": 51.508,
       "lon": -179.972,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydsbqz",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 14:17 UTC; Depth Km: 2.6",
-      "lat": 51.498,
-      "lon": -179.966,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydfzvg",
       "color": "#eab308"
     },
     {
@@ -3135,15 +3117,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 133 km S of Unalaska, Alaska",
-      "subtitle": "133 km S of Unalaska, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-06 14:44 UTC; Depth Km: 9.4",
-      "lat": 52.675,
-      "lon": -166.543,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydgxlt",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3402,15 +3375,6 @@
       "lat": 53.6724,
       "lon": -164.2387,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5qs",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 59 km S of Perryville, Alaska",
-      "subtitle": "59 km S of Perryville, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-06 14:57 UTC; Depth Km: 21.4",
-      "lat": 55.385,
-      "lon": -159.025,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydhimi",
       "color": "#22c55e"
     },
     {
