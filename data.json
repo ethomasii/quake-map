@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T21:01:17.316668+00:00",
+  "generated_at": "2026-12-13T22:01:23.586971+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -9,6 +9,15 @@
       "lat": -48.8764,
       "lon": 123.7123,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.4 - 72 km ENE of Dingxi, China",
+      "subtitle": "72 km ENE of Dingxi, China",
+      "body": "Mag: 5.4; Time Utc: 2026-12-13 21:13 UTC; Depth Km: 10",
+      "lat": 35.9115,
+      "lon": 105.3053,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
       "color": "#dc2626"
     },
     {
@@ -1020,6 +1029,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.3 - 52 km NW of Tom\u00e9, Chile",
+      "subtitle": "52 km NW of Tom\u00e9, Chile",
+      "body": "Mag: 4.3; Time Utc: 2026-12-13 20:31 UTC; Depth Km: 35.6",
+      "lat": -36.2784,
+      "lon": -73.3616,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.3 - 287 km WNW of Houma, Tonga",
       "subtitle": "287 km WNW of Houma, Tonga",
       "body": "Mag: 4.3; Time Utc: 2026-12-12 19:16 UTC; Depth Km: 527.07",
@@ -1161,6 +1179,15 @@
       "lat": 61.1471,
       "lon": -140.5278,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v8",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.2 - 116 km SSE of Palekastro, Greece",
+      "subtitle": "116 km SSE of Palekastro, Greece",
+      "body": "Mag: 4.2; Time Utc: 2026-12-11 15:13 UTC; Depth Km: 10",
+      "lat": 34.169,
+      "lon": 26.5086,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lw",
       "color": "#f97316"
     },
     {
@@ -1332,15 +1359,6 @@
       "lat": 26.89,
       "lon": 66.055,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vh",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.0 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 4; Time Utc: 2026-12-11 16:02 UTC; Depth Km: 13.3",
-      "lat": 51.588,
-      "lon": 177.198,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ympqjz",
       "color": "#f97316"
     },
     {
@@ -1560,12 +1578,12 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-11 16:08 UTC; Depth Km: 4.3",
-      "lat": 51.493,
-      "lon": -179.974,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ympvat",
+      "title": "M 3.6 - 283 km ESE of Attu Station, Alaska",
+      "subtitle": "283 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-11 16:02 UTC; Depth Km: 10",
+      "lat": 51.7931,
+      "lon": 176.9738,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pq",
       "color": "#eab308"
     },
     {
@@ -1647,6 +1665,15 @@
       "lat": 51.493,
       "lon": -179.966,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yndnlf",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.5 - 234 km WSW of Adak, Alaska",
+      "subtitle": "234 km WSW of Adak, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-11 16:08 UTC; Depth Km: 10",
+      "lat": 51.4952,
+      "lon": -179.9689,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vb",
       "color": "#eab308"
     },
     {
@@ -3663,15 +3690,6 @@
       "lat": 63.944,
       "lon": -149.749,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yepuqv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 82 km SW of Adak, Alaska",
-      "subtitle": "82 km SW of Adak, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-06 21:06 UTC; Depth Km: 28.5",
-      "lat": 51.326,
-      "lon": -177.446,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydtqly",
       "color": "#22c55e"
     },
     {
