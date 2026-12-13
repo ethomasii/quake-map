@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-12T23:01:24.280345+00:00",
+  "generated_at": "2026-12-13T00:01:36.335270+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1128,12 +1128,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 48 km NNE of Port-Vila, Vanuatu",
-      "subtitle": "48 km NNE of Port-Vila, Vanuatu",
-      "body": "Mag: 4.3; Time Utc: 2026-12-05 23:40 UTC; Depth Km: 232.65",
-      "lat": -17.3316,
-      "lon": 168.4952,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug33",
+      "title": "M 4.2 - 23 km NNE of Semboku, Japan",
+      "subtitle": "23 km NNE of Semboku, Japan",
+      "body": "Mag: 4.2; Time Utc: 2026-12-12 22:09 UTC; Depth Km: 10",
+      "lat": 39.9016,
+      "lon": 140.8495,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ww",
       "color": "#f97316"
     },
     {
@@ -1659,15 +1659,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 238 km WSW of Adak, Alaska",
-      "subtitle": "238 km WSW of Adak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-05 23:24 UTC; Depth Km: 5",
-      "lat": 51.4608,
-      "lon": 179.9785,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1m",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
       "subtitle": "26 km SE of La Romana, Dominican Republic",
       "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
@@ -1935,15 +1926,6 @@
       "lat": 51.616,
       "lon": 176.74,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygjuwe",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 275 km ESE of Attu Station, Alaska",
-      "subtitle": "275 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-08 00:47 UTC; Depth Km: 1.5",
-      "lat": 51.999,
-      "lon": 176.996,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfxbgq",
       "color": "#eab308"
     },
     {
@@ -2583,6 +2565,15 @@
       "lat": 51.862,
       "lon": 177.33,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygecgp",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 289 km ESE of Attu Station, Alaska",
+      "subtitle": "289 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-08 00:47 UTC; Depth Km: 10",
+      "lat": 51.8853,
+      "lon": 177.1366,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhbj",
       "color": "#eab308"
     },
     {
@@ -3339,6 +3330,15 @@
       "lat": 18.1501666666667,
       "lon": -67.2841666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 78 km E of Ugashik, Alaska",
+      "subtitle": "78 km E of Ugashik, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-12 23:35 UTC; Depth Km: 108.8",
+      "lat": 57.612,
+      "lon": -156.104,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet",
       "color": "#22c55e"
     },
     {
