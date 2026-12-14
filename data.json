@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T00:01:28.970770+00:00",
+  "generated_at": "2026-12-14T01:01:22.391222+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -57,11 +57,11 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.2 - 2 km WSW of San Crist\u00f3bal Amatl\u00e1n, Mexico",
-      "subtitle": "2 km WSW of San Crist\u00f3bal Amatl\u00e1n, Mexico",
+      "title": "M 5.2 - 5 km ESE of Santa Catarina Roatina, Mexico",
+      "subtitle": "5 km ESE of Santa Catarina Roatina, Mexico",
       "body": "Mag: 5.2; Time Utc: 2026-12-13 22:09 UTC; Depth Km: 10",
-      "lat": 16.3067,
-      "lon": -96.4317,
+      "lat": 16.2543,
+      "lon": -96.4709,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
       "color": "#dc2626"
     },
@@ -957,6 +957,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 61 km W of Ovalle, Chile",
+      "subtitle": "61 km W of Ovalle, Chile",
+      "body": "Mag: 4.4; Time Utc: 2026-12-13 01:38 UTC; Depth Km: 24.37",
+      "lat": -30.6033,
+      "lon": -71.844,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xl",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina",
       "subtitle": "90 km W of San Antonio de los Cobres, Argentina",
       "body": "Mag: 4.4; Time Utc: 2026-12-12 09:37 UTC; Depth Km: 172.13",
@@ -1587,15 +1596,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 80 km SSE of King Cove, Alaska",
-      "subtitle": "80 km SSE of King Cove, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-13 02:25 UTC; Depth Km: 7",
-      "lat": 54.443,
-      "lon": -161.672,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypglfm",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 283 km ESE of Attu Station, Alaska",
       "subtitle": "283 km ESE of Attu Station, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-11 16:02 UTC; Depth Km: 10",
@@ -1674,15 +1674,6 @@
       "lat": 57.341,
       "lon": -154.094,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynkfsm",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-11 22:59 UTC; Depth Km: 0.8",
-      "lat": 51.493,
-      "lon": -179.966,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yndnlf",
       "color": "#eab308"
     },
     {
@@ -1773,15 +1764,6 @@
       "lat": 61.1924,
       "lon": -140.5607,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vg",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 235 km W of Adak, Alaska",
-      "subtitle": "235 km W of Adak, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-11 22:28 UTC; Depth Km: 5.4",
-      "lat": 51.509,
-      "lon": -179.986,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncmnr",
       "color": "#eab308"
     },
     {
@@ -1911,6 +1893,24 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - 234 km W of Adak, Alaska",
+      "subtitle": "234 km W of Adak, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-11 22:59 UTC; Depth Km: 10",
+      "lat": 51.5159,
+      "lon": -179.9773,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vc",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 236 km W of Adak, Alaska",
+      "subtitle": "236 km W of Adak, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-11 22:28 UTC; Depth Km: 10",
+      "lat": 51.5074,
+      "lon": 179.9968,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ve",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 298 km ESE of Attu Station, Alaska",
       "subtitle": "298 km ESE of Attu Station, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-09 04:56 UTC; Depth Km: 0.9",
@@ -2034,6 +2034,15 @@
       "lat": 19.1466666666667,
       "lon": -64.7538333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541063",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 81 km SSE of King Cove, Alaska",
+      "subtitle": "81 km SSE of King Cove, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-13 02:25 UTC; Depth Km: 7.2",
+      "lat": 54.4226,
+      "lon": -161.6967,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yr",
       "color": "#eab308"
     },
     {
@@ -2658,15 +2667,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 28 km ENE of Pine Valley, CA",
-      "subtitle": "28 km ENE of Pine Valley, CA",
-      "body": "Mag: 2.83; Time Utc: 2026-12-07 00:01 UTC; Depth Km: 7.65",
-      "lat": 32.91117,
-      "lon": -116.25017,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586560",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 13 km SSE of Esperanza, Puerto Rico",
       "subtitle": "13 km SSE of Esperanza, Puerto Rico",
       "body": "Mag: 2.82; Time Utc: 2026-12-08 06:39 UTC; Depth Km: 8.01",
@@ -2736,6 +2736,15 @@
       "lat": 44.657,
       "lon": 20.2615,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5tx",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 36 km W of Adak, Alaska",
+      "subtitle": "36 km W of Adak, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-12 00:13 UTC; Depth Km: 5.3",
+      "lat": 51.9023,
+      "lon": -177.16,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y2",
       "color": "#22c55e"
     },
     {
@@ -2862,6 +2871,15 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 136 km W of Gold Beach, Oregon",
+      "subtitle": "136 km W of Gold Beach, Oregon",
+      "body": "Mag: 2.7; Time Utc: 2026-12-13 23:36 UTC; Depth Km: 10",
+      "lat": 42.246,
+      "lon": -126.06,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u628",
       "color": "#22c55e"
     },
     {
@@ -3315,15 +3333,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 57 km S of Whites City, New Mexico",
-      "subtitle": "57 km S of Whites City, New Mexico",
-      "body": "Mag: 2.6; Time Utc: 2026-12-07 00:57 UTC; Depth Km: 5.79",
-      "lat": 31.661,
-      "lon": -104.414,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yaeudb",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 10 km E of P\u0101hala, Hawaii",
       "subtitle": "10 km E of P\u0101hala, Hawaii",
       "body": "Mag: 2.57; Time Utc: 2026-12-13 11:11 UTC; Depth Km: 29.8",
@@ -3384,15 +3393,6 @@
       "lat": 51.8959999084473,
       "lon": -177.181503295898,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94537633",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 76 km NE of Tonopah, Nevada",
-      "subtitle": "76 km NE of Tonopah, Nevada",
-      "body": "Mag: 2.51; Time Utc: 2026-12-07 00:08 UTC; Depth Km: 7.9",
-      "lat": 38.4557,
-      "lon": -116.5063,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
       "color": "#22c55e"
     },
     {
