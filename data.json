@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T12:01:21.586515+00:00",
+  "generated_at": "2026-12-14T13:01:23.620739+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -570,15 +570,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - 91 km ESE of Madang, Papua New Guinea",
-      "subtitle": "91 km ESE of Madang, Papua New Guinea",
-      "body": "Mag: 4.7; Time Utc: 2026-12-07 12:14 UTC; Depth Km: 92.14",
-      "lat": -5.5735,
-      "lon": 146.5345,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.6 - 31 km NNW of Bima, Indonesia",
       "subtitle": "31 km NNW of Bima, Indonesia",
       "body": "Mag: 4.6; Time Utc: 2026-12-14 11:06 UTC; Depth Km: 10",
@@ -963,15 +954,6 @@
       "lat": 13.0959,
       "lon": 51.0993,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 6 km SE of Jovellar, Philippines",
-      "subtitle": "6 km SE of Jovellar, Philippines",
-      "body": "Mag: 4.5; Time Utc: 2026-12-07 12:22 UTC; Depth Km: 149.76",
-      "lat": 7.0329,
-      "lon": 126.5007,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
       "color": "#f97316"
     },
     {
