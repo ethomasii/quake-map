@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T09:01:22.159423+00:00",
+  "generated_at": "2026-12-14T10:01:28.949709+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -399,12 +399,30 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.9 - 180 km NW of Port-Olry, Vanuatu",
-      "subtitle": "180 km NW of Port-Olry, Vanuatu",
+      "title": "M 4.9 - 179 km NW of Port-Olry, Vanuatu",
+      "subtitle": "179 km NW of Port-Olry, Vanuatu",
       "body": "Mag: 4.9; Time Utc: 2026-12-07 11:08 UTC; Depth Km: 10",
-      "lat": -13.9821,
-      "lon": 165.8025,
+      "lat": -14.003,
+      "lon": 165.7887,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - Carlsberg Ridge",
+      "subtitle": "Carlsberg Ridge",
+      "body": "Mag: 4.8; Time Utc: 2026-12-14 09:00 UTC; Depth Km: 10",
+      "lat": 0.3862,
+      "lon": 67.2315,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - 211 km SSE of Tateyama, Japan",
+      "subtitle": "211 km SSE of Tateyama, Japan",
+      "body": "Mag: 4.8; Time Utc: 2026-12-14 08:56 UTC; Depth Km: 52.91",
+      "lat": 33.2576,
+      "lon": 140.8369,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
       "color": "#f97316"
     },
     {
@@ -477,15 +495,6 @@
       "lat": 28.4659,
       "lon": 94.5294,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - 100 km ESE of Madang, Papua New Guinea",
-      "subtitle": "100 km ESE of Madang, Papua New Guinea",
-      "body": "Mag: 4.8; Time Utc: 2026-12-07 12:14 UTC; Depth Km: 104.28",
-      "lat": -5.6296,
-      "lon": 146.5922,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
       "color": "#f97316"
     },
     {
@@ -567,6 +576,15 @@
       "lat": 13.0304,
       "lon": 51.0584,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - 91 km ESE of Madang, Papua New Guinea",
+      "subtitle": "91 km ESE of Madang, Papua New Guinea",
+      "body": "Mag: 4.7; Time Utc: 2026-12-07 12:14 UTC; Depth Km: 92.14",
+      "lat": -5.5735,
+      "lon": 146.5345,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
       "color": "#f97316"
     },
     {
@@ -720,15 +738,6 @@
       "lat": 38.2558,
       "lon": 21.2933,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.6 - 2 km ESE of Tarragona, Philippines",
-      "subtitle": "2 km ESE of Tarragona, Philippines",
-      "body": "Mag: 4.6; Time Utc: 2026-12-07 12:22 UTC; Depth Km: 146.96",
-      "lat": 7.0431,
-      "lon": 126.4695,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
       "color": "#f97316"
     },
     {
@@ -939,12 +948,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 52 km NE of Calama, Chile",
-      "subtitle": "52 km NE of Calama, Chile",
-      "body": "Mag: 4.5; Time Utc: 2026-12-07 11:01 UTC; Depth Km: 114.87",
-      "lat": -22.1442,
-      "lon": -68.5418,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99",
+      "title": "M 4.5 - 6 km SE of Jovellar, Philippines",
+      "subtitle": "6 km SE of Jovellar, Philippines",
+      "body": "Mag: 4.5; Time Utc: 2026-12-07 12:22 UTC; Depth Km: 149.76",
+      "lat": 7.0329,
+      "lon": 126.5007,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
       "color": "#f97316"
     },
     {
@@ -1065,6 +1074,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 54 km NE of Calama, Chile",
+      "subtitle": "54 km NE of Calama, Chile",
+      "body": "Mag: 4.4; Time Utc: 2026-12-07 11:01 UTC; Depth Km: 113.66",
+      "lat": -22.1816,
+      "lon": -68.4907,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.3 - 50 km ENE of Maumere, Indonesia",
       "subtitle": "50 km ENE of Maumere, Indonesia",
       "body": "Mag: 4.3; Time Utc: 2026-12-14 01:04 UTC; Depth Km: 180.08",
@@ -1182,15 +1200,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - south of the Fiji Islands",
-      "subtitle": "south of the Fiji Islands",
-      "body": "Mag: 4.3; Time Utc: 2026-12-07 09:41 UTC; Depth Km: 526.31",
-      "lat": -23.7757,
-      "lon": -179.8895,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8w",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.2 - 23 km NNE of Semboku, Japan",
       "subtitle": "23 km NNE of Semboku, Japan",
       "body": "Mag: 4.2; Time Utc: 2026-12-12 22:09 UTC; Depth Km: 10",
@@ -1296,15 +1305,6 @@
       "lat": -19.3709,
       "lon": -67.051,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw8",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 30 km SE of Atlasovo, Russia",
-      "subtitle": "30 km SE of Atlasovo, Russia",
-      "body": "Mag: 4.2; Time Utc: 2026-12-07 09:48 UTC; Depth Km: 198.76",
-      "lat": 55.3846,
-      "lon": 159.9354,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8x",
       "color": "#f97316"
     },
     {
@@ -2901,21 +2901,21 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 62 km S of Whites City, New Mexico",
-      "subtitle": "62 km S of Whites City, New Mexico",
-      "body": "Mag: 2.7; Time Utc: 2026-12-12 14:16 UTC; Depth Km: 9.54",
-      "lat": 31.6153,
-      "lon": -104.4443,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v6",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 28 km NW of Petersville, Alaska",
       "subtitle": "28 km NW of Petersville, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-12 08:35 UTC; Depth Km: 85.4",
       "lat": 62.645,
       "lon": -151.223,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynwsse",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 34 km SE of Malaga, New Mexico",
+      "subtitle": "34 km SE of Malaga, New Mexico",
+      "body": "Mag: 2.7; Time Utc: 2026-12-12 00:50 UTC; Depth Km: 7.91",
+      "lat": 32.005,
+      "lon": -103.811,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yjjepy",
       "color": "#22c55e"
     },
     {
@@ -3207,15 +3207,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 36 km SE of Malaga, New Mexico",
-      "subtitle": "36 km SE of Malaga, New Mexico",
-      "body": "Mag: 2.6; Time Utc: 2026-12-12 00:50 UTC; Depth Km: 9.92",
-      "lat": 32.0001,
-      "lon": -103.7933,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ru",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 60 km S of Glacier View, Alaska",
       "subtitle": "60 km S of Glacier View, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-11 22:41 UTC; Depth Km: 24.2",
@@ -3384,15 +3375,6 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 37 km W of Adak, Alaska",
-      "subtitle": "37 km W of Adak, Alaska",
-      "body": "Mag: 2.51; Time Utc: 2026-12-07 09:08 UTC; Depth Km: 0.26",
-      "lat": 51.8959999084473,
-      "lon": -177.181503295898,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94537633",
       "color": "#22c55e"
     },
     {
