@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T06:01:28.188632+00:00",
+  "generated_at": "2026-12-14T07:01:24.404548+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1305,15 +1305,6 @@
       "lat": 55.4282,
       "lon": 159.8323,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8x",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 278 km ESE of Attu Station, Alaska",
-      "subtitle": "278 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-07 06:21 UTC; Depth Km: 10",
-      "lat": 51.7677,
-      "lon": 176.8667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugq0",
       "color": "#f97316"
     },
     {
@@ -2685,15 +2676,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 7 km SE of Maria Antonia, Puerto Rico",
-      "subtitle": "7 km SE of Maria Antonia, Puerto Rico",
-      "body": "Mag: 2.85; Time Utc: 2026-12-07 06:44 UTC; Depth Km: 8.41",
-      "lat": 17.9248333333333,
-      "lon": -66.8448333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541013",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 13 km SSE of Esperanza, Puerto Rico",
       "subtitle": "13 km SSE of Esperanza, Puerto Rico",
       "body": "Mag: 2.82; Time Utc: 2026-12-08 06:39 UTC; Depth Km: 8.01",
@@ -3189,6 +3171,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 22 km NNW of Toyah, Texas",
+      "subtitle": "22 km NNW of Toyah, Texas",
+      "body": "Mag: 2.6; Time Utc: 2026-12-12 19:00 UTC; Depth Km: 4.61",
+      "lat": 31.511,
+      "lon": -103.845,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yktidp",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 77 km E of Maneadero, B.C., MX",
       "subtitle": "77 km E of Maneadero, B.C., MX",
       "body": "Mag: 2.6; Time Utc: 2026-12-12 09:16 UTC; Depth Km: 4.76",
@@ -3411,6 +3402,15 @@
       "lat": 51.8959999084473,
       "lon": -177.181503295898,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94537633",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 14 km SSE of Pearsall, Texas",
+      "subtitle": "14 km SSE of Pearsall, Texas",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 00:00 UTC; Depth Km: 7.35",
+      "lat": 28.769,
+      "lon": -99.038,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ymzafk",
       "color": "#22c55e"
     },
     {
