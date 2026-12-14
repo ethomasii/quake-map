@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T17:01:22.760741+00:00",
+  "generated_at": "2026-12-14T18:01:21.487280+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -2466,6 +2466,15 @@
       "lat": 41.5643333333333,
       "lon": -109.873,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167541",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 190 km S of False Pass, Alaska",
+      "subtitle": "190 km S of False Pass, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-14 14:51 UTC; Depth Km: 87.5",
+      "lat": 53.152,
+      "lon": -163.06,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysbiiu",
       "color": "#22c55e"
     },
     {
