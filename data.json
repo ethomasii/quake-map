@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T22:01:18.179312+00:00",
+  "generated_at": "2026-12-14T23:01:22.184576+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -957,15 +957,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 38 km SSW of Adak, Alaska",
-      "subtitle": "38 km SSW of Adak, Alaska",
-      "body": "Mag: 4.4; Time Utc: 2026-12-13 14:50 UTC; Depth Km: 45.5",
-      "lat": 51.56,
-      "lon": -176.867,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqfglf",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 29 km NW of Hihifo, Tonga",
       "subtitle": "29 km NW of Hihifo, Tonga",
       "body": "Mag: 4.4; Time Utc: 2026-12-13 08:58 UTC; Depth Km: 127.72",
@@ -1080,6 +1071,15 @@
       "lat": -36.2784,
       "lon": -73.3616,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 41 km SSW of Adak, Alaska",
+      "subtitle": "41 km SSW of Adak, Alaska",
+      "body": "Mag: 4.3; Time Utc: 2026-12-13 14:50 UTC; Depth Km: 41.75",
+      "lat": 51.532,
+      "lon": -176.8851,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61i",
       "color": "#f97316"
     },
     {
@@ -1389,15 +1389,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.8 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-13 14:09 UTC; Depth Km: 10.5",
-      "lat": 51.646,
-      "lon": 177.198,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdxai",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.8 - 235 km WSW of Adak, Alaska",
       "subtitle": "235 km WSW of Adak, Alaska",
       "body": "Mag: 3.8; Time Utc: 2026-12-10 06:13 UTC; Depth Km: 7.05",
@@ -1497,15 +1488,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
-      "subtitle": "9 km WSW of Hermosa Beach, CA",
-      "body": "Mag: 3.65; Time Utc: 2026-12-07 22:58 UTC; Depth Km: 11.16",
-      "lat": 33.84033,
-      "lon": -118.49833,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
@@ -1533,12 +1515,12 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 285 km ESE of Attu Station, Alaska",
-      "subtitle": "285 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-13 13:28 UTC; Depth Km: 6.1",
-      "lat": 51.617,
-      "lon": 176.848,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqcnzg",
+      "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-13 14:09 UTC; Depth Km: 10",
+      "lat": 51.6321,
+      "lon": 177.1235,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61j",
       "color": "#eab308"
     },
     {
@@ -1854,6 +1836,15 @@
       "lat": 51.59,
       "lon": 177.2,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysoxxw",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 266 km ESE of Attu Station, Alaska",
+      "subtitle": "266 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-13 13:28 UTC; Depth Km: 10",
+      "lat": 51.8494,
+      "lon": 176.747,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61q",
       "color": "#eab308"
     },
     {
@@ -2865,12 +2856,30 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 58 km ESE of King Salmon, Alaska",
+      "subtitle": "58 km ESE of King Salmon, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-14 22:53 UTC; Depth Km: 157",
+      "lat": 58.426,
+      "lon": -155.792,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysrkdg",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 61 km SE of Kokhanok, Alaska",
       "subtitle": "61 km SE of Kokhanok, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-14 15:59 UTC; Depth Km: 134.4",
       "lat": 58.994,
       "lon": -154.144,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdpdl",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 236 km WSW of Adak, Alaska",
+      "subtitle": "236 km WSW of Adak, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-14 02:31 UTC; Depth Km: 12.6",
+      "lat": 51.507,
+      "lon": -179.996,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrcqjd",
       "color": "#22c55e"
     },
     {
@@ -3090,11 +3099,11 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 13 km SSE of Honaunau-Napoopoo, Hawaii",
-      "subtitle": "13 km SSE of Honaunau-Napoopoo, Hawaii",
-      "body": "Mag: 2.66; Time Utc: 2026-12-11 04:01 UTC; Depth Km: 15.86",
-      "lat": 19.3374996185303,
-      "lon": -155.838500976562,
+      "title": "M 2.7 - 10 km S of Honaunau-Napoopoo, Hawaii",
+      "subtitle": "10 km S of Honaunau-Napoopoo, Hawaii",
+      "body": "Mag: 2.67; Time Utc: 2026-12-11 04:01 UTC; Depth Km: 14.42",
+      "lat": 19.3613333333333,
+      "lon": -155.8515,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083397",
       "color": "#22c55e"
     },
@@ -3288,6 +3297,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 7 km WSW of P\u0101hala, Hawaii",
+      "subtitle": "7 km WSW of P\u0101hala, Hawaii",
+      "body": "Mag: 2.58; Time Utc: 2026-12-14 22:10 UTC; Depth Km: 7.12",
+      "lat": 19.1858329772949,
+      "lon": -155.551162719727,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084752",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 1 km NNW of Redwood Valley, CA",
       "subtitle": "1 km NNW of Redwood Valley, CA",
       "body": "Mag: 2.58; Time Utc: 2026-12-14 01:10 UTC; Depth Km: 5.46",
@@ -3339,6 +3357,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 55 km E of Pedro Bay, Alaska",
+      "subtitle": "55 km E of Pedro Bay, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 22:48 UTC; Depth Km: 121.8",
+      "lat": 59.801,
+      "lon": -153.123,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysrfpj",
       "color": "#22c55e"
     },
     {
