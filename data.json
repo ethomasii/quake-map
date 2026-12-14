@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T20:01:20.820397+00:00",
+  "generated_at": "2026-12-14T21:01:20.333638+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1506,6 +1506,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-14 01:09 UTC; Depth Km: 9",
+      "lat": 51.793,
+      "lon": 177.25,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqzxau",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.6 - 285 km ESE of Attu Station, Alaska",
       "subtitle": "285 km ESE of Attu Station, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-13 13:28 UTC; Depth Km: 6.1",
@@ -1953,6 +1962,15 @@
       "lat": 65.954,
       "lon": -147.867,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yskdsy",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 93 km SSE of Sand Point, Alaska",
+      "subtitle": "93 km SSE of Sand Point, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-14 02:17 UTC; Depth Km: 20",
+      "lat": 54.516,
+      "lon": -160.164,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrcers",
       "color": "#eab308"
     },
     {
@@ -2457,6 +2475,15 @@
       "lat": 57.209,
       "lon": -151.06,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 168 km SSE of Unalaska, Alaska",
+      "subtitle": "168 km SSE of Unalaska, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-14 00:53 UTC; Depth Km: 5",
+      "lat": 52.503,
+      "lon": -165.48,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqzkaw",
       "color": "#22c55e"
     },
     {
@@ -3279,6 +3306,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.5 - 69 km ESE of Akutan, Alaska",
+      "subtitle": "69 km ESE of Akutan, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 01:24 UTC; Depth Km: 43.9",
+      "lat": 53.798,
+      "lon": -164.882,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrajzv",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.5 - 38 km NNE of Amboy, Washington",
       "subtitle": "38 km NNE of Amboy, Washington",
       "body": "Mag: 2.5; Time Utc: 2026-12-14 01:05 UTC; Depth Km: -1.82",
@@ -3393,6 +3429,15 @@
       "lat": 63.581,
       "lon": -150.691,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylaryx",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 73 km SE of Unalaska, Alaska",
+      "subtitle": "73 km SE of Unalaska, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-10 17:08 UTC; Depth Km: 45.1",
+      "lat": 53.426,
+      "lon": -165.718,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykvuyr",
       "color": "#22c55e"
     },
     {
