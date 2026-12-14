@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T21:01:20.333638+00:00",
+  "generated_at": "2026-12-14T22:01:18.179312+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -408,6 +408,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.8 - Mid-Indian Ridge",
+      "subtitle": "Mid-Indian Ridge",
+      "body": "Mag: 4.8; Time Utc: 2026-12-14 21:03 UTC; Depth Km: 10",
+      "lat": -28.7387,
+      "lon": 74.1516,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.8 - Carlsberg Ridge",
       "subtitle": "Carlsberg Ridge",
       "body": "Mag: 4.8; Time Utc: 2026-12-14 09:00 UTC; Depth Km: 10",
@@ -747,6 +756,15 @@
       "lat": -16.6913,
       "lon": -173.4078,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - east of the Kuril Islands",
+      "subtitle": "east of the Kuril Islands",
+      "body": "Mag: 4.5; Time Utc: 2026-12-14 20:42 UTC; Depth Km: 10",
+      "lat": 44.1877,
+      "lon": 152.7548,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
       "color": "#f97316"
     },
     {
@@ -1830,6 +1848,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-14 21:39 UTC; Depth Km: 3.3",
+      "lat": 51.59,
+      "lon": 177.2,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysoxxw",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 218 km WSW of Adak, Alaska",
       "subtitle": "218 km WSW of Adak, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-13 04:23 UTC; Depth Km: 9.24",
@@ -1998,6 +2025,15 @@
       "lat": 19.4054,
       "lon": -68.8398,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hs",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 204 km SE of Old Harbor, Alaska",
+      "subtitle": "204 km SE of Old Harbor, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-10 17:40 UTC; Depth Km: 5",
+      "lat": 55.691,
+      "lon": -151.411,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykwvzg",
       "color": "#eab308"
     },
     {
@@ -2460,6 +2496,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 22 km N of Pilot Point, Alaska",
+      "subtitle": "22 km N of Pilot Point, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-14 21:18 UTC; Depth Km: 178.8",
+      "lat": 57.768,
+      "lon": -157.55,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysofpz",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - 190 km S of False Pass, Alaska",
       "subtitle": "190 km S of False Pass, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-14 14:51 UTC; Depth Km: 87.5",
@@ -2541,6 +2586,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 61 km SSW of Nikolski, Alaska",
+      "subtitle": "61 km SSW of Nikolski, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-10 18:22 UTC; Depth Km: 20",
+      "lat": 52.463,
+      "lon": -169.31,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykygqe",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-09 12:34 UTC; Depth Km: 7.2",
@@ -2610,15 +2664,6 @@
       "lat": 36.6254997253418,
       "lon": -121.262496948242,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 15 km SW of Pa\u2018auilo, Hawaii",
-      "subtitle": "15 km SW of Pa\u2018auilo, Hawaii",
-      "body": "Mag: 2.86; Time Utc: 2026-12-07 21:52 UTC; Depth Km: 32.05",
-      "lat": 19.9365,
-      "lon": -155.468333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75081957",
       "color": "#22c55e"
     },
     {
@@ -2700,6 +2745,15 @@
       "lat": 63.241,
       "lon": -150.321,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhpud",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 103 km SE of Akutan, Alaska",
+      "subtitle": "103 km SE of Akutan, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-10 17:36 UTC; Depth Km: 17.2",
+      "lat": 53.523,
+      "lon": -164.591,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykwtin",
       "color": "#22c55e"
     },
     {
@@ -2874,11 +2928,11 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 10 km E of Tyonek, Alaska",
-      "subtitle": "10 km E of Tyonek, Alaska",
+      "title": "M 2.7 - 11 km E of Tyonek, Alaska",
+      "subtitle": "11 km E of Tyonek, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-10 19:33 UTC; Depth Km: 57.8",
-      "lat": 61.071,
-      "lon": -150.935,
+      "lat": 61.07,
+      "lon": -150.928,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylaqed",
       "color": "#22c55e"
     },
@@ -3243,15 +3297,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 10 km E of P\u0101hala, Hawaii",
-      "subtitle": "10 km E of P\u0101hala, Hawaii",
-      "body": "Mag: 2.57; Time Utc: 2026-12-13 11:11 UTC; Depth Km: 29.8",
-      "lat": 19.2064990997314,
-      "lon": -155.380172729492,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084167",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 2 km ESE of The Geysers, CA",
       "subtitle": "2 km ESE of The Geysers, CA",
       "body": "Mag: 2.56; Time Utc: 2026-12-09 04:14 UTC; Depth Km: 1.52",
@@ -3546,24 +3591,6 @@
       "lat": 18.584,
       "lon": -66.9073333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541088",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 70 km N of Chickaloon, Alaska",
-      "subtitle": "70 km N of Chickaloon, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-07 21:39 UTC; Depth Km: 10.6",
-      "lat": 62.43,
-      "lon": -148.414,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfqugk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 9 km ENE of San Martin, CA",
-      "subtitle": "9 km ENE of San Martin, CA",
-      "body": "Mag: 2.49; Time Utc: 2026-12-07 21:27 UTC; Depth Km: 6.71",
-      "lat": 37.1286659240723,
-      "lon": -121.522163391113,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475106",
       "color": "#22c55e"
     },
     {
