@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T13:01:23.620739+00:00",
+  "generated_at": "2026-12-14T14:01:24.571934+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -288,15 +288,6 @@
       "lat": -8.3377,
       "lon": 116.7154,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.0 - 133 km ENE of Diego de Almagro, Chile",
-      "subtitle": "133 km ENE of Diego de Almagro, Chile",
-      "body": "Mag: 5; Time Utc: 2026-12-07 13:12 UTC; Depth Km: 106.65",
-      "lat": -25.8565,
-      "lon": -68.8516,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
       "color": "#dc2626"
     },
     {
@@ -3348,6 +3339,15 @@
       "lat": 56.146,
       "lon": -160.934,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrsvbb",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 38 km NNE of Amboy, Washington",
+      "subtitle": "38 km NNE of Amboy, Washington",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 01:05 UTC; Depth Km: -1.82",
+      "lat": 46.2045,
+      "lon": -122.188833333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714148682",
       "color": "#22c55e"
     },
     {
