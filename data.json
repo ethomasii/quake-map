@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T14:01:24.571934+00:00",
+  "generated_at": "2026-12-14T15:01:21.920292+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -930,24 +930,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 114 km N of Bereeda, Somalia",
-      "subtitle": "114 km N of Bereeda, Somalia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-07 14:34 UTC; Depth Km: 10",
-      "lat": 12.8917,
-      "lon": 51.2537,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugi5",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 130 km NNE of Caluula, Somalia",
-      "subtitle": "130 km NNE of Caluula, Somalia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-07 14:16 UTC; Depth Km: 10",
-      "lat": 13.0959,
-      "lon": 51.0993,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 38 km SSW of Adak, Alaska",
       "subtitle": "38 km SSW of Adak, Alaska",
       "body": "Mag: 4.4; Time Utc: 2026-12-13 14:50 UTC; Depth Km: 45.5",
@@ -1053,15 +1035,6 @@
       "lat": -18.1911,
       "lon": -71.0779,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.4 - 21 km WNW of Khowy, Iran",
-      "subtitle": "21 km WNW of Khowy, Iran",
-      "body": "Mag: 4.4; Time Utc: 2026-12-07 14:24 UTC; Depth Km: 10",
-      "lat": 38.5892,
-      "lon": 44.7077,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds",
       "color": "#f97316"
     },
     {
@@ -3654,15 +3627,6 @@
       "lat": 37.6321678161621,
       "lon": -119.404502868652,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475241",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 38 km W of Adak, Alaska",
-      "subtitle": "38 km W of Adak, Alaska",
-      "body": "Mag: 2.47; Time Utc: 2026-12-07 14:55 UTC; Depth Km: 3.94",
-      "lat": 51.9005,
-      "lon": -177.193,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94538148",
       "color": "#22c55e"
     },
     {
