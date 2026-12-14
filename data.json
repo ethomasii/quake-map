@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T01:01:22.391222+00:00",
+  "generated_at": "2026-12-14T02:01:19.339810+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -270,15 +270,6 @@
       "lat": -25.8565,
       "lon": -68.8516,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.0 - 6 km WNW of Santa Ana Huista, Guatemala",
-      "subtitle": "6 km WNW of Santa Ana Huista, Guatemala",
-      "body": "Mag: 5; Time Utc: 2026-12-07 01:08 UTC; Depth Km: 222.65",
-      "lat": 15.697,
-      "lon": -91.8821,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
       "color": "#dc2626"
     },
     {
@@ -585,6 +576,15 @@
       "lat": 12.8571,
       "lon": 144.2507,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - 96 km ENE of Barcelona, Philippines",
+      "subtitle": "96 km ENE of Barcelona, Philippines",
+      "body": "Mag: 4.6; Time Utc: 2026-12-13 04:16 UTC; Depth Km: 10",
+      "lat": 8.372,
+      "lon": 127.2791,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4",
       "color": "#f97316"
     },
     {
@@ -1362,15 +1362,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.1 - 110 km NW of San Antonio de los Cobres, Argentina",
-      "subtitle": "110 km NW of San Antonio de los Cobres, Argentina",
-      "body": "Mag: 4.1; Time Utc: 2026-12-07 01:29 UTC; Depth Km: 259.14",
-      "lat": -23.4468,
-      "lon": -67.0056,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7a",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.0 - 46 km WSW of Santa Cruz, Chile",
       "subtitle": "46 km WSW of Santa Cruz, Chile",
       "body": "Mag: 4; Time Utc: 2026-12-12 16:35 UTC; Depth Km: 37.56",
@@ -1731,21 +1722,21 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - 70 km NE of Cruz Bay, U.S. Virgin Islands",
+      "subtitle": "70 km NE of Cruz Bay, U.S. Virgin Islands",
+      "body": "Mag: 3.4; Time Utc: 2026-12-14 01:03 UTC; Depth Km: 16.61",
+      "lat": 18.8423333333333,
+      "lon": -64.39,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541528",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.4 - 233 km W of Adak, Alaska",
       "subtitle": "233 km W of Adak, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-13 06:11 UTC; Depth Km: 13.66",
       "lat": 51.5231,
       "lon": -179.9703,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yq",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 214 km WSW of Adak, Alaska",
-      "subtitle": "214 km WSW of Adak, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-13 04:23 UTC; Depth Km: 7.3",
-      "lat": 50.864,
-      "lon": -179.263,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypkjlj",
       "color": "#eab308"
     },
     {
@@ -1890,6 +1881,15 @@
       "lat": 18.2,
       "lon": -67.2613333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540998",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 218 km WSW of Adak, Alaska",
+      "subtitle": "218 km WSW of Adak, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-13 04:23 UTC; Depth Km: 9.24",
+      "lat": 50.8154,
+      "lon": -179.283,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yv",
       "color": "#eab308"
     },
     {
@@ -2520,6 +2520,15 @@
       "lat": 34.356,
       "lon": -117.01733,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586872",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 8 km WSW of Manhattan Beach, CA",
+      "subtitle": "8 km WSW of Manhattan Beach, CA",
+      "body": "Mag: 2.94; Time Utc: 2026-12-14 01:00 UTC; Depth Km: 9.64",
+      "lat": 33.8565,
+      "lon": -118.49,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589800",
       "color": "#22c55e"
     },
     {
@@ -3330,6 +3339,15 @@
       "lat": 31.671,
       "lon": -104.412,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yagxhs",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 1 km NNW of Redwood Valley, CA",
+      "subtitle": "1 km NNW of Redwood Valley, CA",
+      "body": "Mag: 2.58; Time Utc: 2026-12-14 01:10 UTC; Depth Km: 5.46",
+      "lat": 39.2701683044434,
+      "lon": -123.207168579102,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477956",
       "color": "#22c55e"
     },
     {
