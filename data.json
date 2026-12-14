@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T18:01:21.487280+00:00",
+  "generated_at": "2026-12-14T19:01:23.634490+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1350,15 +1350,6 @@
       "lat": 51.5609,
       "lon": 176.975,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9b",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.0 - 292 km ESE of Attu Station, Alaska",
-      "subtitle": "292 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4; Time Utc: 2026-12-07 18:38 UTC; Depth Km: 10",
-      "lat": 51.592,
-      "lon": 176.944,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwx",
       "color": "#f97316"
     },
     {
@@ -3270,21 +3261,21 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 20 km ESE of Naalehu, Hawaii",
-      "subtitle": "20 km ESE of Naalehu, Hawaii",
-      "body": "Mag: 2.56; Time Utc: 2026-12-11 01:43 UTC; Depth Km: 37.34",
-      "lat": 18.992000579834,
-      "lon": -155.407165527344,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083302",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 2 km ESE of The Geysers, CA",
       "subtitle": "2 km ESE of The Geysers, CA",
       "body": "Mag: 2.56; Time Utc: 2026-12-09 04:14 UTC; Depth Km: 1.52",
       "lat": 38.7678337097168,
       "lon": -122.733001708984,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475666",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 18 km ESE of Naalehu, Hawaii",
+      "subtitle": "18 km ESE of Naalehu, Hawaii",
+      "body": "Mag: 2.54; Time Utc: 2026-12-11 01:43 UTC; Depth Km: 37.07",
+      "lat": 19.0146666666667,
+      "lon": -155.410833333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083302",
       "color": "#22c55e"
     },
     {
@@ -3564,15 +3555,6 @@
       "lat": 59.932,
       "lon": -152.755,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfneid",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 114 km E of Chignik, Alaska",
-      "subtitle": "114 km E of Chignik, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-07 18:28 UTC; Depth Km: 6.6",
-      "lat": 56.247,
-      "lon": -156.558,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfkknp",
       "color": "#22c55e"
     },
     {
