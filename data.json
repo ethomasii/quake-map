@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-13T23:01:19.843206+00:00",
+  "generated_at": "2026-12-14T00:01:28.970770+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -435,6 +435,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.8 - Mauritius - Reunion region",
+      "subtitle": "Mauritius - Reunion region",
+      "body": "Mag: 4.8; Time Utc: 2026-12-12 00:38 UTC; Depth Km: 10",
+      "lat": -20.1383,
+      "lon": 66.5211,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wl",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.8 - 53 km E of Onagawa Ch\u014d, Japan",
       "subtitle": "53 km E of Onagawa Ch\u014d, Japan",
       "body": "Mag: 4.8; Time Utc: 2026-12-11 07:40 UTC; Depth Km: 55.52",
@@ -549,6 +558,15 @@
       "lat": 13.0304,
       "lon": 51.0584,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - 21 km ENE of Bagacay, Philippines",
+      "subtitle": "21 km ENE of Bagacay, Philippines",
+      "body": "Mag: 4.6; Time Utc: 2026-12-13 22:03 UTC; Depth Km: 85.83",
+      "lat": 13.0392,
+      "lon": 124.3263,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x",
       "color": "#f97316"
     },
     {
@@ -1182,6 +1200,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.2 - 108 km E of Miyako, Japan",
+      "subtitle": "108 km E of Miyako, Japan",
+      "body": "Mag: 4.2; Time Utc: 2026-12-12 00:51 UTC; Depth Km: 34.95",
+      "lat": 39.8139,
+      "lon": 143.1896,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rv",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.2 - 116 km SSE of Palekastro, Greece",
       "subtitle": "116 km SSE of Palekastro, Greece",
       "body": "Mag: 4.2; Time Utc: 2026-12-11 15:13 UTC; Depth Km: 10",
@@ -1278,15 +1305,6 @@
       "lat": 51.7677,
       "lon": 176.8667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugq0",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 76 km NE of Tonopah, Nevada",
-      "subtitle": "76 km NE of Tonopah, Nevada",
-      "body": "Mag: 4.11; Time Utc: 2026-12-06 23:30 UTC; Depth Km: 10",
-      "lat": 38.4525,
-      "lon": -116.5107,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927872",
       "color": "#f97316"
     },
     {
@@ -1701,15 +1719,6 @@
       "lat": 51.59,
       "lon": 176.796,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfzcrt",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 54 km NW of Toyah, Texas",
-      "subtitle": "54 km NW of Toyah, Texas",
-      "body": "Mag: 3.5; Time Utc: 2026-12-06 23:27 UTC; Depth Km: 6.1",
-      "lat": 31.668,
-      "lon": -104.195,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yabuvf",
       "color": "#eab308"
     },
     {
@@ -2145,15 +2154,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 156 km SSE of Nikolski, Alaska",
-      "subtitle": "156 km SSE of Nikolski, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-06 23:31 UTC; Depth Km: 16.9",
-      "lat": 51.642,
-      "lon": -167.963,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydymrh",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
       "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
       "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
@@ -2322,24 +2322,6 @@
       "lat": 51.948,
       "lon": 177.445,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygkkrh",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 54 km NW of Toyah, Texas",
-      "subtitle": "54 km NW of Toyah, Texas",
-      "body": "Mag: 3.1; Time Utc: 2026-12-06 23:46 UTC; Depth Km: 6.1",
-      "lat": 31.669,
-      "lon": -104.198,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yaclpu",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 75 km N of Charlotte Amalie, U.S. Virgin Islands",
-      "subtitle": "75 km N of Charlotte Amalie, U.S. Virgin Islands",
-      "body": "Mag: 3.06; Time Utc: 2026-12-06 23:11 UTC; Depth Km: 23.69",
-      "lat": 19.0268333333333,
-      "lon": -64.9638333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540978",
       "color": "#eab308"
     },
     {
@@ -3342,15 +3324,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 113 km ESE of Akutan, Alaska",
-      "subtitle": "113 km ESE of Akutan, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-06 23:12 UTC; Depth Km: 5.8",
-      "lat": 53.626,
-      "lon": -164.271,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ydxwap",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 10 km E of P\u0101hala, Hawaii",
       "subtitle": "10 km E of P\u0101hala, Hawaii",
       "body": "Mag: 2.57; Time Utc: 2026-12-13 11:11 UTC; Depth Km: 29.8",
@@ -3420,6 +3393,15 @@
       "lat": 38.4557,
       "lon": -116.5063,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927886",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 13 km WSW of Cohoe, Alaska",
+      "subtitle": "13 km WSW of Cohoe, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-13 23:51 UTC; Depth Km: 64.4",
+      "lat": 60.335,
+      "lon": -151.55,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqxhof",
       "color": "#22c55e"
     },
     {
