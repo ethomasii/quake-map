@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T19:01:23.634490+00:00",
+  "generated_at": "2026-12-14T20:01:20.820397+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1821,15 +1821,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 62 km ESE of Boca de Yuma, Dominican Republic",
-      "subtitle": "62 km ESE of Boca de Yuma, Dominican Republic",
-      "body": "Mag: 3.37; Time Utc: 2026-12-07 19:37 UTC; Depth Km: 34.12",
-      "lat": 18.0758333333333,
-      "lon": -68.1155,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541078",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 218 km WSW of Adak, Alaska",
       "subtitle": "218 km WSW of Adak, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-13 04:23 UTC; Depth Km: 9.24",
@@ -1947,12 +1938,21 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 90 km N of Cruz Bay, U.S. Virgin Islands",
-      "subtitle": "90 km N of Cruz Bay, U.S. Virgin Islands",
-      "body": "Mag: 3.23; Time Utc: 2026-12-07 19:11 UTC; Depth Km: 34.51",
-      "lat": 19.1466666666667,
-      "lon": -64.7538333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541063",
+      "title": "M 3.2 - 102 km N of San Antonio, Puerto Rico",
+      "subtitle": "102 km N of San Antonio, Puerto Rico",
+      "body": "Mag: 3.2; Time Utc: 2026-12-14 19:35 UTC; Depth Km: 27.56",
+      "lat": 19.4171666666667,
+      "lon": -67.1946666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541588",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 49 km SSW of Beaver, Alaska",
+      "subtitle": "49 km SSW of Beaver, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-14 19:16 UTC; Depth Km: 8.9",
+      "lat": 65.954,
+      "lon": -147.867,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yskdsy",
       "color": "#eab308"
     },
     {
@@ -2079,15 +2079,6 @@
       "lat": 51.92,
       "lon": 177.194,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygmetr",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 42 km N of Haiku-Pauwela, Hawaii",
-      "subtitle": "42 km N of Haiku-Pauwela, Hawaii",
-      "body": "Mag: 3.19; Time Utc: 2026-12-07 19:41 UTC; Depth Km: 6.77",
-      "lat": 21.3048333333333,
-      "lon": -156.248,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75081892",
       "color": "#eab308"
     },
     {
@@ -2433,15 +2424,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 3.0 - 11 km SSW of Lucerne Valley, CA",
-      "subtitle": "11 km SSW of Lucerne Valley, CA",
-      "body": "Mag: 2.97; Time Utc: 2026-12-07 19:36 UTC; Depth Km: 8.4",
-      "lat": 34.356,
-      "lon": -117.01733,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586872",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 8 km WSW of Manhattan Beach, CA",
       "subtitle": "8 km WSW of Manhattan Beach, CA",
       "body": "Mag: 2.93; Time Utc: 2026-12-14 01:00 UTC; Depth Km: 11.32",
@@ -2628,15 +2610,6 @@
       "lat": 17.984,
       "lon": -65.4321666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541093",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 22 km NNW of Mina, Nevada",
-      "subtitle": "22 km NNW of Mina, Nevada",
-      "body": "Mag: 2.82; Time Utc: 2026-12-07 19:15 UTC; Depth Km: 12.64",
-      "lat": 38.5798,
-      "lon": -118.2024,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927916",
       "color": "#22c55e"
     },
     {
@@ -3033,15 +3006,6 @@
       "lat": 40.3385009765625,
       "lon": -124.835334777832,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477301",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 2 km S of Pinnacles, CA",
-      "subtitle": "2 km S of Pinnacles, CA",
-      "body": "Mag: 2.68; Time Utc: 2026-12-07 19:10 UTC; Depth Km: 0.23",
-      "lat": 36.5154991149902,
-      "lon": -121.144668579102,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475031",
       "color": "#22c55e"
     },
     {
@@ -3549,15 +3513,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.5 - 54 km WNW of Anchor Point, Alaska",
-      "subtitle": "54 km WNW of Anchor Point, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-07 19:51 UTC; Depth Km: 108.3",
-      "lat": 59.932,
-      "lon": -152.755,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfneid",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.5 - 9 km ENE of San Martin, CA",
       "subtitle": "9 km ENE of San Martin, CA",
       "body": "Mag: 2.49; Time Utc: 2026-12-07 21:27 UTC; Depth Km: 6.71",
@@ -3609,15 +3564,6 @@
       "lat": 38.8296661376953,
       "lon": -122.814331054688,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475636",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 23 km SSE of Mossyrock, Washington",
-      "subtitle": "23 km SSE of Mossyrock, Washington",
-      "body": "Mag: 2.45; Time Utc: 2026-12-07 19:40 UTC; Depth Km: 12.8",
-      "lat": 46.3338333333333,
-      "lon": -122.386333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146381",
       "color": "#22c55e"
     }
   ]
