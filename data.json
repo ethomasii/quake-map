@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T16:01:21.061341+00:00",
+  "generated_at": "2026-12-14T17:01:22.760741+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -558,6 +558,15 @@
       "lat": -2.7085,
       "lon": 68.659,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - Mariana Islands region",
+      "subtitle": "Mariana Islands region",
+      "body": "Mag: 4.6; Time Utc: 2026-12-14 16:20 UTC; Depth Km: 62.42",
+      "lat": 19.6776,
+      "lon": 146.1037,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
       "color": "#f97316"
     },
     {
@@ -2444,9 +2453,9 @@
     {
       "title": "M 2.9 - 8 km WSW of Manhattan Beach, CA",
       "subtitle": "8 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 2.94; Time Utc: 2026-12-14 01:00 UTC; Depth Km: 9.36",
-      "lat": 33.85517,
-      "lon": -118.48817,
+      "body": "Mag: 2.93; Time Utc: 2026-12-14 01:00 UTC; Depth Km: 11.32",
+      "lat": 33.85417,
+      "lon": -118.4865,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589800",
       "color": "#22c55e"
     },
@@ -2784,15 +2793,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 11 km SW of Grace, Idaho",
-      "subtitle": "11 km SW of Grace, Idaho",
-      "body": "Mag: 2.8; Time Utc: 2026-12-07 16:45 UTC; Depth Km: 10",
-      "lat": 42.5155,
-      "lon": -111.8379,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugqw",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 1 km WNW of Cabo Rojo, Puerto Rico",
       "subtitle": "1 km WNW of Cabo Rojo, Puerto Rico",
       "body": "Mag: 2.72; Time Utc: 2026-12-11 06:49 UTC; Depth Km: 7.69",
@@ -2808,6 +2808,15 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 61 km SE of Kokhanok, Alaska",
+      "subtitle": "61 km SE of Kokhanok, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-14 15:59 UTC; Depth Km: 134.4",
+      "lat": 58.994,
+      "lon": -154.144,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdpdl",
       "color": "#22c55e"
     },
     {
