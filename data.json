@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T02:01:19.339810+00:00",
+  "generated_at": "2026-12-14T03:01:22.699350+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -12,11 +12,11 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.4 - 79 km ENE of Dingxi, China",
-      "subtitle": "79 km ENE of Dingxi, China",
+      "title": "M 5.4 - 73 km ENE of Dingxi, China",
+      "subtitle": "73 km ENE of Dingxi, China",
       "body": "Mag: 5.4; Time Utc: 2026-12-13 21:13 UTC; Depth Km: 10",
-      "lat": 35.8989,
-      "lon": 105.4051,
+      "lat": 35.8443,
+      "lon": 105.3684,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
       "color": "#dc2626"
     },
@@ -54,6 +54,15 @@
       "lat": 3.8238,
       "lon": 122.9091,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.2 - 77 km ENE of Hihifo, Tonga",
+      "subtitle": "77 km ENE of Hihifo, Tonga",
+      "body": "Mag: 5.2; Time Utc: 2026-12-14 02:09 UTC; Depth Km: 10",
+      "lat": -15.6923,
+      "lon": -173.1255,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
       "color": "#dc2626"
     },
     {
@@ -1053,6 +1062,15 @@
       "lat": 38.5892,
       "lon": 44.7077,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 50 km ENE of Maumere, Indonesia",
+      "subtitle": "50 km ENE of Maumere, Indonesia",
+      "body": "Mag: 4.3; Time Utc: 2026-12-14 01:04 UTC; Depth Km: 180.08",
+      "lat": -8.4027,
+      "lon": 122.619,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62h",
       "color": "#f97316"
     },
     {
@@ -2505,6 +2523,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 15 km NW of Pinnacles, CA",
+      "subtitle": "15 km NW of Pinnacles, CA",
+      "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
+      "lat": 36.6254997253418,
+      "lon": -121.266502380371,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477976",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 3.0 - 8 km WSW of Manhattan Beach, CA",
       "subtitle": "8 km WSW of Manhattan Beach, CA",
       "body": "Mag: 2.97; Time Utc: 2026-12-08 00:43 UTC; Depth Km: 12.33",
@@ -2646,6 +2673,15 @@
       "lat": 51.9299,
       "lon": 177.3112,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhbp",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 15 km NW of Pinnacles, CA",
+      "subtitle": "15 km NW of Pinnacles, CA",
+      "body": "Mag: 2.86; Time Utc: 2026-12-14 02:21 UTC; Depth Km: 7.17",
+      "lat": 36.6254997253418,
+      "lon": -121.262496948242,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986",
       "color": "#22c55e"
     },
     {
@@ -3321,24 +3357,6 @@
       "lat": 59.293,
       "lon": -153.572,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yeojon",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 98 km E of McCarthy, Alaska",
-      "subtitle": "98 km E of McCarthy, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-07 02:48 UTC; Depth Km: 5",
-      "lat": 61.357,
-      "lon": -141.088,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yefaxk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 56 km S of Whites City, New Mexico",
-      "subtitle": "56 km S of Whites City, New Mexico",
-      "body": "Mag: 2.6; Time Utc: 2026-12-07 02:00 UTC; Depth Km: 5.33",
-      "lat": 31.671,
-      "lon": -104.412,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yagxhs",
       "color": "#22c55e"
     },
     {
