@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T03:01:22.699350+00:00",
+  "generated_at": "2026-12-14T04:01:28.452679+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -282,6 +282,15 @@
       "color": "#dc2626"
     },
     {
+      "title": "M 4.9 - South Sandwich Islands region",
+      "subtitle": "South Sandwich Islands region",
+      "body": "Mag: 4.9; Time Utc: 2026-12-14 03:07 UTC; Depth Km: 10",
+      "lat": -60.3389,
+      "lon": -25.0963,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.9 - 28 km SSW of Mendi, Papua New Guinea",
       "subtitle": "28 km SSW of Mendi, Papua New Guinea",
       "body": "Mag: 4.9; Time Utc: 2026-12-13 01:51 UTC; Depth Km: 10",
@@ -378,15 +387,6 @@
       "lat": -13.9821,
       "lon": 165.8025,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 249 km E of Levuka, Fiji",
-      "subtitle": "249 km E of Levuka, Fiji",
-      "body": "Mag: 4.9; Time Utc: 2026-12-07 03:00 UTC; Depth Km: 571.17",
-      "lat": -18.0182,
-      "lon": -178.3234,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
       "color": "#f97316"
     },
     {
@@ -2199,15 +2199,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 9 km WSW of Manhattan Beach, CA",
-      "subtitle": "9 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 3.13; Time Utc: 2026-12-07 03:20 UTC; Depth Km: 11.39",
-      "lat": 33.85367,
-      "lon": -118.49667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586640",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 1 km S of Puako, Hawaii",
       "subtitle": "1 km S of Puako, Hawaii",
       "body": "Mag: 3.12; Time Utc: 2026-12-11 04:47 UTC; Depth Km: 9.68",
@@ -2565,6 +2556,15 @@
       "lat": 41.5643333333333,
       "lon": -109.873,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167541",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 86 km ESE of Chiniak, Alaska",
+      "subtitle": "86 km ESE of Chiniak, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-14 03:00 UTC; Depth Km: 13",
+      "lat": 57.209,
+      "lon": -151.06,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz",
       "color": "#22c55e"
     },
     {
