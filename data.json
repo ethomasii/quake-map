@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T05:01:18.077426+00:00",
+  "generated_at": "2026-12-14T06:01:28.188632+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -90,6 +90,15 @@
       "lat": 65.228,
       "lon": -149.4,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.1 - 108 km WNW of Gizo, Solomon Islands",
+      "subtitle": "108 km WNW of Gizo, Solomon Islands",
+      "body": "Mag: 5.1; Time Utc: 2026-12-14 04:55 UTC; Depth Km: 95.48",
+      "lat": -7.5759,
+      "lon": 156.0153,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
       "color": "#dc2626"
     },
     {
@@ -930,15 +939,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 15 km SSE of Nakashibetsu, Japan",
-      "subtitle": "15 km SSE of Nakashibetsu, Japan",
-      "body": "Mag: 4.5; Time Utc: 2026-12-07 05:57 UTC; Depth Km: 112.96",
-      "lat": 43.4193,
-      "lon": 145.057,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 38 km SSW of Adak, Alaska",
       "subtitle": "38 km SSW of Adak, Alaska",
       "body": "Mag: 4.4; Time Utc: 2026-12-13 14:50 UTC; Depth Km: 45.5",
@@ -1578,6 +1578,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
+      "subtitle": "128 km N of Isabela, Puerto Rico",
+      "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
+      "lat": 19.663,
+      "lon": -67.0403,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.6 - 285 km ESE of Attu Station, Alaska",
       "subtitle": "285 km ESE of Attu Station, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-13 13:28 UTC; Depth Km: 6.1",
@@ -1881,15 +1890,6 @@
       "lat": 18.0758333333333,
       "lon": -68.1155,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541078",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 12 km SW of La Playa, Puerto Rico",
-      "subtitle": "12 km SW of La Playa, Puerto Rico",
-      "body": "Mag: 3.32; Time Utc: 2026-12-07 05:26 UTC; Depth Km: 26.82",
-      "lat": 18.2,
-      "lon": -67.2613333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540998",
       "color": "#eab308"
     },
     {
