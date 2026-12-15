@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T15:01:29.347999+00:00",
+  "generated_at": "2026-12-15T16:01:21.934305+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -504,6 +504,15 @@
       "lat": 28.4659,
       "lon": 94.5294,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - 6 km NW of Sarangani, Philippines",
+      "subtitle": "6 km NW of Sarangani, Philippines",
+      "body": "Mag: 4.7; Time Utc: 2026-12-15 13:01 UTC; Depth Km: 10.77",
+      "lat": 5.446,
+      "lon": 125.4266,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
       "color": "#f97316"
     },
     {
@@ -1071,6 +1080,15 @@
       "lat": 7.7594,
       "lon": -81.4071,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh19",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 42 km SSE of Adak, Alaska",
+      "subtitle": "42 km SSE of Adak, Alaska",
+      "body": "Mag: 4.3; Time Utc: 2026-12-15 09:51 UTC; Depth Km: 52.08",
+      "lat": 51.5043,
+      "lon": -176.4916,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ay",
       "color": "#f97316"
     },
     {
@@ -2082,24 +2100,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-08 15:32 UTC; Depth Km: 20.2",
-      "lat": 52.033,
-      "lon": 177.427,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhaooj",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-08 15:29 UTC; Depth Km: 2.5",
-      "lat": 51.387,
-      "lon": 177.17,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhamdp",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 12 km NNE of Cabazon, CA",
       "subtitle": "12 km NNE of Cabazon, CA",
       "body": "Mag: 3.14; Time Utc: 2026-12-13 03:54 UTC; Depth Km: 15.76",
@@ -2115,6 +2115,15 @@
       "lat": 19.9605,
       "lon": -155.835333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083422",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 8 km N of Guffey, Colorado",
+      "subtitle": "8 km N of Guffey, Colorado",
+      "body": "Mag: 3.1; Time Utc: 2026-12-15 08:58 UTC; Depth Km: 5",
+      "lat": 38.83,
+      "lon": -105.5298,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ai",
       "color": "#eab308"
     },
     {
@@ -2385,15 +2394,6 @@
       "lat": 51.5878,
       "lon": 177.1458,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc1",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 74 km ESE of Atka, Alaska",
-      "subtitle": "74 km ESE of Atka, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-08 15:40 UTC; Depth Km: 12.18",
-      "lat": 51.9069,
-      "lon": -173.2141,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5a",
       "color": "#eab308"
     },
     {
@@ -2745,15 +2745,6 @@
       "lat": 50.823,
       "lon": -177.052,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhonts",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 234 km W of Adak, Alaska",
-      "subtitle": "234 km W of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-08 15:07 UTC; Depth Km: 6.63",
-      "lat": 51.5161,
-      "lon": -179.9767,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh56",
       "color": "#22c55e"
     },
     {
@@ -3501,15 +3492,6 @@
       "lat": 53.508,
       "lon": -164.997,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhhzrc",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 77 km SE of Perryville, Alaska",
-      "subtitle": "77 km SE of Perryville, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-08 15:56 UTC; Depth Km: 12.7",
-      "lat": 55.379,
-      "lon": -158.359,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhbjlk",
       "color": "#22c55e"
     },
     {
