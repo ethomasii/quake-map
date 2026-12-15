@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T13:01:25.734786+00:00",
+  "generated_at": "2026-12-15T14:01:20.033570+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -93,15 +93,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.2 - 5 km ESE of Santa Catarina Roatina, Mexico",
-      "subtitle": "5 km ESE of Santa Catarina Roatina, Mexico",
-      "body": "Mag: 5.2; Time Utc: 2026-12-13 22:09 UTC; Depth Km: 10",
-      "lat": 16.2543,
-      "lon": -96.4709,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 5.2 - 129 km ENE of Moc\u00edmboa, Mozambique",
       "subtitle": "129 km ENE of Moc\u00edmboa, Mozambique",
       "body": "Mag: 5.2; Time Utc: 2026-12-12 11:17 UTC; Depth Km: 10",
@@ -126,6 +117,15 @@
       "lat": -7.5759,
       "lon": 156.0153,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.1 - 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+      "subtitle": "5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
+      "body": "Mag: 5.1; Time Utc: 2026-12-13 22:09 UTC; Depth Km: 10",
+      "lat": 16.248,
+      "lon": -96.469,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
       "color": "#dc2626"
     },
     {
@@ -280,6 +280,15 @@
       "lon": 111.4983,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 3 km WNW of Nuing, Philippines",
+      "subtitle": "3 km WNW of Nuing, Philippines",
+      "body": "Mag: 4.9; Time Utc: 2026-12-15 13:11 UTC; Depth Km: 53.6",
+      "lat": 5.6486,
+      "lon": 125.4073,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 236 km E of Inhambane, Mozambique",
@@ -2397,15 +2406,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 234 km W of Adak, Alaska",
-      "subtitle": "234 km W of Adak, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-08 13:47 UTC; Depth Km: 3.62",
-      "lat": 51.5171,
-      "lon": -179.9725,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh4t",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
@@ -2997,15 +2997,6 @@
       "lat": 31.652,
       "lon": -104.457,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ydiwen",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 235 km W of Adak, Alaska",
-      "subtitle": "235 km W of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-08 13:49 UTC; Depth Km: 10",
-      "lat": 51.516,
-      "lon": -179.985,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygxddx",
       "color": "#22c55e"
     },
     {
