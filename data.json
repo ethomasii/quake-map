@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T00:01:26.615674+00:00",
+  "generated_at": "2026-12-15T01:01:27.393821+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -411,8 +411,8 @@
       "title": "M 4.8 - Mid-Indian Ridge",
       "subtitle": "Mid-Indian Ridge",
       "body": "Mag: 4.8; Time Utc: 2026-12-14 21:03 UTC; Depth Km: 10",
-      "lat": -28.7387,
-      "lon": 74.1516,
+      "lat": -28.6303,
+      "lon": 74.1408,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
       "color": "#f97316"
     },
@@ -1047,15 +1047,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 65 km WSW of Las Yaras, Peru",
-      "subtitle": "65 km WSW of Las Yaras, Peru",
-      "body": "Mag: 4.4; Time Utc: 2026-12-08 00:01 UTC; Depth Km: 54.51",
-      "lat": -18.1911,
-      "lon": -71.0779,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - 50 km ENE of Maumere, Indonesia",
       "subtitle": "50 km ENE of Maumere, Indonesia",
       "body": "Mag: 4.3; Time Utc: 2026-12-14 01:04 UTC; Depth Km: 180.08",
@@ -1407,6 +1398,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.7 - 77 km ESE of Egegik, Alaska",
+      "subtitle": "77 km ESE of Egegik, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-14 08:20 UTC; Depth Km: 134.1",
+      "lat": 57.933,
+      "lon": -156.174,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrohei",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 234 km WSW of Adak, Alaska",
       "subtitle": "234 km WSW of Adak, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-12 22:59 UTC; Depth Km: 10",
@@ -1476,15 +1476,6 @@
       "lat": 19.663,
       "lon": -67.0403,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 78 km ESE of Egegik, Alaska",
-      "subtitle": "78 km ESE of Egegik, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-14 08:20 UTC; Depth Km: 136",
-      "lat": 57.923,
-      "lon": -156.158,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrohei",
       "color": "#eab308"
     },
     {
@@ -2460,30 +2451,12 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 289 km ESE of Attu Station, Alaska",
-      "subtitle": "289 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-08 00:47 UTC; Depth Km: 10",
-      "lat": 51.8853,
-      "lon": 177.1366,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhbj",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
       "lat": 36.6254997253418,
       "lon": -121.266502380371,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477976",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 3.0 - 8 km WSW of Manhattan Beach, CA",
-      "subtitle": "8 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 2.97; Time Utc: 2026-12-08 00:43 UTC; Depth Km: 12.33",
-      "lat": 33.851,
-      "lon": -118.4825,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586992",
       "color": "#22c55e"
     },
     {
@@ -3135,24 +3108,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 30 km SSE of Hope, New Mexico",
-      "subtitle": "30 km SSE of Hope, New Mexico",
-      "body": "Mag: 2.7; Time Utc: 2026-12-08 00:25 UTC; Depth Km: 4.19",
-      "lat": 32.553,
-      "lon": -104.63,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwl",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 84 km SE of Unalaska, Alaska",
-      "subtitle": "84 km SE of Unalaska, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-08 00:15 UTC; Depth Km: 10",
-      "lat": 53.3516,
-      "lon": -165.6012,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh3b",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3432,6 +3387,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.5 - 17 km NNW of Hope, Alaska",
+      "subtitle": "17 km NNW of Hope, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-15 00:25 UTC; Depth Km: 37.7",
+      "lat": 61.068,
+      "lon": -149.759,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysuleb",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.5 - 55 km E of Pedro Bay, Alaska",
       "subtitle": "55 km E of Pedro Bay, Alaska",
       "body": "Mag: 2.5; Time Utc: 2026-12-14 22:48 UTC; Depth Km: 121.8",
@@ -3447,6 +3411,15 @@
       "lat": 56.146,
       "lon": -160.934,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrsvbb",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 72 km E of Nikolski, Alaska",
+      "subtitle": "72 km E of Nikolski, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 09:54 UTC; Depth Km: 46.7",
+      "lat": 52.824,
+      "lon": -167.804,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrrlcj",
       "color": "#22c55e"
     },
     {
