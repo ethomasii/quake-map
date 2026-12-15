@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T17:01:28.607671+00:00",
+  "generated_at": "2026-12-15T18:01:16.853060+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -77,9 +77,9 @@
     {
       "title": "M 5.2 - South Sandwich Islands region",
       "subtitle": "South Sandwich Islands region",
-      "body": "Mag: 5.2; Time Utc: 2026-12-15 14:11 UTC; Depth Km: 116.3",
-      "lat": -60.2537,
-      "lon": -27.2548,
+      "body": "Mag: 5.2; Time Utc: 2026-12-15 14:11 UTC; Depth Km: 113.69",
+      "lat": -60.2123,
+      "lon": -27.3185,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
       "color": "#dc2626"
     },
@@ -289,6 +289,15 @@
       "lon": 111.4983,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 271 km SSW of Pagar Alam, Indonesia",
+      "subtitle": "271 km SSW of Pagar Alam, Indonesia",
+      "body": "Mag: 4.9; Time Utc: 2026-12-15 14:05 UTC; Depth Km: 10",
+      "lat": -6.2893,
+      "lon": 102.2964,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 3 km WNW of Nuing, Philippines",
@@ -1506,15 +1515,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-08 17:06 UTC; Depth Km: 12.96",
-      "lat": 51.7094,
-      "lon": 176.912,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1n",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
@@ -1830,15 +1830,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 10 km E of Deering, Alaska",
-      "subtitle": "10 km E of Deering, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-15 11:21 UTC; Depth Km: 5",
-      "lat": 66.058,
-      "lon": -162.496,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqitw",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 90 km NNW of Aleneva, Alaska",
       "subtitle": "90 km NNW of Aleneva, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-15 01:49 UTC; Depth Km: 82.6",
@@ -1962,6 +1953,15 @@
       "lat": 18.884,
       "lon": -65.025,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541233",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 10 km SE of Deering, Alaska",
+      "subtitle": "10 km SE of Deering, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-15 11:21 UTC; Depth Km: 5",
+      "lat": 66.014,
+      "lon": -162.548,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqitw",
       "color": "#eab308"
     },
     {
@@ -2214,24 +2214,6 @@
       "lat": 51.618,
       "lon": 176.855,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiqudl",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 298 km ESE of Attu Station, Alaska",
-      "subtitle": "298 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-08 17:16 UTC; Depth Km: 4.9",
-      "lat": 51.95,
-      "lon": 177.32,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yheabv",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 191 km SE of Perryville, Alaska",
-      "subtitle": "191 km SE of Perryville, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-08 17:08 UTC; Depth Km: 16.1",
-      "lat": 54.754,
-      "lon": -156.907,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhdrrm",
       "color": "#eab308"
     },
     {
@@ -2838,6 +2820,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 27 km NE of Skwentna, Alaska",
+      "subtitle": "27 km NE of Skwentna, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-13 00:32 UTC; Depth Km: 76.2",
+      "lat": 62.139,
+      "lon": -150.976,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypcqtb",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 28 km NW of Petersville, Alaska",
       "subtitle": "28 km NW of Petersville, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-12 08:35 UTC; Depth Km: 85.4",
@@ -3051,15 +3042,6 @@
       "lat": 59.423,
       "lon": -152.7,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypjajo",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 27 km NE of Skwentna, Alaska",
-      "subtitle": "27 km NE of Skwentna, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-13 00:32 UTC; Depth Km: 76.7",
-      "lat": 62.14,
-      "lon": -150.981,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypcqtb",
       "color": "#22c55e"
     },
     {
