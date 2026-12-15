@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T04:01:18.112347+00:00",
+  "generated_at": "2026-12-15T05:01:20.618765+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -378,15 +378,6 @@
       "lat": -5.3252,
       "lon": 151.6477,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 174 km NNW of Sola, Vanuatu",
-      "subtitle": "174 km NNW of Sola, Vanuatu",
-      "body": "Mag: 4.9; Time Utc: 2026-12-08 04:18 UTC; Depth Km: 208.9",
-      "lat": -12.398,
-      "lon": 166.98,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm",
       "color": "#f97316"
     },
     {
@@ -891,6 +882,15 @@
       "lat": -18.8971,
       "lon": -178.0828,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgd",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 42 km SW of Sigli, Indonesia",
+      "subtitle": "42 km SW of Sigli, Indonesia",
+      "body": "Mag: 4.5; Time Utc: 2026-12-10 02:56 UTC; Depth Km: 10",
+      "lat": 5.105,
+      "lon": 95.6929,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb",
       "color": "#f97316"
     },
     {
@@ -2127,15 +2127,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 75 km W of Petrolia, CA",
-      "subtitle": "75 km W of Petrolia, CA",
-      "body": "Mag: 3.17; Time Utc: 2026-12-14 23:27 UTC; Depth Km: 3.42",
-      "lat": 40.3385009765625,
-      "lon": -125.171669006348,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478336",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 12 km NNE of Cabazon, CA",
       "subtitle": "12 km NNE of Cabazon, CA",
       "body": "Mag: 3.14; Time Utc: 2026-12-13 03:54 UTC; Depth Km: 15.76",
@@ -2151,6 +2142,15 @@
       "lat": 19.9605,
       "lon": -155.835333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083422",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 152 km W of Ferndale, California",
+      "subtitle": "152 km W of Ferndale, California",
+      "body": "Mag: 3.1; Time Utc: 2026-12-14 23:27 UTC; Depth Km: 10",
+      "lat": 40.3875,
+      "lon": -126.0497,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67u",
       "color": "#eab308"
     },
     {
@@ -2448,15 +2448,6 @@
       "lat": 51.5171,
       "lon": -179.9725,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh4t",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-08 04:18 UTC; Depth Km: 5",
-      "lat": 51.862,
-      "lon": 177.33,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygecgp",
       "color": "#eab308"
     },
     {
@@ -3321,15 +3312,6 @@
       "lat": 51.887,
       "lon": -177.172,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygkooz",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 37 km W of Adak, Alaska",
-      "subtitle": "37 km W of Adak, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-08 04:08 UTC; Depth Km: 5",
-      "lat": 51.8898,
-      "lon": -177.1792,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh3k",
       "color": "#22c55e"
     },
     {
