@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T09:01:25.227417+00:00",
+  "generated_at": "2026-12-15T10:01:21.028841+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -372,6 +372,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.8 - 48 km E of Ossora, Russia",
+      "subtitle": "48 km E of Ossora, Russia",
+      "body": "Mag: 4.8; Time Utc: 2026-12-15 08:08 UTC; Depth Km: 27.73",
+      "lat": 59.2538,
+      "lon": 163.9162,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.8 - 68 km E of Ossora, Russia",
       "subtitle": "68 km E of Ossora, Russia",
       "body": "Mag: 4.8; Time Utc: 2026-12-15 02:54 UTC; Depth Km: 10",
@@ -558,6 +567,15 @@
       "lat": -2.7085,
       "lon": 68.659,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - 97 km WSW of Abra Pampa, Argentina",
+      "subtitle": "97 km WSW of Abra Pampa, Argentina",
+      "body": "Mag: 4.6; Time Utc: 2026-12-15 06:43 UTC; Depth Km: 235.28",
+      "lat": -22.9821,
+      "lon": -66.6082,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
       "color": "#f97316"
     },
     {
@@ -3267,6 +3285,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 27 km SW of Anchor Point, Alaska",
+      "subtitle": "27 km SW of Anchor Point, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-15 09:21 UTC; Depth Km: 71.6",
+      "lat": 59.612,
+      "lon": -152.185,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytmikp",
       "color": "#22c55e"
     },
     {
