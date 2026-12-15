@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T08:01:27.671145+00:00",
+  "generated_at": "2026-12-15T09:01:25.227417+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1551,15 +1551,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-08 08:51 UTC; Depth Km: 7.1",
-      "lat": 51.672,
-      "lon": 176.874,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygnenk",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 9 km S of Punta Cana, Dominican Republic",
       "subtitle": "9 km S of Punta Cana, Dominican Republic",
       "body": "Mag: 3.55; Time Utc: 2026-12-11 03:42 UTC; Depth Km: 129",
@@ -2097,24 +2088,6 @@
       "lat": 62.673,
       "lon": -149.703,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygpvlu",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 278 km ESE of Attu Station, Alaska",
-      "subtitle": "278 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-08 08:29 UTC; Depth Km: 5.3",
-      "lat": 51.678,
-      "lon": 176.802,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygmlht",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 291 km ESE of Attu Station, Alaska",
-      "subtitle": "291 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-08 08:21 UTC; Depth Km: 4.2",
-      "lat": 51.92,
-      "lon": 177.194,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygmetr",
       "color": "#eab308"
     },
     {
@@ -3294,6 +3267,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 45 km ENE of Pedro Bay, Alaska",
+      "subtitle": "45 km ENE of Pedro Bay, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-15 08:52 UTC; Depth Km: 150.5",
+      "lat": 59.892,
+      "lon": -153.317,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi",
       "color": "#22c55e"
     },
     {
