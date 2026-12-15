@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T16:01:21.934305+00:00",
+  "generated_at": "2026-12-15T17:01:28.607671+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -2253,6 +2253,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 9 km WNW of Kalaoa, Hawaii",
+      "subtitle": "9 km WNW of Kalaoa, Hawaii",
+      "body": "Mag: 3; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 34.33",
+      "lat": 19.772,
+      "lon": -156.06,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bs",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 23 km ENE of Golfo de Santa Clara, Mexico",
       "subtitle": "23 km ENE of Golfo de Santa Clara, Mexico",
       "body": "Mag: 3; Time Utc: 2026-12-15 12:18 UTC; Depth Km: 10",
@@ -2388,15 +2397,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-08 16:36 UTC; Depth Km: 8.33",
-      "lat": 51.5878,
-      "lon": 177.1458,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc1",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
@@ -2484,6 +2484,15 @@
       "lat": 52.2045,
       "lon": -173.7887,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yt",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 236 km WSW of Adak, Alaska",
+      "subtitle": "236 km WSW of Adak, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-13 00:17 UTC; Depth Km: 5.3",
+      "lat": 51.497,
+      "lon": -179.996,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypcdqb",
       "color": "#22c55e"
     },
     {
