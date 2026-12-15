@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T12:01:21.446424+00:00",
+  "generated_at": "2026-12-15T13:01:25.734786+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -486,6 +486,15 @@
       "lat": 28.4659,
       "lon": 94.5294,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - 125 km WNW of Ternate, Indonesia",
+      "subtitle": "125 km WNW of Ternate, Indonesia",
+      "body": "Mag: 4.7; Time Utc: 2026-12-15 05:15 UTC; Depth Km: 39.52",
+      "lat": 1.2987,
+      "lon": 126.378,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
       "color": "#f97316"
     },
     {
@@ -1884,15 +1893,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 267 km ESE of Attu Station, Alaska",
-      "subtitle": "267 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-08 12:57 UTC; Depth Km: 10",
-      "lat": 51.6894,
-      "lon": 176.6227,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh4n",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 20 km WNW of Aguadilla, Puerto Rico",
       "subtitle": "20 km WNW of Aguadilla, Puerto Rico",
       "body": "Mag: 3.29; Time Utc: 2026-12-13 12:27 UTC; Depth Km: 21.18",
@@ -2226,15 +2226,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-08 12:54 UTC; Depth Km: 7.46",
-      "lat": 51.6898,
-      "lon": 177.2244,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhbw",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 40 km N of Brenas, Puerto Rico",
       "subtitle": "40 km N of Brenas, Puerto Rico",
       "body": "Mag: 3.05; Time Utc: 2026-12-12 13:51 UTC; Depth Km: 45.7",
@@ -2250,6 +2241,15 @@
       "lat": 19.1568333333333,
       "lon": -67.1801666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541253",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 23 km ENE of Golfo de Santa Clara, Mexico",
+      "subtitle": "23 km ENE of Golfo de Santa Clara, Mexico",
+      "body": "Mag: 3; Time Utc: 2026-12-15 12:18 UTC; Depth Km: 10",
+      "lat": 31.7744,
+      "lon": -114.2734,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bi",
       "color": "#eab308"
     },
     {
