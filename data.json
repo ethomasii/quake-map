@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T14:01:20.033570+00:00",
+  "generated_at": "2026-12-15T15:01:29.347999+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -75,6 +75,15 @@
       "color": "#dc2626"
     },
     {
+      "title": "M 5.2 - South Sandwich Islands region",
+      "subtitle": "South Sandwich Islands region",
+      "body": "Mag: 5.2; Time Utc: 2026-12-15 14:11 UTC; Depth Km: 116.3",
+      "lat": -60.2537,
+      "lon": -27.2548,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
+      "color": "#dc2626"
+    },
+    {
       "title": "M 5.2 - 103 km SE of Vilyuchinsk, Russia",
       "subtitle": "103 km SE of Vilyuchinsk, Russia",
       "body": "Mag: 5.2; Time Utc: 2026-12-14 14:53 UTC; Depth Km: 47.51",
@@ -90,6 +99,15 @@
       "lat": -15.6923,
       "lon": -173.1255,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.2 - Reykjanes Ridge",
+      "subtitle": "Reykjanes Ridge",
+      "body": "Mag: 5.2; Time Utc: 2026-12-12 13:09 UTC; Depth Km: 10",
+      "lat": 58.9183,
+      "lon": -30.8203,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
       "color": "#dc2626"
     },
     {
@@ -144,15 +162,6 @@
       "lat": -10.8235,
       "lon": 165.6932,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.1 - Reykjanes Ridge",
-      "subtitle": "Reykjanes Ridge",
-      "body": "Mag: 5.1; Time Utc: 2026-12-12 13:09 UTC; Depth Km: 10",
-      "lat": 58.9597,
-      "lon": -30.9467,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
       "color": "#dc2626"
     },
     {
@@ -972,15 +981,6 @@
       "lat": 50.3629,
       "lon": 90.6033,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6e",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 148 km S of Severo-Kuril\u2019sk, Russia",
-      "subtitle": "148 km S of Severo-Kuril\u2019sk, Russia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-08 14:06 UTC; Depth Km: 51.08",
-      "lat": 49.342,
-      "lon": 155.95,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7",
       "color": "#f97316"
     },
     {
@@ -2226,15 +2226,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 237 km WSW of Adak, Alaska",
-      "subtitle": "237 km WSW of Adak, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-08 14:13 UTC; Depth Km: 5.19",
-      "lat": 51.4921,
-      "lon": 179.9923,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh51",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 40 km N of Brenas, Puerto Rico",
       "subtitle": "40 km N of Brenas, Puerto Rico",
       "body": "Mag: 3.05; Time Utc: 2026-12-12 13:51 UTC; Depth Km: 45.7",
@@ -2601,15 +2592,6 @@
       "lat": 36.6254997253418,
       "lon": -121.262496948242,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 8 km WSW of Manhattan Beach, CA",
-      "subtitle": "8 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 2.85; Time Utc: 2026-12-08 14:28 UTC; Depth Km: 12.92",
-      "lat": 33.84967,
-      "lon": -118.49267,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587192",
       "color": "#22c55e"
     },
     {
@@ -3528,15 +3510,6 @@
       "lat": 55.379,
       "lon": -158.359,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhbjlk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 43 km NNW of Glacier View, Alaska",
-      "subtitle": "43 km NNW of Glacier View, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-08 14:57 UTC; Depth Km: 19.7",
-      "lat": 62.151,
-      "lon": -148.054,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygzjok",
       "color": "#22c55e"
     },
     {
