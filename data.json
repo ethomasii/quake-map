@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T18:01:16.853060+00:00",
+  "generated_at": "2026-12-15T19:01:26.715721+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -396,6 +396,15 @@
       "lat": -13.8232,
       "lon": 165.3717,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - Bonin Islands, Japan region",
+      "subtitle": "Bonin Islands, Japan region",
+      "body": "Mag: 4.8; Time Utc: 2026-12-15 17:52 UTC; Depth Km: 10",
+      "lat": 28.5992,
+      "lon": 142.6265,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
       "color": "#f97316"
     },
     {
@@ -801,6 +810,24 @@
       "lat": 0.0628,
       "lon": 123.6372,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 48 km SE of Boyuibe, Bolivia",
+      "subtitle": "48 km SE of Boyuibe, Bolivia",
+      "body": "Mag: 4.5; Time Utc: 2026-12-15 17:50 UTC; Depth Km: 556.13",
+      "lat": -20.7411,
+      "lon": -62.9573,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 40 km W of Palai\u00f3chora, Greece",
+      "subtitle": "40 km W of Palai\u00f3chora, Greece",
+      "body": "Mag: 4.5; Time Utc: 2026-12-15 15:26 UTC; Depth Km: 48.9",
+      "lat": 35.2901,
+      "lon": 23.2459,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
       "color": "#f97316"
     },
     {
@@ -1389,6 +1416,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 3.9 - 144 km S of False Pass, Alaska",
+      "subtitle": "144 km S of False Pass, Alaska",
+      "body": "Mag: 3.9; Time Utc: 2026-12-15 12:18 UTC; Depth Km: 5.9",
+      "lat": 53.555,
+      "lon": -163.289,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytsfso",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.9 - 0 km S of La Romana, Dominican Republic",
       "subtitle": "0 km S of La Romana, Dominican Republic",
       "body": "Mag: 3.85; Time Utc: 2026-12-11 00:35 UTC; Depth Km: 92",
@@ -1902,15 +1938,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-08 18:46 UTC; Depth Km: 13.2",
-      "lat": 51.776,
-      "lon": 177.242,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhhadj",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 20 km WNW of Aguadilla, Puerto Rico",
       "subtitle": "20 km WNW of Aguadilla, Puerto Rico",
       "body": "Mag: 3.29; Time Utc: 2026-12-13 12:27 UTC; Depth Km: 21.18",
@@ -2097,6 +2124,15 @@
       "lat": 51.344,
       "lon": -174.122,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhirxo",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 51 km N of Lo\u00edza, Puerto Rico",
+      "subtitle": "51 km N of Lo\u00edza, Puerto Rico",
+      "body": "Mag: 3.18; Time Utc: 2026-12-15 18:06 UTC; Depth Km: 22.87",
+      "lat": 18.8993333333333,
+      "lon": -65.909,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541618",
       "color": "#eab308"
     },
     {
@@ -2568,15 +2604,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 72 km SSW of Nanwalek, Alaska",
-      "subtitle": "72 km SSW of Nanwalek, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-08 18:56 UTC; Depth Km: 50",
-      "lat": 58.753,
-      "lon": -152.385,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhhjaj",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.86; Time Utc: 2026-12-14 02:21 UTC; Depth Km: 7.17",
@@ -2964,15 +2991,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 58 km S of Whites City, New Mexico",
-      "subtitle": "58 km S of Whites City, New Mexico",
-      "body": "Mag: 2.7; Time Utc: 2026-12-08 18:13 UTC; Depth Km: 4.51",
-      "lat": 31.652,
-      "lon": -104.457,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ydiwen",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3312,6 +3330,24 @@
       "lat": 62.897,
       "lon": -151.016,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypwvua",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 15 km NNW of Nanwalek, Alaska",
+      "subtitle": "15 km NNW of Nanwalek, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-13 03:38 UTC; Depth Km: 69.7",
+      "lat": 59.488,
+      "lon": -152.006,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypivxk",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 8 km WSW of Hope, Alaska",
+      "subtitle": "8 km WSW of Hope, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-13 01:40 UTC; Depth Km: 30.1",
+      "lat": 60.892,
+      "lon": -149.786,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypeyfx",
       "color": "#22c55e"
     },
     {
