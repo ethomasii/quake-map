@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-14T23:01:22.184576+00:00",
+  "generated_at": "2026-12-15T00:01:26.615674+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1164,15 +1164,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 293 km ESE of Attu Station, Alaska",
-      "subtitle": "293 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.3; Time Utc: 2026-12-07 23:31 UTC; Depth Km: 10",
-      "lat": 51.824,
-      "lon": 177.15,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx2",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.2 - 23 km NNE of Semboku, Japan",
       "subtitle": "23 km NNE of Semboku, Japan",
       "body": "Mag: 4.2; Time Utc: 2026-12-12 22:09 UTC; Depth Km: 10",
@@ -1269,15 +1260,6 @@
       "lat": 37.5834,
       "lon": 72.3755,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyp",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 59 km SSW of Challapata, Bolivia",
-      "subtitle": "59 km SSW of Challapata, Bolivia",
-      "body": "Mag: 4.2; Time Utc: 2026-12-07 23:32 UTC; Depth Km: 230.47",
-      "lat": -19.3709,
-      "lon": -67.051,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw8",
       "color": "#f97316"
     },
     {
@@ -1875,6 +1857,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - 235 km WSW of Adak, Alaska",
+      "subtitle": "235 km WSW of Adak, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-10 22:14 UTC; Depth Km: 9.8",
+      "lat": 51.501,
+      "lon": -179.992,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylfzzp",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 298 km ESE of Attu Station, Alaska",
       "subtitle": "298 km ESE of Attu Station, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-09 04:56 UTC; Depth Km: 0.9",
@@ -2019,6 +2010,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 8 km E of Nikolaevsk, Alaska",
+      "subtitle": "8 km E of Nikolaevsk, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-10 20:27 UTC; Depth Km: 72.1",
+      "lat": 59.816,
+      "lon": -151.46,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylclqo",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 204 km SE of Old Harbor, Alaska",
       "subtitle": "204 km SE of Old Harbor, Alaska",
       "body": "Mag: 3.2; Time Utc: 2026-12-10 17:40 UTC; Depth Km: 5",
@@ -2127,6 +2127,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 75 km W of Petrolia, CA",
+      "subtitle": "75 km W of Petrolia, CA",
+      "body": "Mag: 3.17; Time Utc: 2026-12-14 23:27 UTC; Depth Km: 3.42",
+      "lat": 40.3385009765625,
+      "lon": -125.171669006348,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478336",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 12 km NNE of Cabazon, CA",
       "subtitle": "12 km NNE of Cabazon, CA",
       "body": "Mag: 3.14; Time Utc: 2026-12-13 03:54 UTC; Depth Km: 15.76",
@@ -2160,15 +2169,6 @@
       "lat": 51.5171,
       "lon": -179.9727,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yu",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 8 km E of Nikolaevsk, Alaska",
-      "subtitle": "8 km E of Nikolaevsk, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-10 20:27 UTC; Depth Km: 72.7",
-      "lat": 59.813,
-      "lon": -151.459,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylclqo",
       "color": "#eab308"
     },
     {
@@ -2295,6 +2295,24 @@
       "lat": 19.1568333333333,
       "lon": -67.1801666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541253",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 99 km S of King Cove, Alaska",
+      "subtitle": "99 km S of King Cove, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-14 04:55 UTC; Depth Km: 14.6",
+      "lat": 54.165,
+      "lon": -162.228,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrhlid",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 86 km SE of Chiniak, Alaska",
+      "subtitle": "86 km SE of Chiniak, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-14 03:00 UTC; Depth Km: 24.1",
+      "lat": 57.169,
+      "lon": -151.102,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz",
       "color": "#eab308"
     },
     {
@@ -2505,12 +2523,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 86 km ESE of Chiniak, Alaska",
-      "subtitle": "86 km ESE of Chiniak, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-14 03:00 UTC; Depth Km: 13",
-      "lat": 57.209,
-      "lon": -151.06,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz",
+      "title": "M 2.9 - 94 km SSE of Sand Point, Alaska",
+      "subtitle": "94 km SSE of Sand Point, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-14 04:14 UTC; Depth Km: 9.4",
+      "lat": 54.557,
+      "lon": -159.911,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrgbpg",
       "color": "#22c55e"
     },
     {
@@ -2574,6 +2592,24 @@
       "lat": 56.858,
       "lon": -155.817,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymmyyo",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 71 km WSW of Cantwell, Alaska",
+      "subtitle": "71 km WSW of Cantwell, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-10 23:02 UTC; Depth Km: 119.3",
+      "lat": 63.245,
+      "lon": -150.347,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhpud",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 101 km SSE of False Pass, Alaska",
+      "subtitle": "101 km SSE of False Pass, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-10 20:45 UTC; Depth Km: 6.8",
+      "lat": 54.075,
+      "lon": -162.584,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yldbcg",
       "color": "#22c55e"
     },
     {
@@ -2676,6 +2712,24 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 234 km WSW of Adak, Alaska",
+      "subtitle": "234 km WSW of Adak, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-14 04:55 UTC; Depth Km: 8.3",
+      "lat": 51.498,
+      "lon": -179.972,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrhliy",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 62 km SSW of Nikolski, Alaska",
+      "subtitle": "62 km SSW of Nikolski, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-14 04:02 UTC; Depth Km: 23.2",
+      "lat": 52.443,
+      "lon": -169.304,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrfrds",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 91 km NNW of Karluk, Alaska",
       "subtitle": "91 km NNW of Karluk, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-13 17:22 UTC; Depth Km: 114.7",
@@ -2727,15 +2781,6 @@
       "lat": 51.9023,
       "lon": -177.16,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y2",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 70 km WSW of Cantwell, Alaska",
-      "subtitle": "70 km WSW of Cantwell, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-10 23:02 UTC; Depth Km: 121.2",
-      "lat": 63.241,
-      "lon": -150.321,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhpud",
       "color": "#22c55e"
     },
     {
@@ -2871,6 +2916,24 @@
       "lat": 58.994,
       "lon": -154.144,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdpdl",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 237 km WSW of Adak, Alaska",
+      "subtitle": "237 km WSW of Adak, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-14 06:11 UTC; Depth Km: 9.2",
+      "lat": 51.469,
+      "lon": 179.991,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrjzqc",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 99 km SSE of Sand Point, Alaska",
+      "subtitle": "99 km SSE of Sand Point, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-14 04:11 UTC; Depth Km: 19.3",
+      "lat": 54.512,
+      "lon": -159.916,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrfzhx",
       "color": "#22c55e"
     },
     {
@@ -3123,6 +3186,15 @@
       "lat": 18.1501666666667,
       "lon": -67.2841666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 101 km S of King Cove, Alaska",
+      "subtitle": "101 km S of King Cove, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-14 03:43 UTC; Depth Km: 6.8",
+      "lat": 54.151,
+      "lon": -162.276,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrfbjk",
       "color": "#22c55e"
     },
     {
@@ -3497,9 +3569,9 @@
     {
       "title": "M 2.5 - 51 km E of Denali National Park, Alaska",
       "subtitle": "51 km E of Denali National Park, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-10 19:35 UTC; Depth Km: 5",
-      "lat": 63.581,
-      "lon": -150.691,
+      "body": "Mag: 2.5; Time Utc: 2026-12-10 19:35 UTC; Depth Km: 0.3",
+      "lat": 63.588,
+      "lon": -150.684,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylaryx",
       "color": "#22c55e"
     },
