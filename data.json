@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T19:01:26.715721+00:00",
+  "generated_at": "2026-12-15T20:01:17.997781+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -45,6 +45,15 @@
       "lat": 2.803,
       "lon": 126.5693,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.3 - 24 km NW of Norsup, Vanuatu",
+      "subtitle": "24 km NW of Norsup, Vanuatu",
+      "body": "Mag: 5.3; Time Utc: 2026-12-15 19:12 UTC; Depth Km: 34.06",
+      "lat": -15.9244,
+      "lon": 167.218,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
       "color": "#dc2626"
     },
     {
@@ -1110,15 +1119,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 9 km WNW of R\u00edo Grande, Panama",
-      "subtitle": "9 km WNW of R\u00edo Grande, Panama",
-      "body": "Mag: 4.4; Time Utc: 2026-12-08 19:51 UTC; Depth Km: 10",
-      "lat": 7.7594,
-      "lon": -81.4071,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh19",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - 42 km SSE of Adak, Alaska",
       "subtitle": "42 km SSE of Adak, Alaska",
       "body": "Mag: 4.3; Time Utc: 2026-12-15 09:51 UTC; Depth Km: 52.08",
@@ -1560,6 +1560,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.6 - 17 km E of Sterling, Alaska",
+      "subtitle": "17 km E of Sterling, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-15 19:58 UTC; Depth Km: 28.8",
+      "lat": 60.538,
+      "lon": -150.45,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-14 01:09 UTC; Depth Km: 9",
@@ -1713,15 +1722,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 18 km SE of Silver Springs, Nevada",
-      "subtitle": "18 km SE of Silver Springs, Nevada",
-      "body": "Mag: 3.41; Time Utc: 2026-12-08 19:36 UTC; Depth Km: 6.82",
-      "lat": 39.303,
-      "lon": -119.067,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927962",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 159 km SE of Atka, Alaska",
       "subtitle": "159 km SE of Atka, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-14 11:35 UTC; Depth Km: 20",
@@ -1827,15 +1827,6 @@
       "lat": 51.675,
       "lon": 176.578,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhvbxm",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 299 km ESE of Attu Station, Alaska",
-      "subtitle": "299 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-08 19:28 UTC; Depth Km: 9.6",
-      "lat": 51.826,
-      "lon": 177.25,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhiktn",
       "color": "#eab308"
     },
     {
@@ -2118,15 +2109,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 94 km S of Atka, Alaska",
-      "subtitle": "94 km S of Atka, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-08 19:37 UTC; Depth Km: 10.8",
-      "lat": 51.344,
-      "lon": -174.122,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhirxo",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 51 km N of Lo\u00edza, Puerto Rico",
       "subtitle": "51 km N of Lo\u00edza, Puerto Rico",
       "body": "Mag: 3.18; Time Utc: 2026-12-15 18:06 UTC; Depth Km: 22.87",
@@ -2271,15 +2253,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 9 km WNW of Kalaoa, Hawaii",
-      "subtitle": "9 km WNW of Kalaoa, Hawaii",
-      "body": "Mag: 3; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 34.33",
-      "lat": 19.772,
-      "lon": -156.06,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bs",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 23 km ENE of Golfo de Santa Clara, Mexico",
       "subtitle": "23 km ENE of Golfo de Santa Clara, Mexico",
       "body": "Mag: 3; Time Utc: 2026-12-15 12:18 UTC; Depth Km: 10",
@@ -2331,6 +2304,15 @@
       "lat": 31.627,
       "lon": -104.34,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylpprj",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 235 km WSW of Adak, Alaska",
+      "subtitle": "235 km WSW of Adak, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-13 05:39 UTC; Depth Km: 6.9",
+      "lat": 51.499,
+      "lon": -179.993,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypmxhb",
       "color": "#eab308"
     },
     {
@@ -2406,21 +2388,21 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 118 km SSW of Adak, Alaska",
-      "subtitle": "118 km SSW of Adak, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-08 19:47 UTC; Depth Km: 12.8",
-      "lat": 50.854,
-      "lon": -177.112,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhjbpg",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
       "lat": 36.6254997253418,
       "lon": -121.266502380371,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477976",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 3.0 - 12 km WNW of Kalaoa, Hawaii",
+      "subtitle": "12 km WNW of Kalaoa, Hawaii",
+      "body": "Mag: 2.96; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 11.15",
+      "lat": 19.7793333333333,
+      "lon": -156.090833333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085072",
       "color": "#22c55e"
     },
     {
@@ -3027,6 +3009,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 9 km NW of Guffey, Colorado",
+      "subtitle": "9 km NW of Guffey, Colorado",
+      "body": "Mag: 2.6; Time Utc: 2026-12-15 17:36 UTC; Depth Km: 5",
+      "lat": 38.8214,
+      "lon": -105.59,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e7",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 101 km S of King Cove, Alaska",
       "subtitle": "101 km S of King Cove, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-14 03:43 UTC; Depth Km: 6.8",
@@ -3054,12 +3045,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 44 km W of Nanwalek, Alaska",
-      "subtitle": "44 km W of Nanwalek, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-13 03:43 UTC; Depth Km: 72.6",
-      "lat": 59.423,
-      "lon": -152.7,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypjajo",
+      "title": "M 2.6 - 18 km WNW of Akhiok, Alaska",
+      "subtitle": "18 km WNW of Akhiok, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-13 05:32 UTC; Depth Km: 0.9",
+      "lat": 56.989,
+      "lon": -154.465,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypmrla",
       "color": "#22c55e"
     },
     {
@@ -3513,15 +3504,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.5 - 86 km SE of Akutan, Alaska",
-      "subtitle": "86 km SE of Akutan, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-08 19:15 UTC; Depth Km: 26.9",
-      "lat": 53.508,
-      "lon": -164.997,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhhzrc",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.5 - 7 km N of Avenal, CA",
       "subtitle": "7 km N of Avenal, CA",
       "body": "Mag: 2.49; Time Utc: 2026-12-15 03:38 UTC; Depth Km: 8.22",
@@ -3555,15 +3537,6 @@
       "lat": 51.8816666666667,
       "lon": -177.163333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94545998",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 19 km ESE of Naalehu, Hawaii",
-      "subtitle": "19 km ESE of Naalehu, Hawaii",
-      "body": "Mag: 2.46; Time Utc: 2026-12-15 03:33 UTC; Depth Km: 35.81",
-      "lat": 19.0053329467773,
-      "lon": -155.410339355469,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084917",
       "color": "#22c55e"
     },
     {
