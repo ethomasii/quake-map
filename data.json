@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T20:01:17.997781+00:00",
+  "generated_at": "2026-12-15T21:01:18.293393+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -534,6 +534,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.7 - 92 km SE of Gul\u2019cha, Kyrgyzstan",
+      "subtitle": "92 km SE of Gul\u2019cha, Kyrgyzstan",
+      "body": "Mag: 4.7; Time Utc: 2026-12-15 18:54 UTC; Depth Km: 10",
+      "lat": 39.6885,
+      "lon": 74.1655,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.7 - 6 km NW of Sarangani, Philippines",
       "subtitle": "6 km NW of Sarangani, Philippines",
       "body": "Mag: 4.7; Time Utc: 2026-12-15 13:01 UTC; Depth Km: 10.77",
@@ -624,12 +633,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - Carlsberg Ridge",
-      "subtitle": "Carlsberg Ridge",
-      "body": "Mag: 4.7; Time Utc: 2026-12-08 20:51 UTC; Depth Km: 10",
-      "lat": -2.7085,
-      "lon": 68.659,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x",
+      "title": "M 4.6 - 140 km NW of Tobelo, Indonesia",
+      "subtitle": "140 km NW of Tobelo, Indonesia",
+      "body": "Mag: 4.6; Time Utc: 2026-12-15 19:23 UTC; Depth Km: 78.92",
+      "lat": 2.6408,
+      "lon": 127.1355,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
       "color": "#f97316"
     },
     {
@@ -810,15 +819,6 @@
       "lat": 10.954,
       "lon": -62.3746,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.6 - 82 km SE of Gorontalo, Indonesia",
-      "subtitle": "82 km SE of Gorontalo, Indonesia",
-      "body": "Mag: 4.6; Time Utc: 2026-12-08 20:10 UTC; Depth Km: 159.5",
-      "lat": 0.0628,
-      "lon": 123.6372,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e",
       "color": "#f97316"
     },
     {
@@ -1317,15 +1317,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 54 km ENE of Noda, Japan",
-      "subtitle": "54 km ENE of Noda, Japan",
-      "body": "Mag: 4.2; Time Utc: 2026-12-08 20:41 UTC; Depth Km: 46.63",
-      "lat": 40.2577,
-      "lon": 142.4234,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1z",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 2 km WNW of San Cosmo Albanese, Italy",
       "subtitle": "2 km WNW of San Cosmo Albanese, Italy",
       "body": "Mag: 4.1; Time Utc: 2026-12-14 04:35 UTC; Depth Km: 21.97",
@@ -1560,15 +1551,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 17 km E of Sterling, Alaska",
-      "subtitle": "17 km E of Sterling, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-15 19:58 UTC; Depth Km: 28.8",
-      "lat": 60.538,
-      "lon": -150.45,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-14 01:09 UTC; Depth Km: 9",
@@ -1650,6 +1632,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.5 - 16 km E of Funny River, Alaska",
+      "subtitle": "16 km E of Funny River, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-15 19:58 UTC; Depth Km: 40.6",
+      "lat": 60.514,
+      "lon": -150.46,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.5 - 9 km SSW of Port Lions, Alaska",
       "subtitle": "9 km SSW of Port Lions, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-13 08:47 UTC; Depth Km: 47.3",
@@ -1701,15 +1692,6 @@
       "lat": 51.506,
       "lon": -179.984,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykihpf",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 295 km ESE of Attu Station, Alaska",
-      "subtitle": "295 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-08 20:43 UTC; Depth Km: 4",
-      "lat": 51.881,
-      "lon": 177.234,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhkycn",
       "color": "#eab308"
     },
     {
