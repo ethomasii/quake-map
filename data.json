@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T01:01:27.393821+00:00",
+  "generated_at": "2026-12-15T02:01:25.130481+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -282,24 +282,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.0 - 180 km SE of Hihifo, Tonga",
-      "subtitle": "180 km SE of Hihifo, Tonga",
-      "body": "Mag: 5; Time Utc: 2026-12-08 01:28 UTC; Depth Km: 10",
-      "lat": -17.1496,
-      "lon": -172.6446,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.0 - 18 km NNE of Labuan Lombok, Indonesia",
-      "subtitle": "18 km NNE of Labuan Lombok, Indonesia",
-      "body": "Mag: 5; Time Utc: 2026-12-08 01:03 UTC; Depth Km: 10",
-      "lat": -8.3377,
-      "lon": 116.7154,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 4.9 - 236 km E of Inhambane, Mozambique",
       "subtitle": "236 km E of Inhambane, Mozambique",
       "body": "Mag: 4.9; Time Utc: 2026-12-14 06:41 UTC; Depth Km: 10",
@@ -567,6 +549,15 @@
       "lat": -2.7085,
       "lon": 68.659,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - 271 km ESE of Attu Station, Alaska",
+      "subtitle": "271 km ESE of Attu Station, Alaska",
+      "body": "Mag: 4.6; Time Utc: 2026-12-14 21:54 UTC; Depth Km: 10",
+      "lat": 51.6492,
+      "lon": 176.6571,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67d",
       "color": "#f97316"
     },
     {
@@ -1146,15 +1137,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 281 km ESE of Attu Station, Alaska",
-      "subtitle": "281 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.3; Time Utc: 2026-12-08 01:04 UTC; Depth Km: 10",
-      "lat": 51.5186,
-      "lon": 176.6892,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx4",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.2 - 23 km NNE of Semboku, Japan",
       "subtitle": "23 km NNE of Semboku, Japan",
       "body": "Mag: 4.2; Time Utc: 2026-12-12 22:09 UTC; Depth Km: 10",
@@ -1287,15 +1269,6 @@
       "lat": -15.0014,
       "lon": -177.9196,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxj",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 278 km ESE of Attu Station, Alaska",
-      "subtitle": "278 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-08 01:44 UTC; Depth Km: 10",
-      "lat": 51.6369,
-      "lon": 176.7619,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxp",
       "color": "#f97316"
     },
     {
@@ -1632,15 +1605,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-08 01:49 UTC; Depth Km: 15.9",
-      "lat": 51.59,
-      "lon": 176.796,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfzcrt",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
       "subtitle": "26 km SE of La Romana, Dominican Republic",
       "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
@@ -1656,6 +1620,15 @@
       "lat": 39.303,
       "lon": -119.067,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927962",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 159 km SE of Atka, Alaska",
+      "subtitle": "159 km SE of Atka, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-14 11:35 UTC; Depth Km: 20",
+      "lat": 51.096,
+      "lon": -172.728,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yruuue",
       "color": "#eab308"
     },
     {
@@ -1803,12 +1776,12 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-14 21:39 UTC; Depth Km: 3.3",
-      "lat": 51.59,
-      "lon": 177.2,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysoxxw",
+      "title": "M 3.3 - 90 km NNW of Aleneva, Alaska",
+      "subtitle": "90 km NNW of Aleneva, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-15 01:49 UTC; Depth Km: 82.6",
+      "lat": 58.795,
+      "lon": -153.57,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysxgzx",
       "color": "#eab308"
     },
     {
@@ -1944,6 +1917,15 @@
       "lat": 18.884,
       "lon": -65.025,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541233",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-14 21:39 UTC; Depth Km: 10",
+      "lat": 51.5492,
+      "lon": 177.1354,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u678",
       "color": "#eab308"
     },
     {
@@ -2892,6 +2874,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 77 km S of Nikolski, Alaska",
+      "subtitle": "77 km S of Nikolski, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-14 11:27 UTC; Depth Km: 19.3",
+      "lat": 52.242,
+      "lon": -168.91,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrunos",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 237 km WSW of Adak, Alaska",
       "subtitle": "237 km WSW of Adak, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-14 06:11 UTC; Depth Km: 9.2",
@@ -3096,15 +3087,6 @@
       "lat": 53.744,
       "lon": -164.136,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygfpuk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 125 km S of False Pass, Alaska",
-      "subtitle": "125 km S of False Pass, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-08 01:27 UTC; Depth Km: 26.2",
-      "lat": 53.732,
-      "lon": -163.174,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfyjoq",
       "color": "#22c55e"
     },
     {
@@ -3324,15 +3306,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 7 km WSW of P\u0101hala, Hawaii",
-      "subtitle": "7 km WSW of P\u0101hala, Hawaii",
-      "body": "Mag: 2.58; Time Utc: 2026-12-14 22:10 UTC; Depth Km: 7.12",
-      "lat": 19.1858329772949,
-      "lon": -155.551162719727,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084752",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 1 km NNW of Redwood Valley, CA",
       "subtitle": "1 km NNW of Redwood Valley, CA",
       "body": "Mag: 2.58; Time Utc: 2026-12-14 01:10 UTC; Depth Km: 5.46",
@@ -3405,11 +3378,29 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.5 - 23 km NE of Nelson Lagoon, Alaska",
-      "subtitle": "23 km NE of Nelson Lagoon, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-14 10:36 UTC; Depth Km: 160.8",
-      "lat": 56.146,
-      "lon": -160.934,
+      "title": "M 2.5 - 97 km SE of False Pass, Alaska",
+      "subtitle": "97 km SE of False Pass, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 11:56 UTC; Depth Km: 8",
+      "lat": 54.169,
+      "lon": -162.476,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrvmai",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 94 km SE of False Pass, Alaska",
+      "subtitle": "94 km SE of False Pass, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 11:30 UTC; Depth Km: 11.8",
+      "lat": 54.183,
+      "lon": -162.51,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrupqv",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 22 km ENE of Nelson Lagoon, Alaska",
+      "subtitle": "22 km ENE of Nelson Lagoon, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-14 10:36 UTC; Depth Km: 158.2",
+      "lat": 56.082,
+      "lon": -160.879,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrsvbb",
       "color": "#22c55e"
     },
@@ -3654,15 +3645,6 @@
       "lat": 53.57,
       "lon": -164.8,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yghlfp",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 12 km NNE of Quebradillas, Puerto Rico",
-      "subtitle": "12 km NNE of Quebradillas, Puerto Rico",
-      "body": "Mag: 2.5; Time Utc: 2026-12-08 01:13 UTC; Depth Km: 17.84",
-      "lat": 18.584,
-      "lon": -66.9073333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541088",
       "color": "#22c55e"
     },
     {
