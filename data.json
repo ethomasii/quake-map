@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T05:01:20.618765+00:00",
+  "generated_at": "2026-12-15T06:01:28.472025+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -273,15 +273,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.0 - 162 km NE of Lospalos, Timor Leste",
-      "subtitle": "162 km NE of Lospalos, Timor Leste",
-      "body": "Mag: 5; Time Utc: 2026-12-08 05:55 UTC; Depth Km: 140.69",
-      "lat": -7.5215,
-      "lon": 128.0758,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 4.9 - 236 km E of Inhambane, Mozambique",
       "subtitle": "236 km E of Inhambane, Mozambique",
       "body": "Mag: 4.9; Time Utc: 2026-12-14 06:41 UTC; Depth Km: 10",
@@ -369,15 +360,6 @@
       "lat": -13.8232,
       "lon": 165.3717,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 128 km SSW of Kokopo, Papua New Guinea",
-      "subtitle": "128 km SSW of Kokopo, Papua New Guinea",
-      "body": "Mag: 4.9; Time Utc: 2026-12-08 05:12 UTC; Depth Km: 66.66",
-      "lat": -5.3252,
-      "lon": 151.6477,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
       "color": "#f97316"
     },
     {
@@ -759,15 +741,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 91 km SSE of Hihifo, Tonga",
-      "subtitle": "91 km SSE of Hihifo, Tonga",
-      "body": "Mag: 4.6; Time Utc: 2026-12-08 05:06 UTC; Depth Km: 10",
-      "lat": -16.6913,
-      "lon": -173.4078,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 292 km E of Levuka, Fiji",
       "subtitle": "292 km E of Levuka, Fiji",
       "body": "Mag: 4.5; Time Utc: 2026-12-14 23:16 UTC; Depth Km: 576.09",
@@ -1074,6 +1047,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.3 - 27 km N of Murghob, Tajikistan",
+      "subtitle": "27 km N of Murghob, Tajikistan",
+      "body": "Mag: 4.3; Time Utc: 2026-12-15 04:55 UTC; Depth Km: 142.53",
+      "lat": 38.4143,
+      "lon": 73.9144,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.3 - 50 km ENE of Maumere, Indonesia",
       "subtitle": "50 km ENE of Maumere, Indonesia",
       "body": "Mag: 4.3; Time Utc: 2026-12-14 01:04 UTC; Depth Km: 180.08",
@@ -1229,10 +1211,10 @@
     {
       "title": "M 4.2 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-11 03:15 UTC; Depth Km: 5",
-      "lat": 51.886,
-      "lon": 177.422,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylqbik",
+      "body": "Mag: 4.2; Time Utc: 2026-12-11 03:15 UTC; Depth Km: 4.07",
+      "lat": 51.7802,
+      "lon": 177.4319,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ju",
       "color": "#f97316"
     },
     {
@@ -1323,6 +1305,15 @@
       "lat": 26.89,
       "lon": 66.055,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vh",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.0 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 4; Time Utc: 2026-12-10 20:23 UTC; Depth Km: 16.9",
+      "lat": 50.804,
+      "lon": 178.475,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylchom",
       "color": "#f97316"
     },
     {
@@ -1440,6 +1431,15 @@
       "lat": 51.481,
       "lon": -179.98,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhhxq",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.7 - 296 km ESE of Attu Station, Alaska",
+      "subtitle": "296 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-10 21:16 UTC; Depth Km: 8.5",
+      "lat": 51.877,
+      "lon": 177.246,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylecdi",
       "color": "#eab308"
     },
     {
@@ -3099,15 +3099,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 116 km ESE of Akutan, Alaska",
-      "subtitle": "116 km ESE of Akutan, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-08 05:04 UTC; Depth Km: 15.2",
-      "lat": 53.744,
-      "lon": -164.136,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygfpuk",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3252,12 +3243,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 104 km SSE of False Pass, Alaska",
-      "subtitle": "104 km SSE of False Pass, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-10 04:07 UTC; Depth Km: 0.8",
-      "lat": 53.959,
-      "lon": -162.948,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yjvtgn",
+      "title": "M 2.6 - 108 km SSE of False Pass, Alaska",
+      "subtitle": "108 km SSE of False Pass, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-10 04:07 UTC; Depth Km: 5.14",
+      "lat": 53.9269,
+      "lon": -162.9162,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i2",
       "color": "#22c55e"
     },
     {
@@ -3648,15 +3639,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.5 - 89 km SE of Akutan, Alaska",
-      "subtitle": "89 km SE of Akutan, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-08 05:59 UTC; Depth Km: 16.8",
-      "lat": 53.57,
-      "lon": -164.8,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yghlfp",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.5 - 7 km N of Avenal, CA",
       "subtitle": "7 km N of Avenal, CA",
       "body": "Mag: 2.49; Time Utc: 2026-12-15 03:38 UTC; Depth Km: 8.22",
@@ -3690,15 +3672,6 @@
       "lat": 51.8816666666667,
       "lon": -177.163333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94545998",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 19 km SE of Yosemite Valley, CA",
-      "subtitle": "19 km SE of Yosemite Valley, CA",
-      "body": "Mag: 2.47; Time Utc: 2026-12-08 05:08 UTC; Depth Km: 12.85",
-      "lat": 37.6321678161621,
-      "lon": -119.404502868652,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475241",
       "color": "#22c55e"
     },
     {
