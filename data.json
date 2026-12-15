@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T03:01:23.359343+00:00",
+  "generated_at": "2026-12-15T04:01:18.112347+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -390,6 +390,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.8 - 68 km E of Ossora, Russia",
+      "subtitle": "68 km E of Ossora, Russia",
+      "body": "Mag: 4.8; Time Utc: 2026-12-15 02:54 UTC; Depth Km: 10",
+      "lat": 59.3096,
+      "lon": 164.2648,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.8 - Mid-Indian Ridge",
       "subtitle": "Mid-Indian Ridge",
       "body": "Mag: 4.8; Time Utc: 2026-12-14 21:03 UTC; Depth Km: 10",
@@ -765,6 +774,15 @@
       "lat": -16.6913,
       "lon": -173.4078,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 292 km E of Levuka, Fiji",
+      "subtitle": "292 km E of Levuka, Fiji",
+      "body": "Mag: 4.5; Time Utc: 2026-12-14 23:16 UTC; Depth Km: 576.09",
+      "lat": -18.1591,
+      "lon": -177.9171,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67r",
       "color": "#f97316"
     },
     {
@@ -1278,15 +1296,6 @@
       "lat": 51.642,
       "lon": 176.9357,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pp",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 79 km SSE of Alo, Wallis and Futuna",
-      "subtitle": "79 km SSE of Alo, Wallis and Futuna",
-      "body": "Mag: 4.1; Time Utc: 2026-12-08 03:49 UTC; Depth Km: 377.89",
-      "lat": -15.0014,
-      "lon": -177.9196,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxj",
       "color": "#f97316"
     },
     {
@@ -3162,6 +3171,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 15 km NNW of H\u0101w\u012b, Hawaii",
+      "subtitle": "15 km NNW of H\u0101w\u012b, Hawaii",
+      "body": "Mag: 2.6; Time Utc: 2026-12-13 11:54 UTC; Depth Km: 34.55",
+      "lat": 20.3703333333333,
+      "lon": -155.886,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084182",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 44 km W of Nanwalek, Alaska",
       "subtitle": "44 km W of Nanwalek, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-13 03:43 UTC; Depth Km: 72.6",
@@ -3312,15 +3330,6 @@
       "lat": 51.8898,
       "lon": -177.1792,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh3k",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 41 km WNW of Clam Gulch, Alaska",
-      "subtitle": "41 km WNW of Clam Gulch, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-08 03:32 UTC; Depth Km: 85.4",
-      "lat": 60.354,
-      "lon": -152.094,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygcnwb",
       "color": "#22c55e"
     },
     {
@@ -3666,6 +3675,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.5 - 7 km N of Avenal, CA",
+      "subtitle": "7 km N of Avenal, CA",
+      "body": "Mag: 2.49; Time Utc: 2026-12-15 03:38 UTC; Depth Km: 8.22",
+      "lat": 36.0691680908203,
+      "lon": -120.129837036133,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478421",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.5 - 24 km W of Petrolia, CA",
       "subtitle": "24 km W of Petrolia, CA",
       "body": "Mag: 2.48; Time Utc: 2026-12-10 17:25 UTC; Depth Km: 9.38",
@@ -3699,6 +3717,15 @@
       "lat": 37.6321678161621,
       "lon": -119.404502868652,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475241",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 19 km ESE of Naalehu, Hawaii",
+      "subtitle": "19 km ESE of Naalehu, Hawaii",
+      "body": "Mag: 2.46; Time Utc: 2026-12-15 03:33 UTC; Depth Km: 35.81",
+      "lat": 19.0053329467773,
+      "lon": -155.410339355469,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084917",
       "color": "#22c55e"
     },
     {
