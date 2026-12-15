@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T02:01:25.130481+00:00",
+  "generated_at": "2026-12-15T03:01:23.359343+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -486,6 +486,24 @@
       "lat": 28.4659,
       "lon": 94.5294,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - 14 km W of Sarangani, Philippines",
+      "subtitle": "14 km W of Sarangani, Philippines",
+      "body": "Mag: 4.7; Time Utc: 2026-12-15 02:25 UTC; Depth Km: 77.8",
+      "lat": 5.4061,
+      "lon": 125.3333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - 161 km ESE of Taira, Japan",
+      "subtitle": "161 km ESE of Taira, Japan",
+      "body": "Mag: 4.7; Time Utc: 2026-12-15 02:19 UTC; Depth Km: 10",
+      "lat": 26.1751,
+      "lon": 129.6835,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
       "color": "#f97316"
     },
     {
