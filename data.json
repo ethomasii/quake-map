@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T16:01:29.050458+00:00",
+  "generated_at": "2026-12-16T17:01:27.994967+00:00",
   "points": [
     {
       "title": "M 5.7 - Bonin Islands, Japan region",
@@ -1047,24 +1047,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - southeast of the Loyalty Islands",
-      "subtitle": "southeast of the Loyalty Islands",
-      "body": "Mag: 4.5; Time Utc: 2026-12-09 16:47 UTC; Depth Km: 86.87",
-      "lat": -22.3683,
-      "lon": 171.0758,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 22 km ENE of Calingasta, Argentina",
-      "subtitle": "22 km ENE of Calingasta, Argentina",
-      "body": "Mag: 4.5; Time Utc: 2026-12-09 16:07 UTC; Depth Km: 117.51",
-      "lat": -31.2547,
-      "lon": -69.199,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 60 km NNE of Maketu, New Zealand",
       "subtitle": "60 km NNE of Maketu, New Zealand",
       "body": "Mag: 4.4; Time Utc: 2026-12-16 13:24 UTC; Depth Km: 230.89",
@@ -1857,15 +1839,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 4 km WSW of Colma, CA",
-      "subtitle": "4 km WSW of Colma, CA",
-      "body": "Mag: 3.37; Time Utc: 2026-12-09 16:06 UTC; Depth Km: 9.95",
-      "lat": 37.661,
-      "lon": -122.5,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475941",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 90 km NNW of Aleneva, Alaska",
       "subtitle": "90 km NNW of Aleneva, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-15 01:49 UTC; Depth Km: 82.6",
@@ -2205,15 +2178,6 @@
       "lat": 51.6179,
       "lon": 177.2831,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5h1",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 299 km ESE of Attu Station, Alaska",
-      "subtitle": "299 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-09 16:16 UTC; Depth Km: 7",
-      "lat": 51.65,
-      "lon": 177.109,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiyblq",
       "color": "#eab308"
     },
     {
@@ -2712,15 +2676,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-09 16:32 UTC; Depth Km: 4.4",
-      "lat": 51.826,
-      "lon": 177.345,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiyoof",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 1 km WNW of Cabo Rojo, Puerto Rico",
       "subtitle": "1 km WNW of Cabo Rojo, Puerto Rico",
       "body": "Mag: 2.72; Time Utc: 2026-12-11 06:49 UTC; Depth Km: 7.69",
@@ -2736,15 +2691,6 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 7 km WSW of Manhattan Beach, CA",
-      "subtitle": "7 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 2.7; Time Utc: 2026-12-16 09:14 UTC; Depth Km: 12.1",
-      "lat": 33.86133,
-      "lon": -118.4765,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590856",
       "color": "#22c55e"
     },
     {
@@ -3483,15 +3429,6 @@
       "lat": 60.072,
       "lon": -153.308,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yjusdq",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 76 km NE of Adak, Alaska",
-      "subtitle": "76 km NE of Adak, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-09 16:44 UTC; Depth Km: 151.6",
-      "lat": 52.406,
-      "lon": -175.917,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiyzsu",
       "color": "#22c55e"
     },
     {
