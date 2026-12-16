@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T15:01:22.386651+00:00",
+  "generated_at": "2026-12-16T16:01:29.050458+00:00",
   "points": [
     {
       "title": "M 5.7 - Bonin Islands, Japan region",
@@ -849,6 +849,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 198 km SSW of Panguna, Papua New Guinea",
+      "subtitle": "198 km SSW of Panguna, Papua New Guinea",
+      "body": "Mag: 4.5; Time Utc: 2026-12-16 10:30 UTC; Depth Km: 10",
+      "lat": -7.9496,
+      "lon": 154.7383,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 120 km WSW of Santiago de Cao, Peru",
       "subtitle": "120 km WSW of Santiago de Cao, Peru",
       "body": "Mag: 4.5; Time Utc: 2026-12-16 02:43 UTC; Depth Km: 35",
@@ -1053,6 +1062,15 @@
       "lat": -31.2547,
       "lon": -69.199,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - 60 km NNE of Maketu, New Zealand",
+      "subtitle": "60 km NNE of Maketu, New Zealand",
+      "body": "Mag: 4.4; Time Utc: 2026-12-16 13:24 UTC; Depth Km: 230.89",
+      "lat": -37.2828,
+      "lon": 176.7545,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6j2",
       "color": "#f97316"
     },
     {
@@ -1929,15 +1947,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 62 km N of Charlotte Amalie, U.S. Virgin Islands",
-      "subtitle": "62 km N of Charlotte Amalie, U.S. Virgin Islands",
-      "body": "Mag: 3.29; Time Utc: 2026-12-09 15:39 UTC; Depth Km: 20.45",
-      "lat": 18.9025,
-      "lon": -64.9816666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541213",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 23 km SE of Christiansted, U.S. Virgin Islands",
       "subtitle": "23 km SE of Christiansted, U.S. Virgin Islands",
       "body": "Mag: 3.25; Time Utc: 2026-12-10 21:34 UTC; Depth Km: 71.81",
@@ -2205,15 +2214,6 @@
       "lat": 51.65,
       "lon": 177.109,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiyblq",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 274 km ESE of Attu Station, Alaska",
-      "subtitle": "274 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-09 15:33 UTC; Depth Km: 8.6",
-      "lat": 51.813,
-      "lon": 176.847,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiwplt",
       "color": "#eab308"
     },
     {
@@ -2970,15 +2970,6 @@
       "lat": 56.874,
       "lon": -153.683,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yjmria",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 96 km SE of King Cove, Alaska",
-      "subtitle": "96 km SE of King Cove, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-09 15:13 UTC; Depth Km: 10",
-      "lat": 54.354,
-      "lon": -161.462,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yivyhn",
       "color": "#22c55e"
     },
     {
