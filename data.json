@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T04:01:21.087347+00:00",
+  "generated_at": "2026-12-16T05:01:21.172943+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -822,15 +822,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 42 km NNW of G\u00fciria, Venezuela",
-      "subtitle": "42 km NNW of G\u00fciria, Venezuela",
-      "body": "Mag: 4.6; Time Utc: 2026-12-09 04:04 UTC; Depth Km: 108.5",
-      "lat": 10.954,
-      "lon": -62.3746,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 120 km WSW of Santiago de Cao, Peru",
       "subtitle": "120 km WSW of Santiago de Cao, Peru",
       "body": "Mag: 4.5; Time Utc: 2026-12-16 02:43 UTC; Depth Km: 35",
@@ -1443,15 +1434,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.0 - 295 km ESE of Attu Station, Alaska",
-      "subtitle": "295 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4; Time Utc: 2026-12-09 04:41 UTC; Depth Km: 10",
-      "lat": 51.5609,
-      "lon": 176.975,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9b",
-      "color": "#f97316"
-    },
-    {
       "title": "M 3.9 - 6 km WSW of Kahaluu-Keauhou, Hawaii",
       "subtitle": "6 km WSW of Kahaluu-Keauhou, Hawaii",
       "body": "Mag: 3.91; Time Utc: 2026-12-15 22:24 UTC; Depth Km: 22.01",
@@ -1686,12 +1668,12 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 211 km SE of Chiniak, Alaska",
-      "subtitle": "211 km SE of Chiniak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-16 00:30 UTC; Depth Km: 5",
-      "lat": 56.408,
-      "lon": -149.59,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuqqwf",
+      "title": "M 3.5 - 226 km SE of Chiniak, Alaska",
+      "subtitle": "226 km SE of Chiniak, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-16 03:30 UTC; Depth Km: 5",
+      "lat": 56.423,
+      "lon": -149.247,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuwpte",
       "color": "#eab308"
     },
     {
@@ -1953,24 +1935,6 @@
       "lat": 51.501,
       "lon": -179.992,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylfzzp",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 298 km ESE of Attu Station, Alaska",
-      "subtitle": "298 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-09 04:56 UTC; Depth Km: 0.9",
-      "lat": 51.486,
-      "lon": 176.943,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yibizv",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-09 04:35 UTC; Depth Km: 33.78",
-      "lat": 51.2421,
-      "lon": 178.8968,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9a",
       "color": "#eab308"
     },
     {
@@ -2502,6 +2466,15 @@
       "lat": 55.568,
       "lon": -156.991,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuulpz",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 225 km SE of Chiniak, Alaska",
+      "subtitle": "225 km SE of Chiniak, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-16 00:30 UTC; Depth Km: 10",
+      "lat": 56.274,
+      "lon": -149.4932,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fv",
       "color": "#22c55e"
     },
     {
@@ -3081,15 +3054,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 97 km SSE of False Pass, Alaska",
-      "subtitle": "97 km SSE of False Pass, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-09 04:01 UTC; Depth Km: 14.8",
-      "lat": 54.09,
-      "lon": -162.674,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhznzf",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3267,15 +3231,6 @@
       "lat": 39.2701683044434,
       "lon": -123.207168579102,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477956",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 2 km ESE of The Geysers, CA",
-      "subtitle": "2 km ESE of The Geysers, CA",
-      "body": "Mag: 2.56; Time Utc: 2026-12-09 04:14 UTC; Depth Km: 1.52",
-      "lat": 38.7678337097168,
-      "lon": -122.733001708984,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475666",
       "color": "#22c55e"
     },
     {
