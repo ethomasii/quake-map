@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T02:01:14.417203+00:00",
+  "generated_at": "2026-12-16T03:01:24.011442+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -14,9 +14,9 @@
     {
       "title": "M 5.7 - Bonin Islands, Japan region",
       "subtitle": "Bonin Islands, Japan region",
-      "body": "Mag: 5.7; Time Utc: 2026-12-16 01:00 UTC; Depth Km: 550.08",
-      "lat": 27.4429,
-      "lon": 138.9595,
+      "body": "Mag: 5.7; Time Utc: 2026-12-16 01:00 UTC; Depth Km: 567.12",
+      "lat": 27.4159,
+      "lon": 138.92,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
       "color": "#dc2626"
     },
@@ -831,6 +831,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - south of the Fiji Islands",
+      "subtitle": "south of the Fiji Islands",
+      "body": "Mag: 4.5; Time Utc: 2026-12-16 02:03 UTC; Depth Km: 532.15",
+      "lat": -24.3212,
+      "lon": 179.7991,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 48 km SE of Boyuibe, Bolivia",
       "subtitle": "48 km SE of Boyuibe, Bolivia",
       "body": "Mag: 4.5; Time Utc: 2026-12-15 17:50 UTC; Depth Km: 556.13",
@@ -1044,6 +1053,15 @@
       "lat": 50.3629,
       "lon": 90.6033,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6e",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - 237 km ENE of Lospalos, Timor Leste",
+      "subtitle": "237 km ENE of Lospalos, Timor Leste",
+      "body": "Mag: 4.4; Time Utc: 2026-12-16 02:36 UTC; Depth Km: 70.73",
+      "lat": -7.7127,
+      "lon": 128.9909,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gp",
       "color": "#f97316"
     },
     {
@@ -2181,6 +2199,24 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.1 - 292 km ESE of Attu Station, Alaska",
+      "subtitle": "292 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-13 12:10 UTC; Depth Km: 5.2",
+      "lat": 51.835,
+      "lon": 177.142,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypzygw",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-13 11:36 UTC; Depth Km: 11.2",
+      "lat": 51.89,
+      "lon": 177.371,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypyuop",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 184 km SSE of Unalaska, Alaska",
       "subtitle": "184 km SSE of Unalaska, Alaska",
       "body": "Mag: 3.1; Time Utc: 2026-12-13 08:09 UTC; Depth Km: 18.6",
@@ -2448,6 +2484,15 @@
       "lat": 41.5643333333333,
       "lon": -109.873,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167541",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 119 km SE of Chignik, Alaska",
+      "subtitle": "119 km SE of Chignik, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-16 02:24 UTC; Depth Km: 8.9",
+      "lat": 55.568,
+      "lon": -156.991,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuulpz",
       "color": "#22c55e"
     },
     {
@@ -2799,6 +2844,15 @@
       "lat": 36.0045013427734,
       "lon": -120.56600189209,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 38 km SSW of Skwentna, Alaska",
+      "subtitle": "38 km SSW of Skwentna, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-16 02:54 UTC; Depth Km: 101.5",
+      "lat": 61.685,
+      "lon": -151.75,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuvlvc",
       "color": "#22c55e"
     },
     {
