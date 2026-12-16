@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T10:01:19.466949+00:00",
+  "generated_at": "2026-12-16T11:01:22.009938+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -225,6 +225,15 @@
       "lat": -5.825,
       "lon": 150.0895,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.0 - 277 km SSW of Severo-Kuril\u2019sk, Russia",
+      "subtitle": "277 km SSW of Severo-Kuril\u2019sk, Russia",
+      "body": "Mag: 5; Time Utc: 2026-12-16 09:47 UTC; Depth Km: 81.99",
+      "lat": 48.4697,
+      "lon": 154.3261,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
       "color": "#dc2626"
     },
     {
@@ -1107,6 +1116,15 @@
       "lat": -24.3403,
       "lon": -67.1992,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - southeast of Easter Island",
+      "subtitle": "southeast of Easter Island",
+      "body": "Mag: 4.4; Time Utc: 2026-12-12 03:09 UTC; Depth Km: 10",
+      "lat": -35.6876,
+      "lon": -102.4823,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ib",
       "color": "#f97316"
     },
     {
@@ -2406,15 +2424,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 287 km ESE of Attu Station, Alaska",
-      "subtitle": "287 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-09 10:26 UTC; Depth Km: 10",
-      "lat": 51.7868,
-      "lon": 177.0381,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9j",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
@@ -2601,15 +2610,6 @@
       "lat": 51.837,
       "lon": 177.372,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiqqyi",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-09 10:39 UTC; Depth Km: 8.6",
-      "lat": 51.804,
-      "lon": 177.283,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yimuty",
       "color": "#22c55e"
     },
     {
@@ -3081,15 +3081,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 9 km NW of Guffey, Colorado",
-      "subtitle": "9 km NW of Guffey, Colorado",
-      "body": "Mag: 2.6; Time Utc: 2026-12-15 17:36 UTC; Depth Km: 5",
-      "lat": 38.8214,
-      "lon": -105.59,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e7",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 94 km S of King Cove, Alaska",
       "subtitle": "94 km S of King Cove, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-14 03:43 UTC; Depth Km: 2.07",
@@ -3303,6 +3294,15 @@
       "lat": 57.394,
       "lon": -155.732,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yumszw",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 12 km NNW of Guffey, Colorado",
+      "subtitle": "12 km NNW of Guffey, Colorado",
+      "body": "Mag: 2.5; Time Utc: 2026-12-15 17:36 UTC; Depth Km: 5",
+      "lat": 38.8544,
+      "lon": -105.5774,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e7",
       "color": "#22c55e"
     },
     {
@@ -3600,6 +3600,15 @@
       "lat": 51.8816666666667,
       "lon": -177.163333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94545998",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 8 km SSE of Maria Antonia, Puerto Rico",
+      "subtitle": "8 km SSE of Maria Antonia, Puerto Rico",
+      "body": "Mag: 2.46; Time Utc: 2026-12-16 09:55 UTC; Depth Km: 12.07",
+      "lat": 17.9136666666667,
+      "lon": -66.8468333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541678",
       "color": "#22c55e"
     }
   ]
