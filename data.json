@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-15T23:01:23.223866+00:00",
+  "generated_at": "2026-12-16T00:01:16.362607+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1224,15 +1224,6 @@
       "lat": 10.1472,
       "lon": -84.3942,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe3",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.3 - 51 km WNW of Darreh Shahr, Iran",
-      "subtitle": "51 km WNW of Darreh Shahr, Iran",
-      "body": "Mag: 4.3; Time Utc: 2026-12-08 23:29 UTC; Depth Km: 10",
-      "lat": 33.3196,
-      "lon": 46.8639,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh3a",
       "color": "#f97316"
     },
     {
@@ -2793,6 +2784,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 100 km SE of Ugashik, Alaska",
+      "subtitle": "100 km SE of Ugashik, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-15 23:09 UTC; Depth Km: 5",
+      "lat": 56.989,
+      "lon": -156.044,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yunyit",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 58 km ESE of King Salmon, Alaska",
       "subtitle": "58 km ESE of King Salmon, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-14 22:53 UTC; Depth Km: 157",
@@ -3231,6 +3231,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 10 km ESE of Willow, Alaska",
+      "subtitle": "10 km ESE of Willow, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-15 23:37 UTC; Depth Km: 9.9",
+      "lat": 61.723,
+      "lon": -149.853,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuowjv",
       "color": "#22c55e"
     },
     {
