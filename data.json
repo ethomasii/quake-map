@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T01:01:22.798363+00:00",
+  "generated_at": "2026-12-16T02:01:14.417203+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -9,6 +9,15 @@
       "lat": -48.8764,
       "lon": 123.7123,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.7 - Bonin Islands, Japan region",
+      "subtitle": "Bonin Islands, Japan region",
+      "body": "Mag: 5.7; Time Utc: 2026-12-16 01:00 UTC; Depth Km: 550.08",
+      "lat": 27.4429,
+      "lon": 138.9595,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
       "color": "#dc2626"
     },
     {
@@ -1434,15 +1443,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.8 - 26 km S of Boca de Yuma, Dominican Republic",
-      "subtitle": "26 km S of Boca de Yuma, Dominican Republic",
-      "body": "Mag: 3.81; Time Utc: 2026-12-09 01:46 UTC; Depth Km: 103",
-      "lat": 18.1416,
-      "lon": -68.64,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026343000",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.8 - 235 km WSW of Adak, Alaska",
       "subtitle": "235 km WSW of Adak, Alaska",
       "body": "Mag: 3.8; Time Utc: 2026-12-10 06:13 UTC; Depth Km: 7.05",
@@ -1731,6 +1731,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - 290 km ESE of Attu Station, Alaska",
+      "subtitle": "290 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-13 11:01 UTC; Depth Km: 8.9",
+      "lat": 51.958,
+      "lon": 177.198,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypxqfq",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.4 - 233 km W of Adak, Alaska",
       "subtitle": "233 km W of Adak, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-13 06:11 UTC; Depth Km: 13.66",
@@ -1812,15 +1821,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 265 km ESE of Attu Station, Alaska",
-      "subtitle": "265 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-09 01:47 UTC; Depth Km: 3.8",
-      "lat": 51.675,
-      "lon": 176.578,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhvbxm",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 143 km NNE of Cruz Bay, U.S. Virgin Islands",
       "subtitle": "143 km NNE of Cruz Bay, U.S. Virgin Islands",
       "body": "Mag: 3.38; Time Utc: 2026-12-12 18:23 UTC; Depth Km: 29.42",
@@ -1872,6 +1872,15 @@
       "lat": 51.8494,
       "lon": 176.747,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61q",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 296 km ESE of Attu Station, Alaska",
+      "subtitle": "296 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-13 10:49 UTC; Depth Km: 8.7",
+      "lat": 51.82,
+      "lon": 177.197,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypxgfi",
       "color": "#eab308"
     },
     {
@@ -2775,15 +2784,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 2 km NNE of The Geysers, CA",
-      "subtitle": "2 km NNE of The Geysers, CA",
-      "body": "Mag: 2.8; Time Utc: 2026-12-09 01:08 UTC; Depth Km: 1.06",
-      "lat": 38.7963333129883,
-      "lon": -122.749000549316,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475571",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 1 km WNW of Cabo Rojo, Puerto Rico",
       "subtitle": "1 km WNW of Cabo Rojo, Puerto Rico",
       "body": "Mag: 2.72; Time Utc: 2026-12-11 06:49 UTC; Depth Km: 7.69",
@@ -3371,9 +3371,9 @@
     {
       "title": "M 2.5 - 46 km NNW of Petersville, Alaska",
       "subtitle": "46 km NNW of Petersville, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-13 10:38 UTC; Depth Km: 109.2",
-      "lat": 62.897,
-      "lon": -151.016,
+      "body": "Mag: 2.5; Time Utc: 2026-12-13 10:38 UTC; Depth Km: 108.4",
+      "lat": 62.902,
+      "lon": -151.012,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypwvua",
       "color": "#22c55e"
     },
