@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T09:01:20.975533+00:00",
+  "generated_at": "2026-12-16T10:01:19.466949+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -225,15 +225,6 @@
       "lat": -5.825,
       "lon": 150.0895,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.1 - 25 km SSW of Lae, Papua New Guinea",
-      "subtitle": "25 km SSW of Lae, Papua New Guinea",
-      "body": "Mag: 5.1; Time Utc: 2026-12-09 09:08 UTC; Depth Km: 24.33",
-      "lat": -6.9292,
-      "lon": 146.9016,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v",
       "color": "#dc2626"
     },
     {
@@ -840,15 +831,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 154 km WSW of Tual, Indonesia",
-      "subtitle": "154 km WSW of Tual, Indonesia",
-      "body": "Mag: 4.6; Time Utc: 2026-12-09 09:54 UTC; Depth Km: 35",
-      "lat": -6.0713,
-      "lon": 131.4254,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 120 km WSW of Santiago de Cao, Peru",
       "subtitle": "120 km WSW of Santiago de Cao, Peru",
       "body": "Mag: 4.5; Time Utc: 2026-12-16 02:43 UTC; Depth Km: 35",
@@ -1110,6 +1092,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - central Mid-Atlantic Ridge",
+      "subtitle": "central Mid-Atlantic Ridge",
+      "body": "Mag: 4.4; Time Utc: 2026-12-12 21:51 UTC; Depth Km: 10",
+      "lat": 9.5029,
+      "lon": -40.6723,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6i3",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina",
       "subtitle": "90 km W of San Antonio de los Cobres, Argentina",
       "body": "Mag: 4.4; Time Utc: 2026-12-12 09:37 UTC; Depth Km: 172.13",
@@ -1152,15 +1143,6 @@
       "lat": 35.0532,
       "lon": 23.6538,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhd1",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.4 - 35 km N of Kyzyl-Khaya, Russia",
-      "subtitle": "35 km N of Kyzyl-Khaya, Russia",
-      "body": "Mag: 4.4; Time Utc: 2026-12-09 09:23 UTC; Depth Km: 10",
-      "lat": 50.3729,
-      "lon": 89.8579,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6x",
       "color": "#f97316"
     },
     {
@@ -2127,15 +2109,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 279 km ESE of Attu Station, Alaska",
-      "subtitle": "279 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-09 09:14 UTC; Depth Km: 1.9",
-      "lat": 51.829,
-      "lon": 176.933,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yijzns",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 51 km N of Lo\u00edza, Puerto Rico",
       "subtitle": "51 km N of Lo\u00edza, Puerto Rico",
       "body": "Mag: 3.18; Time Utc: 2026-12-15 18:06 UTC; Depth Km: 22.87",
@@ -2163,11 +2136,11 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 8 km N of Guffey, Colorado",
-      "subtitle": "8 km N of Guffey, Colorado",
+      "title": "M 3.1 - 11 km NNW of Guffey, Colorado",
+      "subtitle": "11 km NNW of Guffey, Colorado",
       "body": "Mag: 3.1; Time Utc: 2026-12-15 08:58 UTC; Depth Km: 5",
-      "lat": 38.83,
-      "lon": -105.5298,
+      "lat": 38.8506,
+      "lon": -105.5613,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ai",
       "color": "#eab308"
     },
@@ -2439,15 +2412,6 @@
       "lat": 51.7868,
       "lon": 177.0381,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9j",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 293 km ESE of Attu Station, Alaska",
-      "subtitle": "293 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-09 09:49 UTC; Depth Km: 12.6",
-      "lat": 51.747,
-      "lon": 177.092,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yildqe",
       "color": "#eab308"
     },
     {
@@ -2847,6 +2811,24 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 7 km WSW of Manhattan Beach, CA",
+      "subtitle": "7 km WSW of Manhattan Beach, CA",
+      "body": "Mag: 2.7; Time Utc: 2026-12-16 09:14 UTC; Depth Km: 12.1",
+      "lat": 33.86133,
+      "lon": -118.4765,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590856",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 25 km SW of Jal, New Mexico",
+      "subtitle": "25 km SW of Jal, New Mexico",
+      "body": "Mag: 2.7; Time Utc: 2026-12-16 07:20 UTC; Depth Km: 7.11",
+      "lat": 31.949,
+      "lon": -103.378,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yrfaqo",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 81 km ESE of Egegik, Alaska",
       "subtitle": "81 km ESE of Egegik, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-16 06:33 UTC; Depth Km: 126.2",
@@ -3060,15 +3042,6 @@
       "lat": 54.354,
       "lon": -161.462,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yivyhn",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 19 km SSE of Atka, Alaska",
-      "subtitle": "19 km SSE of Atka, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-09 09:06 UTC; Depth Km: 147.5",
-      "lat": 52.046,
-      "lon": -174.046,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yijpen",
       "color": "#22c55e"
     },
     {
@@ -3303,6 +3276,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 41 km E of Chignik, Alaska",
+      "subtitle": "41 km E of Chignik, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-16 09:12 UTC; Depth Km: 70.2",
+      "lat": 56.254,
+      "lon": -157.73,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvibqb",
       "color": "#22c55e"
     },
     {
@@ -3582,24 +3564,6 @@
       "lat": 52.406,
       "lon": -175.917,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiyzsu",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 77 km NE of Akutan, Alaska",
-      "subtitle": "77 km NE of Akutan, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-09 09:57 UTC; Depth Km: 173.2",
-      "lat": 54.687,
-      "lon": -165.053,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiljxh",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 79 km WNW of Aleneva, Alaska",
-      "subtitle": "79 km WNW of Aleneva, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-09 09:11 UTC; Depth Km: 85.7",
-      "lat": 58.423,
-      "lon": -154.08,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yijwjs",
       "color": "#22c55e"
     },
     {
