@@ -1,16 +1,7 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T14:01:16.689875+00:00",
+  "generated_at": "2026-12-16T15:01:22.386651+00:00",
   "points": [
-    {
-      "title": "M 5.9 - western Indian-Antarctic Ridge",
-      "subtitle": "western Indian-Antarctic Ridge",
-      "body": "Mag: 5.9; Time Utc: 2026-12-09 14:49 UTC; Depth Km: 10",
-      "lat": -48.8764,
-      "lon": 123.7123,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
-      "color": "#dc2626"
-    },
     {
       "title": "M 5.7 - Bonin Islands, Japan region",
       "subtitle": "Bonin Islands, Japan region",
@@ -1062,15 +1053,6 @@
       "lat": -31.2547,
       "lon": -69.199,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - south of the Fiji Islands",
-      "subtitle": "south of the Fiji Islands",
-      "body": "Mag: 4.5; Time Utc: 2026-12-09 14:26 UTC; Depth Km: 510.01",
-      "lat": -25.3327,
-      "lon": 179.93,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9k",
       "color": "#f97316"
     },
     {
