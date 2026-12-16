@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T19:01:19.303194+00:00",
+  "generated_at": "2026-12-16T20:01:03.511194+00:00",
   "points": [
     {
       "title": "M 5.7 - Bonin Islands, Japan region",
@@ -1470,6 +1470,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.7 - 106 km SSE of Sand Point, Alaska",
+      "subtitle": "106 km SSE of Sand Point, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-13 16:57 UTC; Depth Km: 22.9",
+      "lat": 54.478,
+      "lon": -159.769,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqjmve",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 96 km S of King Cove, Alaska",
       "subtitle": "96 km S of King Cove, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-13 08:27 UTC; Depth Km: 9.53",
@@ -1719,6 +1728,15 @@
       "lat": 18.8423333333333,
       "lon": -64.39,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541528",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-13 16:10 UTC; Depth Km: 3.6",
+      "lat": 51.323,
+      "lon": 177.426,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqhyjg",
       "color": "#eab308"
     },
     {
@@ -2199,6 +2217,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 97 km SSE of Sand Point, Alaska",
+      "subtitle": "97 km SSE of Sand Point, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-13 16:58 UTC; Depth Km: 3.2",
+      "lat": 54.549,
+      "lon": -159.83,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqjnnb",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 69 km ENE of Chignik, Alaska",
       "subtitle": "69 km ENE of Chignik, Alaska",
       "body": "Mag: 3; Time Utc: 2026-12-13 13:01 UTC; Depth Km: 63.7",
@@ -2268,15 +2295,6 @@
       "lat": 65.178,
       "lon": -149.296,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylusym",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 61 km S of Whites City, New Mexico",
-      "subtitle": "61 km S of Whites City, New Mexico",
-      "body": "Mag: 3; Time Utc: 2026-12-09 19:25 UTC; Depth Km: 6.1",
-      "lat": 31.623,
-      "lon": -104.341,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yfgzgl",
       "color": "#eab308"
     },
     {
@@ -2505,6 +2523,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 37 km E of Kodiak, Alaska",
+      "subtitle": "37 km E of Kodiak, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-16 19:04 UTC; Depth Km: 27.1",
+      "lat": 57.817,
+      "lon": -151.784,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywbvah",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 42 km E of Pedro Bay, Alaska",
       "subtitle": "42 km E of Pedro Bay, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-16 18:27 UTC; Depth Km: 131",
@@ -2556,6 +2583,15 @@
       "lat": 58.352,
       "lon": -154.942,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqkigt",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 95 km SSE of Sand Point, Alaska",
+      "subtitle": "95 km SSE of Sand Point, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-13 17:09 UTC; Depth Km: 1.6",
+      "lat": 54.553,
+      "lon": -159.9,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqjxnq",
       "color": "#22c55e"
     },
     {
@@ -3285,6 +3321,15 @@
       "lat": 28.769,
       "lon": -99.038,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ymzafk",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 78 km SSE of Akutan, Alaska",
+      "subtitle": "78 km SSE of Akutan, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-13 17:12 UTC; Depth Km: 27.3",
+      "lat": 53.471,
+      "lon": -165.359,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqjzyz",
       "color": "#22c55e"
     },
     {
