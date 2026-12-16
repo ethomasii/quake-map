@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T05:01:21.172943+00:00",
+  "generated_at": "2026-12-16T06:01:23.153328+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -225,6 +225,15 @@
       "lat": -6.9292,
       "lon": 146.9016,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.0 - 150 km ENE of Santa Cruz das Flores, Portugal",
+      "subtitle": "150 km ENE of Santa Cruz das Flores, Portugal",
+      "body": "Mag: 5; Time Utc: 2026-12-16 04:53 UTC; Depth Km: 10",
+      "lat": 40.0722,
+      "lon": -29.559,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
       "color": "#dc2626"
     },
     {
@@ -1569,15 +1578,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 277 km ESE of Attu Station, Alaska",
-      "subtitle": "277 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-09 05:47 UTC; Depth Km: 5",
-      "lat": 51.875,
-      "lon": 176.946,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yidbjm",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
@@ -1740,6 +1740,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - 231 km SE of Chiniak, Alaska",
+      "subtitle": "231 km SE of Chiniak, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-16 03:45 UTC; Depth Km: 5",
+      "lat": 56.437,
+      "lon": -149.139,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuxedx",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.4 - 159 km SE of Atka, Alaska",
       "subtitle": "159 km SE of Atka, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-14 11:35 UTC; Depth Km: 20",
@@ -1836,15 +1845,6 @@
       "lat": 64.695,
       "lon": -149.543,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yipfed",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 269 km ESE of Attu Station, Alaska",
-      "subtitle": "269 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-09 05:06 UTC; Depth Km: 8.1",
-      "lat": 51.697,
-      "lon": 176.657,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yibsgc",
       "color": "#eab308"
     },
     {
@@ -3045,15 +3045,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 117 km ESE of Akutan, Alaska",
-      "subtitle": "117 km ESE of Akutan, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-09 05:04 UTC; Depth Km: 22.1",
-      "lat": 53.659,
-      "lon": -164.185,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yibqpd",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
@@ -3114,6 +3105,15 @@
       "lat": 60.333,
       "lon": -151.556,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqxhof",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 59 km SW of Nikolski, Alaska",
+      "subtitle": "59 km SW of Nikolski, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-13 12:27 UTC; Depth Km: 17.9",
+      "lat": 52.563,
+      "lon": -169.486,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqamuw",
       "color": "#22c55e"
     },
     {
