@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T12:01:21.242583+00:00",
+  "generated_at": "2026-12-16T13:01:28.577062+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -316,6 +316,15 @@
       "lon": 111.4983,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 27 km E of Marihatag, Philippines",
+      "subtitle": "27 km E of Marihatag, Philippines",
+      "body": "Mag: 4.9; Time Utc: 2026-12-16 11:51 UTC; Depth Km: 10",
+      "lat": 8.7919,
+      "lon": 126.5443,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 271 km SSW of Pagar Alam, Indonesia",
@@ -1062,15 +1071,6 @@
       "lat": -25.3327,
       "lon": 179.93,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9k",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 133 km SW of Bandar Lampung, Indonesia",
-      "subtitle": "133 km SW of Bandar Lampung, Indonesia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-09 12:03 UTC; Depth Km: 38.14",
-      "lat": -6.3793,
-      "lon": 104.5226,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f",
       "color": "#f97316"
     },
     {
@@ -2253,15 +2253,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 285 km ESE of Attu Station, Alaska",
-      "subtitle": "285 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-09 12:38 UTC; Depth Km: 1.2",
-      "lat": 51.618,
-      "lon": 176.855,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiqudl",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 40 km N of Brenas, Puerto Rico",
       "subtitle": "40 km N of Brenas, Puerto Rico",
       "body": "Mag: 3.05; Time Utc: 2026-12-12 13:51 UTC; Depth Km: 45.7",
@@ -2583,15 +2574,6 @@
       "lat": 52.463,
       "lon": -169.31,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ykygqe",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-09 12:34 UTC; Depth Km: 7.2",
-      "lat": 51.837,
-      "lon": 177.372,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yiqqyi",
       "color": "#22c55e"
     },
     {
