@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T03:01:24.011442+00:00",
+  "generated_at": "2026-12-16T04:01:21.087347+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -831,12 +831,30 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 120 km WSW of Santiago de Cao, Peru",
+      "subtitle": "120 km WSW of Santiago de Cao, Peru",
+      "body": "Mag: 4.5; Time Utc: 2026-12-16 02:43 UTC; Depth Km: 35",
+      "lat": -8.4169,
+      "lon": -80.2337,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - south of the Fiji Islands",
       "subtitle": "south of the Fiji Islands",
       "body": "Mag: 4.5; Time Utc: 2026-12-16 02:03 UTC; Depth Km: 532.15",
       "lat": -24.3212,
       "lon": 179.7991,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 25 km E of Lata, Solomon Islands",
+      "subtitle": "25 km E of Lata, Solomon Islands",
+      "body": "Mag: 4.5; Time Utc: 2026-12-15 22:23 UTC; Depth Km: 96.4",
+      "lat": -10.7089,
+      "lon": 166.0309,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb",
       "color": "#f97316"
     },
     {
@@ -1143,6 +1161,15 @@
       "lat": 13.0869,
       "lon": -90.2681,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6a",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - south of the Fiji Islands",
+      "subtitle": "south of the Fiji Islands",
+      "body": "Mag: 4.3; Time Utc: 2026-12-16 03:43 UTC; Depth Km: 597.76",
+      "lat": -22.3665,
+      "lon": -179.5953,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gw",
       "color": "#f97316"
     },
     {
@@ -1866,15 +1893,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 224 km SE of Chiniak, Alaska",
-      "subtitle": "224 km SE of Chiniak, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-15 22:27 UTC; Depth Km: 9.6",
-      "lat": 56.447,
-      "lon": -149.262,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yumnvj",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 90 km NNW of Aleneva, Alaska",
       "subtitle": "90 km NNW of Aleneva, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-15 01:49 UTC; Depth Km: 82.6",
@@ -1974,15 +1992,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 93 km NNE of Cruz Bay, U.S. Virgin Islands",
-      "subtitle": "93 km NNE of Cruz Bay, U.S. Virgin Islands",
-      "body": "Mag: 3.28; Time Utc: 2026-12-09 03:08 UTC; Depth Km: 39.83",
-      "lat": 19.1506666666667,
-      "lon": -64.5901666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541173",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 23 km SE of Christiansted, U.S. Virgin Islands",
       "subtitle": "23 km SE of Christiansted, U.S. Virgin Islands",
       "body": "Mag: 3.25; Time Utc: 2026-12-10 21:34 UTC; Depth Km: 71.81",
@@ -1998,6 +2007,15 @@
       "lat": 18.884,
       "lon": -65.025,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541233",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 69 km NNW of San Antonio, Puerto Rico",
+      "subtitle": "69 km NNW of San Antonio, Puerto Rico",
+      "body": "Mag: 3.21; Time Utc: 2026-12-16 02:40 UTC; Depth Km: 8.66",
+      "lat": 19.0865,
+      "lon": -67.3178333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541638",
       "color": "#eab308"
     },
     {
@@ -2133,15 +2151,6 @@
       "lat": 51.829,
       "lon": 176.933,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yijzns",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 249 km ESE of Chiniak, Alaska",
-      "subtitle": "249 km ESE of Chiniak, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-09 03:42 UTC; Depth Km: 24.4",
-      "lat": 56.608,
-      "lon": -148.596,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhyxaz",
       "color": "#eab308"
     },
     {
@@ -2667,6 +2676,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 229 km SE of Chiniak, Alaska",
+      "subtitle": "229 km SE of Chiniak, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-15 22:27 UTC; Depth Km: 10",
+      "lat": 56.4459,
+      "lon": -149.1737,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fr",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 234 km WSW of Adak, Alaska",
       "subtitle": "234 km WSW of Adak, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-14 04:55 UTC; Depth Km: 8.3",
@@ -3117,12 +3135,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 101 km S of King Cove, Alaska",
-      "subtitle": "101 km S of King Cove, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-14 03:43 UTC; Depth Km: 6.8",
-      "lat": 54.151,
-      "lon": -162.276,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrfbjk",
+      "title": "M 2.6 - 94 km S of King Cove, Alaska",
+      "subtitle": "94 km S of King Cove, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-14 03:43 UTC; Depth Km: 2.07",
+      "lat": 54.2113,
+      "lon": -162.2656,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67n",
       "color": "#22c55e"
     },
     {
@@ -3240,15 +3258,6 @@
       "lat": 51.431,
       "lon": -176.341,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yipdzr",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 48 km S of Glacier View, Alaska",
-      "subtitle": "48 km S of Glacier View, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-09 03:40 UTC; Depth Km: 20.1",
-      "lat": 61.377,
-      "lon": -147.786,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhyvkg",
       "color": "#22c55e"
     },
     {
@@ -3603,15 +3612,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.5 - 65 km ESE of Denali National Park, Alaska",
-      "subtitle": "65 km ESE of Denali National Park, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-09 03:24 UTC; Depth Km: 131.8",
-      "lat": 63.265,
-      "lon": -150.565,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhyhzh",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.5 - 7 km N of Avenal, CA",
       "subtitle": "7 km N of Avenal, CA",
       "body": "Mag: 2.49; Time Utc: 2026-12-15 03:38 UTC; Depth Km: 8.22",
@@ -3645,15 +3645,6 @@
       "lat": 51.8816666666667,
       "lon": -177.163333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94545998",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 8 km NW of The Geysers, CA",
-      "subtitle": "8 km NW of The Geysers, CA",
-      "body": "Mag: 2.46; Time Utc: 2026-12-09 03:43 UTC; Depth Km: 1.49",
-      "lat": 38.8296661376953,
-      "lon": -122.814331054688,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475636",
       "color": "#22c55e"
     }
   ]
