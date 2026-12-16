@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T00:01:16.362607+00:00",
+  "generated_at": "2026-12-16T01:01:22.798363+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -1641,6 +1641,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.5 - 211 km SE of Chiniak, Alaska",
+      "subtitle": "211 km SE of Chiniak, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-16 00:30 UTC; Depth Km: 5",
+      "lat": 56.408,
+      "lon": -149.59,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuqqwf",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.5 - 17 km E of Funny River, Alaska",
       "subtitle": "17 km E of Funny River, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-15 19:58 UTC; Depth Km: 40.9",
@@ -1836,6 +1845,15 @@
       "lat": 37.661,
       "lon": -122.5,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475941",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 224 km SE of Chiniak, Alaska",
+      "subtitle": "224 km SE of Chiniak, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-15 22:27 UTC; Depth Km: 9.6",
+      "lat": 56.447,
+      "lon": -149.262,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yumnvj",
       "color": "#eab308"
     },
     {
