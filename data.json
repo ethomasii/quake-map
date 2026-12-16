@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-16T06:01:23.153328+00:00",
+  "generated_at": "2026-12-16T07:01:17.574880+00:00",
   "points": [
     {
       "title": "M 5.9 - western Indian-Antarctic Ridge",
@@ -27,6 +27,15 @@
       "lat": 59.4069,
       "lon": 163.8266,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.4 - 91 km SW of El Palmarcito, Mexico",
+      "subtitle": "91 km SW of El Palmarcito, Mexico",
+      "body": "Mag: 5.4; Time Utc: 2026-12-16 05:59 UTC; Depth Km: 47.58",
+      "lat": 14.994,
+      "lon": -93.887,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
       "color": "#dc2626"
     },
     {
@@ -1155,15 +1164,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 73 km SW of Acajutla, El Salvador",
-      "subtitle": "73 km SW of Acajutla, El Salvador",
-      "body": "Mag: 4.4; Time Utc: 2026-12-09 06:30 UTC; Depth Km: 37.36",
-      "lat": 13.0869,
-      "lon": -90.2681,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6a",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - south of the Fiji Islands",
       "subtitle": "south of the Fiji Islands",
       "body": "Mag: 4.3; Time Utc: 2026-12-16 03:43 UTC; Depth Km: 597.76",
@@ -1767,6 +1767,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-13 13:47 UTC; Depth Km: 1.5",
+      "lat": 51.466,
+      "lon": 177.337,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdebj",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.4 - 290 km ESE of Attu Station, Alaska",
       "subtitle": "290 km ESE of Attu Station, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-13 11:01 UTC; Depth Km: 8.9",
@@ -1890,6 +1899,15 @@
       "lat": 51.8494,
       "lon": 176.747,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61q",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-13 12:31 UTC; Depth Km: 8.9",
+      "lat": 51.836,
+      "lon": 177.336,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqaqgq",
       "color": "#eab308"
     },
     {
@@ -2316,6 +2334,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 69 km ENE of Chignik, Alaska",
+      "subtitle": "69 km ENE of Chignik, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-13 13:01 UTC; Depth Km: 63.7",
+      "lat": 56.432,
+      "lon": -157.307,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqbqdg",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 59 km S of Whites City, New Mexico",
       "subtitle": "59 km S of Whites City, New Mexico",
       "body": "Mag: 3; Time Utc: 2026-12-13 08:44 UTC; Depth Km: 6.82",
@@ -2529,15 +2556,6 @@
       "lat": 65.225,
       "lon": -149.385,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtuqv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 69 km ENE of Chignik, Alaska",
-      "subtitle": "69 km ENE of Chignik, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-13 13:01 UTC; Depth Km: 62.2",
-      "lat": 56.435,
-      "lon": -157.3,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqbqdg",
       "color": "#22c55e"
     },
     {
@@ -2838,6 +2856,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 81 km ESE of Egegik, Alaska",
+      "subtitle": "81 km ESE of Egegik, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-16 06:33 UTC; Depth Km: 126.2",
+      "lat": 57.926,
+      "lon": -156.108,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvctwk",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 38 km SSW of Skwentna, Alaska",
       "subtitle": "38 km SSW of Skwentna, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-16 02:54 UTC; Depth Km: 101.5",
@@ -2916,6 +2943,15 @@
       "lat": 42.246,
       "lon": -126.06,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u628",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 95 km S of King Cove, Alaska",
+      "subtitle": "95 km S of King Cove, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-13 13:59 UTC; Depth Km: 3.9",
+      "lat": 54.202,
+      "lon": -162.294,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdocz",
       "color": "#22c55e"
     },
     {
@@ -3249,6 +3285,15 @@
       "lat": 17.8775,
       "lon": -66.41,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541193",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 2 km WSW of Gu\u00e1nica, Puerto Rico",
+      "subtitle": "2 km WSW of Gu\u00e1nica, Puerto Rico",
+      "body": "Mag: 2.51; Time Utc: 2026-12-16 06:19 UTC; Depth Km: 6.82",
+      "lat": 17.9585,
+      "lon": -66.9286666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541653",
       "color": "#22c55e"
     },
     {
