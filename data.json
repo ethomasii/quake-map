@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-17T22:01:04.800590+00:00",
+  "generated_at": "2026-12-17T23:01:13.948744+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -639,6 +639,15 @@
       "lat": 39.5336,
       "lon": 49.3624,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - 235 km W of Adak, Alaska",
+      "subtitle": "235 km W of Adak, Alaska",
+      "body": "Mag: 4.7; Time Utc: 2026-12-11 22:26 UTC; Depth Km: 5",
+      "lat": 51.509,
+      "lon": -179.989,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynckye",
       "color": "#f97316"
     },
     {
@@ -1497,15 +1506,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-10 22:53 UTC; Depth Km: 3.5",
-      "lat": 51.481,
-      "lon": -179.98,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhhxq",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
@@ -1980,15 +1980,6 @@
       "lat": 51.5074,
       "lon": 179.9968,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ve",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-10 22:14 UTC; Depth Km: 9.8",
-      "lat": 51.501,
-      "lon": -179.992,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylfzzp",
       "color": "#eab308"
     },
     {
@@ -2973,6 +2964,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 48 km S of Santa Isabel, Puerto Rico",
+      "subtitle": "48 km S of Santa Isabel, Puerto Rico",
+      "body": "Mag: 2.79; Time Utc: 2026-12-17 21:50 UTC; Depth Km: 29.23",
+      "lat": 17.5313333333333,
+      "lon": -66.4351666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541738",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 11 km WSW of Toms Place, CA",
       "subtitle": "11 km WSW of Toms Place, CA",
       "body": "Mag: 2.75; Time Utc: 2026-12-17 04:19 UTC; Depth Km: 8.55",
@@ -3555,6 +3555,15 @@
       "lat": 19.0146666666667,
       "lon": -155.410833333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083302",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 8 km SSW of Holtville, CA",
+      "subtitle": "8 km SSW of Holtville, CA",
+      "body": "Mag: 2.53; Time Utc: 2026-12-17 22:40 UTC; Depth Km: 14.94",
+      "lat": 32.74783,
+      "lon": -115.41767,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591616",
       "color": "#22c55e"
     },
     {
