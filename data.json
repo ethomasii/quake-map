@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-17T20:00:59.677923+00:00",
+  "generated_at": "2026-12-17T21:00:56.545797+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -1407,15 +1407,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.0 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 4; Time Utc: 2026-12-10 20:23 UTC; Depth Km: 16.9",
-      "lat": 50.804,
-      "lon": 178.475,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylchom",
-      "color": "#f97316"
-    },
-    {
       "title": "M 3.9 - 6 km WSW of Kahaluu-Keauhou, Hawaii",
       "subtitle": "6 km WSW of Kahaluu-Keauhou, Hawaii",
       "body": "Mag: 3.91; Time Utc: 2026-12-15 22:24 UTC; Depth Km: 22.01",
@@ -1728,6 +1719,24 @@
       "lat": 56.437,
       "lon": -149.139,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuxedx",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 186 km SW of Nikolski, Alaska",
+      "subtitle": "186 km SW of Nikolski, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-15 03:57 UTC; Depth Km: 4.9",
+      "lat": 51.96,
+      "lon": -171.091,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytbnuq",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 269 km WSW of Adak, Alaska",
+      "subtitle": "269 km WSW of Adak, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-15 03:42 UTC; Depth Km: 11.3",
+      "lat": 51.02,
+      "lon": 179.744,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytbare",
       "color": "#eab308"
     },
     {
@@ -2169,15 +2178,6 @@
       "lat": 19.4054,
       "lon": -68.8398,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hs",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 8 km E of Nikolaevsk, Alaska",
-      "subtitle": "8 km E of Nikolaevsk, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-10 20:27 UTC; Depth Km: 72.1",
-      "lat": 59.816,
-      "lon": -151.46,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylclqo",
       "color": "#eab308"
     },
     {
@@ -2754,15 +2754,6 @@
       "lat": 63.245,
       "lon": -150.347,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhpud",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 101 km SSE of False Pass, Alaska",
-      "subtitle": "101 km SSE of False Pass, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-10 20:45 UTC; Depth Km: 6.8",
-      "lat": 54.075,
-      "lon": -162.584,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yldbcg",
       "color": "#22c55e"
     },
     {
@@ -3663,6 +3654,15 @@
       "lat": 59.892,
       "lon": -153.317,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 9 km NW of Minto, Alaska",
+      "subtitle": "9 km NW of Minto, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-15 03:33 UTC; Depth Km: 9",
+      "lat": 65.22,
+      "lon": -149.461,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytasvi",
       "color": "#22c55e"
     },
     {
