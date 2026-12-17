@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-17T21:00:56.545797+00:00",
+  "generated_at": "2026-12-17T22:01:04.800590+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -813,15 +813,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 19 km ENE of Caraballeda, Venezuela",
-      "subtitle": "19 km ENE of Caraballeda, Venezuela",
-      "body": "Mag: 4.6; Time Utc: 2026-12-10 21:21 UTC; Depth Km: 10",
-      "lat": 10.6966,
-      "lon": -66.6947,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - Bonin Islands, Japan region",
       "subtitle": "Bonin Islands, Japan region",
       "body": "Mag: 4.5; Time Utc: 2026-12-17 16:53 UTC; Depth Km: 511.11",
@@ -1326,6 +1317,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.1 - 141 km SW of Adak, Alaska",
+      "subtitle": "141 km SW of Adak, Alaska",
+      "body": "Mag: 4.1; Time Utc: 2026-12-15 05:46 UTC; Depth Km: 7.2",
+      "lat": 50.999,
+      "lon": -178.105,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytfenu",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.1 - 2 km WNW of San Cosmo Albanese, Italy",
       "subtitle": "2 km WNW of San Cosmo Albanese, Italy",
       "body": "Mag: 4.1; Time Utc: 2026-12-14 04:35 UTC; Depth Km: 21.97",
@@ -1506,15 +1506,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 296 km ESE of Attu Station, Alaska",
-      "subtitle": "296 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-10 21:16 UTC; Depth Km: 8.5",
-      "lat": 51.877,
-      "lon": 177.246,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylecdi",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
@@ -1638,6 +1629,15 @@
       "lat": 60.516,
       "lon": -150.445,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.5 - 282 km WSW of Adak, Alaska",
+      "subtitle": "282 km WSW of Adak, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-15 08:17 UTC; Depth Km: 1.6",
+      "lat": 50.948,
+      "lon": 179.579,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytkfml",
       "color": "#eab308"
     },
     {
@@ -2001,15 +2001,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 23 km SE of Christiansted, U.S. Virgin Islands",
-      "subtitle": "23 km SE of Christiansted, U.S. Virgin Islands",
-      "body": "Mag: 3.25; Time Utc: 2026-12-10 21:34 UTC; Depth Km: 71.81",
-      "lat": 17.5888333333333,
-      "lon": -64.5591666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541298",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 69 km NNW of San Antonio, Puerto Rico",
       "subtitle": "69 km NNW of San Antonio, Puerto Rico",
       "body": "Mag: 3.21; Time Utc: 2026-12-16 02:40 UTC; Depth Km: 8.66",
@@ -2025,6 +2016,15 @@
       "lat": 66.014,
       "lon": -162.548,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqitw",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 191 km SSE of Unalaska, Alaska",
+      "subtitle": "191 km SSE of Unalaska, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-15 06:12 UTC; Depth Km: 17.8",
+      "lat": 52.275,
+      "lon": -165.485,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytgbbb",
       "color": "#eab308"
     },
     {
@@ -3036,6 +3036,33 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 43 km ENE of Pedro Bay, Alaska",
+      "subtitle": "43 km ENE of Pedro Bay, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-15 08:52 UTC; Depth Km: 149.1",
+      "lat": 59.905,
+      "lon": -153.359,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 75 km SE of Unalaska, Alaska",
+      "subtitle": "75 km SE of Unalaska, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-15 08:40 UTC; Depth Km: 25.6",
+      "lat": 53.353,
+      "lon": -165.798,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytkzqe",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 233 km W of Adak, Alaska",
+      "subtitle": "233 km W of Adak, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-15 05:16 UTC; Depth Km: 11.9",
+      "lat": 51.528,
+      "lon": -179.968,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yteedt",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 140 km N of Yakutat, Alaska",
       "subtitle": "140 km N of Yakutat, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-14 23:15 UTC; Depth Km: 5",
@@ -3312,6 +3339,15 @@
       "lat": 59.024,
       "lon": -152.115,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywecwu",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 70 km SSW of Adak, Alaska",
+      "subtitle": "70 km SSW of Adak, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-15 07:58 UTC; Depth Km: 34.4",
+      "lat": 51.284,
+      "lon": -177.014,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytjoif",
       "color": "#22c55e"
     },
     {
@@ -3641,19 +3677,10 @@
     {
       "title": "M 2.5 - 27 km SW of Anchor Point, Alaska",
       "subtitle": "27 km SW of Anchor Point, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-15 09:21 UTC; Depth Km: 71.6",
-      "lat": 59.612,
-      "lon": -152.185,
+      "body": "Mag: 2.5; Time Utc: 2026-12-15 09:21 UTC; Depth Km: 72.1",
+      "lat": 59.614,
+      "lon": -152.187,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytmikp",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 45 km ENE of Pedro Bay, Alaska",
-      "subtitle": "45 km ENE of Pedro Bay, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-15 08:52 UTC; Depth Km: 150.5",
-      "lat": 59.892,
-      "lon": -153.317,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi",
       "color": "#22c55e"
     },
     {
