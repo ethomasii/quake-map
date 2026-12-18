@@ -1,7 +1,16 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T13:00:53.331034+00:00",
+  "generated_at": "2026-12-18T14:00:58.532366+00:00",
   "points": [
+    {
+      "title": "M 7.1 - East of Hokkaido, Japan",
+      "subtitle": "East of Hokkaido, Japan",
+      "body": "Mag: 7.1; Time Utc: 2026-12-18 12:54 UTC; Depth Km: 79.74",
+      "lat": 44.0264,
+      "lon": 147.6085,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+      "color": "#7f1d1d"
+    },
     {
       "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
       "subtitle": "76 km SSW of Ende, Indonesia",
@@ -219,15 +228,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.1 - 238 km W of Adak, Alaska",
-      "subtitle": "238 km W of Adak, Alaska",
-      "body": "Mag: 5.1; Time Utc: 2026-12-11 13:20 UTC; Depth Km: 10",
-      "lat": 51.6345,
-      "lon": 179.9356,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 5.0 - south of Africa",
       "subtitle": "south of Africa",
       "body": "Mag: 5; Time Utc: 2026-12-17 08:18 UTC; Depth Km: 10",
@@ -289,6 +289,15 @@
       "lon": 142.1856,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 100 km SSE of Lorengau, Papua New Guinea",
+      "subtitle": "100 km SSE of Lorengau, Papua New Guinea",
+      "body": "Mag: 4.9; Time Utc: 2026-12-18 13:23 UTC; Depth Km: 10",
+      "lat": -2.7961,
+      "lon": 147.7652,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 180 km S of Lata, Solomon Islands",
@@ -1011,15 +1020,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - south of the Fiji Islands",
-      "subtitle": "south of the Fiji Islands",
-      "body": "Mag: 4.5; Time Utc: 2026-12-11 13:38 UTC; Depth Km: 557.58",
-      "lat": -23.1421,
-      "lon": 179.0152,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lj",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 60 km NNE of Maketu, New Zealand",
       "subtitle": "60 km NNE of Maketu, New Zealand",
       "body": "Mag: 4.4; Time Utc: 2026-12-16 13:24 UTC; Depth Km: 230.89",
@@ -1197,15 +1197,6 @@
       "lat": -24.477,
       "lon": -67.2237,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s4",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.3 - 9 km ESE of Lopez Point, CA",
-      "subtitle": "9 km ESE of Lopez Point, CA",
-      "body": "Mag: 4.29; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.11",
-      "lat": 35.9936676025391,
-      "lon": -121.477668762207,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
       "color": "#f97316"
     },
     {
@@ -1404,6 +1395,15 @@
       "lat": 55.46,
       "lon": -156.922,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yulqux",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.9 - 9 km ESE of Lopez Point, CA",
+      "subtitle": "9 km ESE of Lopez Point, CA",
+      "body": "Mag: 3.89; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.11",
+      "lat": 35.9936676025391,
+      "lon": -121.477668762207,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
       "color": "#eab308"
     },
     {
@@ -3564,6 +3564,15 @@
       "lat": 17.7823333333333,
       "lon": -66.1445,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541718",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 9 km ESE of Lopez Point, CA",
+      "subtitle": "9 km ESE of Lopez Point, CA",
+      "body": "Mag: 2.54; Time Utc: 2026-12-18 13:39 UTC; Depth Km: 7.59",
+      "lat": 35.9953346252441,
+      "lon": -121.475166320801,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480151",
       "color": "#22c55e"
     },
     {
