@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T08:00:54.192714+00:00",
+  "generated_at": "2026-12-18T09:00:49.028853+00:00",
   "points": [
     {
       "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
@@ -1236,6 +1236,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.1 - 142 km NE of Chalkyitsik, Alaska",
+      "subtitle": "142 km NE of Chalkyitsik, Alaska",
+      "body": "Mag: 4.1; Time Utc: 2026-12-18 08:28 UTC; Depth Km: 10",
+      "lat": 67.518,
+      "lon": -141.309,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyyrak",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.1 - 93 km S of Adak, Alaska",
       "subtitle": "93 km S of Adak, Alaska",
       "body": "Mag: 4.1; Time Utc: 2026-12-17 12:07 UTC; Depth Km: 10.2",
@@ -2268,6 +2277,15 @@
       "lat": 19.1033333333333,
       "lon": -66.487,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541713",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 2 km SW of Fuig, Puerto Rico",
+      "subtitle": "2 km SW of Fuig, Puerto Rico",
+      "body": "Mag: 3.08; Time Utc: 2026-12-18 07:34 UTC; Depth Km: 6.91",
+      "lat": 17.9696666666667,
+      "lon": -66.9368333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541758",
       "color": "#eab308"
     },
     {
