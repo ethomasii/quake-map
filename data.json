@@ -1,7 +1,16 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T07:01:16.215342+00:00",
+  "generated_at": "2026-12-18T08:00:54.192714+00:00",
   "points": [
+    {
+      "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
+      "subtitle": "76 km SSW of Ende, Indonesia",
+      "body": "Mag: 5.9; Time Utc: 2026-12-18 07:06 UTC; Depth Km: 104.47",
+      "lat": -9.4871,
+      "lon": 121.3981,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+      "color": "#dc2626"
+    },
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
@@ -552,15 +561,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - 53 km E of Onagawa Ch\u014d, Japan",
-      "subtitle": "53 km E of Onagawa Ch\u014d, Japan",
-      "body": "Mag: 4.8; Time Utc: 2026-12-11 07:40 UTC; Depth Km: 55.52",
-      "lat": 38.4865,
-      "lon": 142.0541,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.7 - 174 km SSE of Alo, Wallis and Futuna",
       "subtitle": "174 km SSE of Alo, Wallis and Futuna",
       "body": "Mag: 4.7; Time Utc: 2026-12-17 09:27 UTC; Depth Km: 418.97",
@@ -657,6 +657,15 @@
       "lat": -20.8535,
       "lon": 169.231,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - south of the Fiji Islands",
+      "subtitle": "south of the Fiji Islands",
+      "body": "Mag: 4.6; Time Utc: 2026-12-18 06:52 UTC; Depth Km: 523.55",
+      "lat": -24.3155,
+      "lon": -179.9781,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw",
       "color": "#f97316"
     },
     {
@@ -1074,15 +1083,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 6 km NE of Poblado 10, Mexico",
-      "subtitle": "6 km NE of Poblado 10, Mexico",
-      "body": "Mag: 4.4; Time Utc: 2026-12-11 07:13 UTC; Depth Km: 155.96",
-      "lat": 17.3145,
-      "lon": -94.4045,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k1",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - 33 km ENE of Cami\u00f1a, Chile",
       "subtitle": "33 km ENE of Cami\u00f1a, Chile",
       "body": "Mag: 4.3; Time Utc: 2026-12-17 05:27 UTC; Depth Km: 117.37",
@@ -1236,15 +1236,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 82 km W of San Antonio de los Cobres, Argentina",
-      "subtitle": "82 km W of San Antonio de los Cobres, Argentina",
-      "body": "Mag: 4.2; Time Utc: 2026-12-11 07:02 UTC; Depth Km: 178.2",
-      "lat": -24.2152,
-      "lon": -67.1302,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5jx",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 93 km S of Adak, Alaska",
       "subtitle": "93 km S of Adak, Alaska",
       "body": "Mag: 4.1; Time Utc: 2026-12-17 12:07 UTC; Depth Km: 10.2",
@@ -1395,6 +1386,15 @@
       "lat": 51.795,
       "lon": 177.316,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyfesy",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.8 - 92 km S of Adak, Alaska",
+      "subtitle": "92 km S of Adak, Alaska",
+      "body": "Mag: 3.8; Time Utc: 2026-12-15 16:38 UTC; Depth Km: 10.9",
+      "lat": 51.045,
+      "lon": -176.471,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuaxoa",
       "color": "#eab308"
     },
     {
@@ -1566,6 +1566,15 @@
       "lat": 60.516,
       "lon": -150.445,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.5 - 201 km SSE of Sand Point, Alaska",
+      "subtitle": "201 km SSE of Sand Point, Alaska",
+      "body": "Mag: 3.5; Time Utc: 2026-12-15 16:51 UTC; Depth Km: 37.3",
+      "lat": 53.564,
+      "lon": -159.837,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yubjbe",
       "color": "#eab308"
     },
     {
@@ -3888,24 +3897,6 @@
       "lat": 55.975,
       "lon": -156.16,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yntssx",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 50 km W of Happy Valley, Alaska",
-      "subtitle": "50 km W of Happy Valley, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-11 07:46 UTC; Depth Km: 93.4",
-      "lat": 60.006,
-      "lon": -152.623,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylzcgf",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 76 km ENE of Lime Village, Alaska",
-      "subtitle": "76 km ENE of Lime Village, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-11 07:02 UTC; Depth Km: 5",
-      "lat": 61.727,
-      "lon": -154.214,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylxpyt",
       "color": "#22c55e"
     },
     {
