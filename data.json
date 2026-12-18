@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T02:00:58.255796+00:00",
+  "generated_at": "2026-12-18T03:01:00.159735+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -279,15 +279,6 @@
       "lat": 41.6642,
       "lon": 141.998,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.0 - 81 km S of Panguna, Papua New Guinea",
-      "subtitle": "81 km S of Panguna, Papua New Guinea",
-      "body": "Mag: 5; Time Utc: 2026-12-11 02:17 UTC; Depth Km: 35",
-      "lat": -7.0379,
-      "lon": 155.3498,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic",
       "color": "#dc2626"
     },
     {
@@ -1200,15 +1191,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 69 km SSE of Shikotan, Russia",
-      "subtitle": "69 km SSE of Shikotan, Russia",
-      "body": "Mag: 4.3; Time Utc: 2026-12-11 02:03 UTC; Depth Km: 69.74",
-      "lat": 43.2758,
-      "lon": 147.1939,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ia",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.2 - 278 km WNW of Pangai, Tonga",
       "subtitle": "278 km WNW of Pangai, Tonga",
       "body": "Mag: 4.2; Time Utc: 2026-12-17 06:51 UTC; Depth Km: 320.88",
@@ -1602,15 +1584,6 @@
       "lat": 18.4986,
       "lon": -68.411,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345001",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 12 km SE of Isabel Segunda, Puerto Rico",
-      "subtitle": "12 km SE of Isabel Segunda, Puerto Rico",
-      "body": "Mag: 3.54; Time Utc: 2026-12-11 02:41 UTC; Depth Km: 22",
-      "lat": 18.0763,
-      "lon": -65.3566,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345000",
       "color": "#eab308"
     },
     {
@@ -2793,6 +2766,24 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 19 km SE of Atka, Alaska",
+      "subtitle": "19 km SE of Atka, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-15 12:19 UTC; Depth Km: 23.7",
+      "lat": 52.053,
+      "lon": -174.024,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytshce",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 88 km SSW of Unalaska, Alaska",
+      "subtitle": "88 km SSW of Unalaska, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-15 11:58 UTC; Depth Km: 29.3",
+      "lat": 53.093,
+      "lon": -166.8,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytrpef",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 232 km W of Adak, Alaska",
       "subtitle": "232 km W of Adak, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-14 17:44 UTC; Depth Km: 27.9",
@@ -3306,6 +3297,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 136 km NE of Chalkyitsik, Alaska",
+      "subtitle": "136 km NE of Chalkyitsik, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-18 02:17 UTC; Depth Km: 10",
+      "lat": 67.3909,
+      "lon": -141.2271,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xt",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 18 km WNW of Fishhook, Alaska",
       "subtitle": "18 km WNW of Fishhook, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-17 07:45 UTC; Depth Km: 5",
@@ -3573,6 +3573,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 19 km SSE of Port Graham, Alaska",
+      "subtitle": "19 km SSE of Port Graham, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-18 02:28 UTC; Depth Km: 32.7",
+      "lat": 59.194,
+      "lon": -151.668,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yympit",
       "color": "#22c55e"
     },
     {
@@ -3933,6 +3942,15 @@
       "lat": 36.0691680908203,
       "lon": -120.129837036133,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478421",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 7 km NE of Cabazon, CA",
+      "subtitle": "7 km NE of Cabazon, CA",
+      "body": "Mag: 2.48; Time Utc: 2026-12-18 02:50 UTC; Depth Km: 3.6",
+      "lat": 33.96367,
+      "lon": -116.7405,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591672",
       "color": "#22c55e"
     },
     {
