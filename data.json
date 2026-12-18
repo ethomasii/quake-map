@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T04:00:59.309522+00:00",
+  "generated_at": "2026-12-18T05:00:57.593803+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -90,6 +90,15 @@
       "lat": -25.3125,
       "lon": 179.7949,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.2 - 52 km ENE of Ossora, Russia",
+      "subtitle": "52 km ENE of Ossora, Russia",
+      "body": "Mag: 5.2; Time Utc: 2026-12-18 03:45 UTC; Depth Km: 10",
+      "lat": 59.3649,
+      "lon": 163.9563,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
       "color": "#dc2626"
     },
     {
@@ -396,6 +405,15 @@
       "lat": 4.3731,
       "lon": 125.8271,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - 98 km WNW of Kirakira, Solomon Islands",
+      "subtitle": "98 km WNW of Kirakira, Solomon Islands",
+      "body": "Mag: 4.8; Time Utc: 2026-12-18 04:21 UTC; Depth Km: 59.62",
+      "lat": -10.2636,
+      "lon": 161.043,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye",
       "color": "#f97316"
     },
     {
@@ -1470,6 +1488,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.6 - 225 km SE of Chiniak, Alaska",
+      "subtitle": "225 km SE of Chiniak, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-18 03:40 UTC; Depth Km: 14.3",
+      "lat": 56.396,
+      "lon": -149.306,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yypaqw",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.6 - 138 km SSE of Perryville, Alaska",
       "subtitle": "138 km SSE of Perryville, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-17 13:16 UTC; Depth Km: 2.6",
@@ -2133,15 +2160,6 @@
       "lat": 34.01767,
       "lon": -116.738,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 1 km S of Puako, Hawaii",
-      "subtitle": "1 km S of Puako, Hawaii",
-      "body": "Mag: 3.12; Time Utc: 2026-12-11 04:47 UTC; Depth Km: 9.68",
-      "lat": 19.9605,
-      "lon": -155.835333333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083422",
       "color": "#eab308"
     },
     {
@@ -3240,15 +3258,6 @@
       "lat": 40.3385009765625,
       "lon": -124.835334777832,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477301",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 10 km S of Honaunau-Napoopoo, Hawaii",
-      "subtitle": "10 km S of Honaunau-Napoopoo, Hawaii",
-      "body": "Mag: 2.67; Time Utc: 2026-12-11 04:01 UTC; Depth Km: 14.42",
-      "lat": 19.3613333333333,
-      "lon": -155.8515,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083397",
       "color": "#22c55e"
     },
     {
