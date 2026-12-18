@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T09:00:49.028853+00:00",
+  "generated_at": "2026-12-18T10:01:03.820093+00:00",
   "points": [
     {
       "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
@@ -298,6 +298,15 @@
       "lon": 141.998,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 180 km S of Lata, Solomon Islands",
+      "subtitle": "180 km S of Lata, Solomon Islands",
+      "body": "Mag: 4.9; Time Utc: 2026-12-18 08:57 UTC; Depth Km: 10",
+      "lat": -12.3537,
+      "lon": 165.7096,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 55 km ENE of Ossora, Russia",
@@ -1071,15 +1080,6 @@
       "lat": -37.1473,
       "lon": 176.7889,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pa",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.4 - 288 km WNW of Houma, Tonga",
-      "subtitle": "288 km WNW of Houma, Tonga",
-      "body": "Mag: 4.4; Time Utc: 2026-12-11 09:04 UTC; Depth Km: 539.61",
-      "lat": -20.3282,
-      "lon": -177.9251,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5kn",
       "color": "#f97316"
     },
     {
