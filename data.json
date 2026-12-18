@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T19:00:59.531239+00:00",
+  "generated_at": "2026-12-18T20:00:59.748515+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -651,15 +651,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - 145 km S of Isangel, Vanuatu",
-      "subtitle": "145 km S of Isangel, Vanuatu",
-      "body": "Mag: 4.7; Time Utc: 2026-12-11 19:02 UTC; Depth Km: 35",
-      "lat": -20.8535,
-      "lon": 169.231,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.6 - south of the Fiji Islands",
       "subtitle": "south of the Fiji Islands",
       "body": "Mag: 4.6; Time Utc: 2026-12-18 06:52 UTC; Depth Km: 523.55",
@@ -1065,15 +1056,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 74 km NNE of Maketu, New Zealand",
-      "subtitle": "74 km NNE of Maketu, New Zealand",
-      "body": "Mag: 4.4; Time Utc: 2026-12-11 19:14 UTC; Depth Km: 229.03",
-      "lat": -37.1473,
-      "lon": 176.7889,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pa",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - south of the Fiji Islands",
       "subtitle": "south of the Fiji Islands",
       "body": "Mag: 4.3; Time Utc: 2026-12-18 18:29 UTC; Depth Km: 393.15",
@@ -1290,15 +1272,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.1 - 289 km ESE of Attu Station, Alaska",
-      "subtitle": "289 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-11 19:44 UTC; Depth Km: 52.38",
-      "lat": 51.642,
-      "lon": 176.9357,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pp",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.0 - 140 km SSE of Perryville, Alaska",
       "subtitle": "140 km SSE of Perryville, Alaska",
       "body": "Mag: 4; Time Utc: 2026-12-17 12:58 UTC; Depth Km: 8.1",
@@ -1380,11 +1353,20 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.9 - 9 km ESE of Lopez Point, CA",
-      "subtitle": "9 km ESE of Lopez Point, CA",
-      "body": "Mag: 3.89; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.11",
-      "lat": 35.9936676025391,
-      "lon": -121.477668762207,
+      "title": "M 3.9 - 84 km S of Adak, Alaska",
+      "subtitle": "84 km S of Adak, Alaska",
+      "body": "Mag: 3.9; Time Utc: 2026-12-15 16:38 UTC; Depth Km: 43.15",
+      "lat": 51.1219,
+      "lon": -176.4919,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yy",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
+      "subtitle": "8 km ESE of Lopez Point, CA",
+      "body": "Mag: 3.89; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.14",
+      "lat": 35.9955,
+      "lon": -121.478666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
       "color": "#eab308"
     },
@@ -1395,15 +1377,6 @@
       "lat": 51.795,
       "lon": 177.316,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyfesy",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.8 - 92 km S of Adak, Alaska",
-      "subtitle": "92 km S of Adak, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-15 16:38 UTC; Depth Km: 10.9",
-      "lat": 51.045,
-      "lon": -176.471,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuaxoa",
       "color": "#eab308"
     },
     {
@@ -1566,15 +1539,6 @@
       "lat": 60.516,
       "lon": -150.445,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 201 km SSE of Sand Point, Alaska",
-      "subtitle": "201 km SSE of Sand Point, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-15 16:51 UTC; Depth Km: 37.3",
-      "lat": 53.564,
-      "lon": -159.837,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yubjbe",
       "color": "#eab308"
     },
     {
@@ -1848,6 +1812,24 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - 94 km S of Adak, Alaska",
+      "subtitle": "94 km S of Adak, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-15 20:36 UTC; Depth Km: 11.7",
+      "lat": 51.032,
+      "lon": -176.471,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuivxf",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 90 km S of Sand Point, Alaska",
+      "subtitle": "90 km S of Sand Point, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-15 18:29 UTC; Depth Km: 3.5",
+      "lat": 54.529,
+      "lon": -160.3,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuepry",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 145 km SSE of King Cove, Alaska",
       "subtitle": "145 km SSE of King Cove, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-14 19:35 UTC; Depth Km: 20",
@@ -1971,6 +1953,15 @@
       "lat": 19.0865,
       "lon": -67.3178333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541638",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 216 km SSE of Sand Point, Alaska",
+      "subtitle": "216 km SSE of Sand Point, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-15 16:51 UTC; Depth Km: 10",
+      "lat": 53.4514,
+      "lon": -159.6817,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yz",
       "color": "#eab308"
     },
     {
@@ -3270,21 +3261,21 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 73 km E of Port Alsworth, Alaska",
-      "subtitle": "73 km E of Port Alsworth, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-11 19:45 UTC; Depth Km: 135.6",
-      "lat": 60.206,
-      "lon": -152.983,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxbrc",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 47 km W of Petrolia, CA",
       "subtitle": "47 km W of Petrolia, CA",
       "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
       "lat": 40.3385009765625,
       "lon": -124.835334777832,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477301",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
+      "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
+      "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
+      "lat": 19.5613333333333,
+      "lon": -155.667833333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086302",
       "color": "#22c55e"
     },
     {
