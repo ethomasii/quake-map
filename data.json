@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T16:01:00.862887+00:00",
+  "generated_at": "2026-12-18T17:00:58.414926+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -396,15 +396,6 @@
       "lat": 5.5154,
       "lon": 125.4989,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 120 km SSE of Sarangani, Philippines",
-      "subtitle": "120 km SSE of Sarangani, Philippines",
-      "body": "Mag: 4.9; Time Utc: 2026-12-11 16:24 UTC; Depth Km: 88.83",
-      "lat": 4.3731,
-      "lon": 125.8271,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
       "color": "#f97316"
     },
     {
@@ -1542,15 +1533,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-11 16:02 UTC; Depth Km: 10",
-      "lat": 51.7931,
-      "lon": 176.9738,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pq",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 106 km NNE of Su\u00e1rez, Puerto Rico",
       "subtitle": "106 km NNE of Su\u00e1rez, Puerto Rico",
       "body": "Mag: 3.57; Time Utc: 2026-12-16 07:36 UTC; Depth Km: 57",
@@ -1632,15 +1614,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-11 16:08 UTC; Depth Km: 10",
-      "lat": 51.4952,
-      "lon": -179.9689,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vb",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
       "subtitle": "26 km SE of La Romana, Dominican Republic",
       "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
@@ -1656,6 +1629,15 @@
       "lat": 55.869,
       "lon": -153.166,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzcykl",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 283 km ESE of Attu Station, Alaska",
+      "subtitle": "283 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-18 06:24 UTC; Depth Km: 5.2",
+      "lat": 51.709,
+      "lon": 176.903,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyumwh",
       "color": "#eab308"
     },
     {
@@ -2118,6 +2100,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 14 km SW of Estacion Coahuila, B.C., MX",
+      "subtitle": "14 km SW of Estacion Coahuila, B.C., MX",
+      "body": "Mag: 3.19; Time Utc: 2026-12-18 16:40 UTC; Depth Km: 11.23",
+      "lat": 32.10083,
+      "lon": -115.09933,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591824",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 90 km SE of Boca de Yuma, Dominican Republic",
       "subtitle": "90 km SE of Boca de Yuma, Dominican Republic",
       "body": "Mag: 3.19; Time Utc: 2026-12-18 10:04 UTC; Depth Km: 42.87",
@@ -2541,15 +2532,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 2 km NNW of Little America, Wyoming",
-      "subtitle": "2 km NNW of Little America, Wyoming",
-      "body": "Mag: 2.93; Time Utc: 2026-12-11 16:21 UTC; Depth Km: -1.95",
-      "lat": 41.5643333333333,
-      "lon": -109.873,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80167541",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 16 km WSW of Big Lake, Alaska",
       "subtitle": "16 km WSW of Big Lake, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-17 15:00 UTC; Depth Km: 51.4",
@@ -2700,6 +2682,15 @@
       "lat": 69.531,
       "lon": -143.9981,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ti",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 77 km N of San Juan, Puerto Rico",
+      "subtitle": "77 km N of San Juan, Puerto Rico",
+      "body": "Mag: 2.89; Time Utc: 2026-12-18 16:14 UTC; Depth Km: 23.05",
+      "lat": 19.1671666666667,
+      "lon": -66.167,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541793",
       "color": "#22c55e"
     },
     {
@@ -2961,6 +2952,15 @@
       "lat": 17.5313333333333,
       "lon": -66.4351666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541738",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 9 km NE of Gilroy, CA",
+      "subtitle": "9 km NE of Gilroy, CA",
+      "body": "Mag: 2.77; Time Utc: 2026-12-18 16:36 UTC; Depth Km: 3.6",
+      "lat": 37.058666229248,
+      "lon": -121.49666595459,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480211",
       "color": "#22c55e"
     },
     {
@@ -3938,9 +3938,9 @@
     {
       "title": "M 2.5 - 7 km NE of Cabazon, CA",
       "subtitle": "7 km NE of Cabazon, CA",
-      "body": "Mag: 2.48; Time Utc: 2026-12-18 02:50 UTC; Depth Km: 3.6",
-      "lat": 33.96367,
-      "lon": -116.7405,
+      "body": "Mag: 2.47; Time Utc: 2026-12-18 02:50 UTC; Depth Km: 4.6",
+      "lat": 33.964,
+      "lon": -116.74217,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591672",
       "color": "#22c55e"
     },
