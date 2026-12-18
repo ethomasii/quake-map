@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T17:00:58.414926+00:00",
+  "generated_at": "2026-12-18T18:00:53.950951+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1938,6 +1938,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 12 km SW of Estacion Coahuila, B.C., MX",
+      "subtitle": "12 km SW of Estacion Coahuila, B.C., MX",
+      "body": "Mag: 3.21; Time Utc: 2026-12-18 16:40 UTC; Depth Km: 9.99",
+      "lat": 32.109,
+      "lon": -115.088,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591824",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 69 km NNW of San Antonio, Puerto Rico",
       "subtitle": "69 km NNW of San Antonio, Puerto Rico",
       "body": "Mag: 3.21; Time Utc: 2026-12-16 02:40 UTC; Depth Km: 8.66",
@@ -2097,15 +2106,6 @@
       "lat": 51.726,
       "lon": 177.159,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypeeae",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 14 km SW of Estacion Coahuila, B.C., MX",
-      "subtitle": "14 km SW of Estacion Coahuila, B.C., MX",
-      "body": "Mag: 3.19; Time Utc: 2026-12-18 16:40 UTC; Depth Km: 11.23",
-      "lat": 32.10083,
-      "lon": -115.09933,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591824",
       "color": "#eab308"
     },
     {
@@ -3564,6 +3564,15 @@
       "lat": 39.0178337097168,
       "lon": -123.479164123535,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477796",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 11 km ESE of Talkeetna, Alaska",
+      "subtitle": "11 km ESE of Talkeetna, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-18 17:51 UTC; Depth Km: 5",
+      "lat": 62.271,
+      "lon": -149.918,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzrkjf",
       "color": "#22c55e"
     },
     {
