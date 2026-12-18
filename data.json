@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T03:01:00.159735+00:00",
+  "generated_at": "2026-12-18T04:00:59.309522+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -90,6 +90,15 @@
       "lat": -25.3125,
       "lon": 179.7949,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.2 - 59 km ENE of Ossora, Russia",
+      "subtitle": "59 km ENE of Ossora, Russia",
+      "body": "Mag: 5.2; Time Utc: 2026-12-18 03:11 UTC; Depth Km: 10",
+      "lat": 59.425,
+      "lon": 164.0558,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
       "color": "#dc2626"
     },
     {
@@ -804,15 +813,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - south of the Fiji Islands",
-      "subtitle": "south of the Fiji Islands",
-      "body": "Mag: 4.6; Time Utc: 2026-12-11 03:11 UTC; Depth Km: 601.71",
-      "lat": -23.8559,
-      "lon": 179.3795,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 277 km SSW of Ambon, Indonesia",
       "subtitle": "277 km SSW of Ambon, Indonesia",
       "body": "Mag: 4.5; Time Utc: 2026-12-18 01:40 UTC; Depth Km: 10",
@@ -1254,15 +1254,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-11 03:15 UTC; Depth Km: 4.07",
-      "lat": 51.7802,
-      "lon": 177.4319,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ju",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 93 km S of Adak, Alaska",
       "subtitle": "93 km S of Adak, Alaska",
       "body": "Mag: 4.1; Time Utc: 2026-12-17 12:07 UTC; Depth Km: 10.2",
@@ -1575,15 +1566,6 @@
       "lat": 19.3586,
       "lon": -65.5846,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026350000",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 9 km S of Punta Cana, Dominican Republic",
-      "subtitle": "9 km S of Punta Cana, Dominican Republic",
-      "body": "Mag: 3.55; Time Utc: 2026-12-11 03:42 UTC; Depth Km: 129",
-      "lat": 18.4986,
-      "lon": -68.411,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345001",
       "color": "#eab308"
     },
     {
@@ -2973,15 +2955,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 17 km NW of Parkfield, CA",
-      "subtitle": "17 km NW of Parkfield, CA",
-      "body": "Mag: 2.71; Time Utc: 2026-12-11 03:09 UTC; Depth Km: 4.16",
-      "lat": 36.0045013427734,
-      "lon": -120.56600189209,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476661",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 25 km SW of Jal, New Mexico",
       "subtitle": "25 km SW of Jal, New Mexico",
       "body": "Mag: 2.7; Time Utc: 2026-12-16 07:20 UTC; Depth Km: 7.11",
@@ -3006,6 +2979,15 @@
       "lat": 56.989,
       "lon": -156.044,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yunyit",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 238 km WSW of Adak, Alaska",
+      "subtitle": "238 km WSW of Adak, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-15 13:26 UTC; Depth Km: 10.8",
+      "lat": 51.464,
+      "lon": 179.978,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytumvk",
       "color": "#22c55e"
     },
     {
@@ -3573,6 +3555,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 13 km ENE of Old Harbor, Alaska",
+      "subtitle": "13 km ENE of Old Harbor, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-18 03:06 UTC; Depth Km: 32.3",
+      "lat": 57.268,
+      "lon": -153.125,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yynxis",
       "color": "#22c55e"
     },
     {
