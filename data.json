@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T21:00:49.252532+00:00",
+  "generated_at": "2026-12-18T22:01:14.013432+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1092,6 +1092,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.3 - 32 km ESE of Yokohama, Japan",
+      "subtitle": "32 km ESE of Yokohama, Japan",
+      "body": "Mag: 4.3; Time Utc: 2026-12-18 15:12 UTC; Depth Km: 79.16",
+      "lat": 40.9897,
+      "lon": 141.6211,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72v",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.3 - 32 km SSE of La Libertad, El Salvador",
       "subtitle": "32 km SSE of La Libertad, El Salvador",
       "body": "Mag: 4.3; Time Utc: 2026-12-18 12:23 UTC; Depth Km: 66.51",
@@ -1965,6 +1974,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 73 km N of San Juan, Puerto Rico",
+      "subtitle": "73 km N of San Juan, Puerto Rico",
+      "body": "Mag: 3.23; Time Utc: 2026-12-18 20:56 UTC; Depth Km: 26.53",
+      "lat": 19.1283333333333,
+      "lon": -66.1696666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541813",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 12 km SW of Estacion Coahuila, B.C., MX",
       "subtitle": "12 km SW of Estacion Coahuila, B.C., MX",
       "body": "Mag: 3.21; Time Utc: 2026-12-18 16:40 UTC; Depth Km: 9.99",
@@ -2160,6 +2178,15 @@
       "lat": 18.8993333333333,
       "lon": -65.909,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541618",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 35 km SE of Mina, Nevada",
+      "subtitle": "35 km SE of Mina, Nevada",
+      "body": "Mag: 3.16; Time Utc: 2026-12-18 20:57 UTC; Depth Km: 9.22",
+      "lat": 38.1779,
+      "lon": -117.8117,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928393",
       "color": "#eab308"
     },
     {
@@ -3045,12 +3072,21 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 100 km SE of Ugashik, Alaska",
-      "subtitle": "100 km SE of Ugashik, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-15 23:09 UTC; Depth Km: 5",
-      "lat": 56.989,
-      "lon": -156.044,
+      "title": "M 2.7 - 95 km SE of Ugashik, Alaska",
+      "subtitle": "95 km SE of Ugashik, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-15 23:09 UTC; Depth Km: 12",
+      "lat": 57.013,
+      "lon": -156.107,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yunyit",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 78 km WSW of Karluk, Alaska",
+      "subtitle": "78 km WSW of Karluk, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-15 22:33 UTC; Depth Km: 63",
+      "lat": 57.401,
+      "lon": -155.726,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yumszw",
       "color": "#22c55e"
     },
     {
@@ -3312,15 +3348,6 @@
       "lat": 44.2668333333333,
       "lon": -120.896666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149842",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 13 km NW of Puerto Real, Puerto Rico",
-      "subtitle": "13 km NW of Puerto Real, Puerto Rico",
-      "body": "Mag: 2.65; Time Utc: 2026-12-11 21:53 UTC; Depth Km: 61.78",
-      "lat": 18.1501666666667,
-      "lon": -67.2841666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403",
       "color": "#22c55e"
     },
     {
@@ -3708,15 +3735,6 @@
       "lat": 61.723,
       "lon": -149.853,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuowjv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 79 km WSW of Karluk, Alaska",
-      "subtitle": "79 km WSW of Karluk, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-15 22:33 UTC; Depth Km: 62.2",
-      "lat": 57.394,
-      "lon": -155.732,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yumszw",
       "color": "#22c55e"
     },
     {
