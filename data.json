@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T10:01:03.820093+00:00",
+  "generated_at": "2026-12-18T11:01:03.924859+00:00",
   "points": [
     {
       "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
@@ -1659,6 +1659,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - 134 km SSE of Akhiok, Alaska",
+      "subtitle": "134 km SSE of Akhiok, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-18 10:38 UTC; Depth Km: 19.1",
+      "lat": 55.869,
+      "lon": -153.166,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzcykl",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.4 - 8 km N of Levittown, Puerto Rico",
       "subtitle": "8 km N of Levittown, Puerto Rico",
       "body": "Mag: 3.4; Time Utc: 2026-12-16 21:00 UTC; Depth Km: 104.92",
@@ -2115,6 +2124,15 @@
       "lat": 51.726,
       "lon": 177.159,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypeeae",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 90 km SE of Boca de Yuma, Dominican Republic",
+      "subtitle": "90 km SE of Boca de Yuma, Dominican Republic",
+      "body": "Mag: 3.19; Time Utc: 2026-12-18 10:04 UTC; Depth Km: 42.87",
+      "lat": 17.7111666666667,
+      "lon": -68.1103333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541788",
       "color": "#eab308"
     },
     {
@@ -2703,6 +2721,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 119 km SE of McCarthy, Alaska",
+      "subtitle": "119 km SE of McCarthy, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-18 10:16 UTC; Depth Km: 8.3",
+      "lat": 60.607,
+      "lon": -141.503,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzcfuq",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 71 km SSE of Perryville, Alaska",
       "subtitle": "71 km SSE of Perryville, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-17 17:43 UTC; Depth Km: 11.1",
@@ -3240,15 +3267,6 @@
       "lat": 65.22,
       "lon": -149.399,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymhisw",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 7 km NNW of Minto, Alaska",
-      "subtitle": "7 km NNW of Minto, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-11 10:08 UTC; Depth Km: 7.7",
-      "lat": 65.21,
-      "lon": -149.413,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymduyo",
       "color": "#22c55e"
     },
     {
