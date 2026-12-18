@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T11:01:03.924859+00:00",
+  "generated_at": "2026-12-18T12:00:56.079350+00:00",
   "points": [
     {
       "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
@@ -2316,6 +2316,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 40 km S of Estacion Coahuila, B.C., MX",
+      "subtitle": "40 km S of Estacion Coahuila, B.C., MX",
+      "body": "Mag: 3.02; Time Utc: 2026-12-18 11:15 UTC; Depth Km: 0.06",
+      "lat": 31.83733,
+      "lon": -114.9855,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591784",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 98 km SSE of Perryville, Alaska",
       "subtitle": "98 km SSE of Perryville, Alaska",
       "body": "Mag: 3; Time Utc: 2026-12-17 14:50 UTC; Depth Km: 5",
@@ -3258,15 +3267,6 @@
       "lat": 60.206,
       "lon": -152.983,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxbrc",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 8 km NNW of Minto, Alaska",
-      "subtitle": "8 km NNW of Minto, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-11 11:54 UTC; Depth Km: 10.6",
-      "lat": 65.22,
-      "lon": -149.399,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymhisw",
       "color": "#22c55e"
     },
     {
