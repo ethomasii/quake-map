@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T06:01:10.422698+00:00",
+  "generated_at": "2026-12-18T07:01:16.215342+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -1461,15 +1461,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 225 km SE of Chiniak, Alaska",
-      "subtitle": "225 km SE of Chiniak, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-18 03:40 UTC; Depth Km: 14.3",
-      "lat": 56.396,
-      "lon": -149.306,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yypaqw",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 138 km SSE of Perryville, Alaska",
       "subtitle": "138 km SSE of Perryville, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-17 13:16 UTC; Depth Km: 2.6",
@@ -2124,6 +2115,15 @@
       "lat": 34.01767,
       "lon": -116.738,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 238 km SE of Chiniak, Alaska",
+      "subtitle": "238 km SE of Chiniak, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-18 03:40 UTC; Depth Km: 16.08",
+      "lat": 56.2365,
+      "lon": -149.2869,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yf",
       "color": "#eab308"
     },
     {
@@ -2928,21 +2928,21 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 1 km WNW of Cabo Rojo, Puerto Rico",
-      "subtitle": "1 km WNW of Cabo Rojo, Puerto Rico",
-      "body": "Mag: 2.72; Time Utc: 2026-12-11 06:49 UTC; Depth Km: 7.69",
-      "lat": 18.091,
-      "lon": -67.164,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541353",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 59 km N of Chickaloon, Alaska",
       "subtitle": "59 km N of Chickaloon, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-18 05:25 UTC; Depth Km: 23.4",
       "lat": 62.33,
       "lon": -148.574,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yysnyg",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 141 km NE of Chalkyitsik, Alaska",
+      "subtitle": "141 km NE of Chalkyitsik, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-18 03:09 UTC; Depth Km: 5",
+      "lat": 67.4847,
+      "lon": -141.2621,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y5",
       "color": "#22c55e"
     },
     {
@@ -3477,15 +3477,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 9 km NNW of Minto, Alaska",
-      "subtitle": "9 km NNW of Minto, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-11 06:40 UTC; Depth Km: 9.9",
-      "lat": 65.235,
-      "lon": -149.416,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylwwnd",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 1 km NNW of Redwood Valley, CA",
       "subtitle": "1 km NNW of Redwood Valley, CA",
       "body": "Mag: 2.58; Time Utc: 2026-12-14 01:10 UTC; Depth Km: 5.46",
@@ -3537,6 +3528,15 @@
       "lat": 36.5828323364258,
       "lon": -121.212997436523,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 48 km WNW of Nanwalek, Alaska",
+      "subtitle": "48 km WNW of Nanwalek, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-18 06:43 UTC; Depth Km: 90.4",
+      "lat": 59.568,
+      "lon": -152.678,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyvcza",
       "color": "#22c55e"
     },
     {
