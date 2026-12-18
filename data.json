@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T05:00:57.593803+00:00",
+  "generated_at": "2026-12-18T06:01:10.422698+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -162,15 +162,6 @@
       "lat": -10.8544,
       "lon": 41.4425,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.2 - 8 km NNW of Minto, Alaska",
-      "subtitle": "8 km NNW of Minto, Alaska",
-      "body": "Mag: 5.2; Time Utc: 2026-12-11 05:00 UTC; Depth Km: 5",
-      "lat": 65.228,
-      "lon": -149.4,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
       "color": "#dc2626"
     },
     {
@@ -567,15 +558,6 @@
       "lat": 38.4865,
       "lon": 142.0541,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - 16 km ESE of Shi Yomi, India",
-      "subtitle": "16 km ESE of Shi Yomi, India",
-      "body": "Mag: 4.8; Time Utc: 2026-12-11 05:46 UTC; Depth Km: 10",
-      "lat": 28.4659,
-      "lon": 94.5294,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
       "color": "#f97316"
     },
     {
@@ -1260,15 +1242,6 @@
       "lat": -24.2152,
       "lon": -67.1302,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5jx",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 292 km ESE of Attu Station, Alaska",
-      "subtitle": "292 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-11 05:42 UTC; Depth Km: 10",
-      "lat": 51.7386,
-      "lon": 177.0821,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5jy",
       "color": "#f97316"
     },
     {
@@ -2136,15 +2109,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 7 km NNW of Minto, Alaska",
-      "subtitle": "7 km NNW of Minto, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-11 05:19 UTC; Depth Km: 0.5",
-      "lat": 65.217,
-      "lon": -149.407,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yluewz",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 51 km N of Lo\u00edza, Puerto Rico",
       "subtitle": "51 km N of Lo\u00edza, Puerto Rico",
       "body": "Mag: 3.18; Time Utc: 2026-12-15 18:06 UTC; Depth Km: 22.87",
@@ -2496,15 +2460,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 3 km NE of Minto, Alaska",
-      "subtitle": "3 km NE of Minto, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-11 05:36 UTC; Depth Km: 5",
-      "lat": 65.178,
-      "lon": -149.296,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylusym",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
@@ -2520,6 +2475,15 @@
       "lat": 19.7793333333333,
       "lon": -156.090833333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085072",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 7 km ESE of La Parguera, Puerto Rico",
+      "subtitle": "7 km ESE of La Parguera, Puerto Rico",
+      "body": "Mag: 2.94; Time Utc: 2026-12-18 05:01 UTC; Depth Km: 11.88",
+      "lat": 17.95,
+      "lon": -66.98,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541748",
       "color": "#22c55e"
     },
     {
@@ -2970,6 +2934,15 @@
       "lat": 18.091,
       "lon": -67.164,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541353",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 59 km N of Chickaloon, Alaska",
+      "subtitle": "59 km N of Chickaloon, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-18 05:25 UTC; Depth Km: 23.4",
+      "lat": 62.33,
+      "lon": -148.574,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yysnyg",
       "color": "#22c55e"
     },
     {
