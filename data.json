@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-17T23:01:13.948744+00:00",
+  "generated_at": "2026-12-18T00:00:53.434443+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -2739,15 +2739,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 71 km WSW of Cantwell, Alaska",
-      "subtitle": "71 km WSW of Cantwell, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-10 23:02 UTC; Depth Km: 119.3",
-      "lat": 63.245,
-      "lon": -150.347,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylhpud",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.86; Time Utc: 2026-12-14 02:21 UTC; Depth Km: 7.17",
@@ -3540,6 +3531,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 8 km SSW of Holtville, CA",
+      "subtitle": "8 km SSW of Holtville, CA",
+      "body": "Mag: 2.56; Time Utc: 2026-12-17 22:40 UTC; Depth Km: 15.55",
+      "lat": 32.75167,
+      "lon": -115.41933,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591616",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 19 km S of Jobos, Puerto Rico",
       "subtitle": "19 km S of Jobos, Puerto Rico",
       "body": "Mag: 2.56; Time Utc: 2026-12-17 06:29 UTC; Depth Km: 6.72",
@@ -3555,15 +3555,6 @@
       "lat": 19.0146666666667,
       "lon": -155.410833333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083302",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 8 km SSW of Holtville, CA",
-      "subtitle": "8 km SSW of Holtville, CA",
-      "body": "Mag: 2.53; Time Utc: 2026-12-17 22:40 UTC; Depth Km: 14.94",
-      "lat": 32.74783,
-      "lon": -115.41767,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591616",
       "color": "#22c55e"
     },
     {
