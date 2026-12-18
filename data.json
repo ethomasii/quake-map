@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T12:00:56.079350+00:00",
+  "generated_at": "2026-12-18T13:00:53.331034+00:00",
   "points": [
     {
       "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
@@ -291,15 +291,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.0 - 77 km ENE of Mutsu, Japan",
-      "subtitle": "77 km ENE of Mutsu, Japan",
-      "body": "Mag: 5; Time Utc: 2026-12-11 12:58 UTC; Depth Km: 88.95",
-      "lat": 41.6642,
-      "lon": 141.998,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 4.9 - 180 km S of Lata, Solomon Islands",
       "subtitle": "180 km S of Lata, Solomon Islands",
       "body": "Mag: 4.9; Time Utc: 2026-12-18 08:57 UTC; Depth Km: 10",
@@ -414,6 +405,15 @@
       "lat": 4.3731,
       "lon": 125.8271,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - 296 km S of Sigatoka, Fiji",
+      "subtitle": "296 km S of Sigatoka, Fiji",
+      "body": "Mag: 4.8; Time Utc: 2026-12-18 10:13 UTC; Depth Km: 10",
+      "lat": -20.8146,
+      "lon": 177.2728,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
       "color": "#f97316"
     },
     {
@@ -831,6 +831,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 48 km SE of San Pedro de Atacama, Chile",
+      "subtitle": "48 km SE of San Pedro de Atacama, Chile",
+      "body": "Mag: 4.5; Time Utc: 2026-12-18 10:29 UTC; Depth Km: 119.58",
+      "lat": -23.1834,
+      "lon": -67.831,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 277 km SSW of Ambon, Indonesia",
       "subtitle": "277 km SSW of Ambon, Indonesia",
       "body": "Mag: 4.5; Time Utc: 2026-12-18 01:40 UTC; Depth Km: 10",
@@ -1083,6 +1092,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.3 - 32 km SSE of La Libertad, El Salvador",
+      "subtitle": "32 km SSE of La Libertad, El Salvador",
+      "body": "Mag: 4.3; Time Utc: 2026-12-18 12:23 UTC; Depth Km: 66.51",
+      "lat": 13.2001,
+      "lon": -89.2556,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.3 - 33 km ENE of Cami\u00f1a, Chile",
       "subtitle": "33 km ENE of Cami\u00f1a, Chile",
       "body": "Mag: 4.3; Time Utc: 2026-12-17 05:27 UTC; Depth Km: 117.37",
@@ -1182,12 +1200,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 56 km SW of Ashk\u0101sham, Afghanistan",
-      "subtitle": "56 km SW of Ashk\u0101sham, Afghanistan",
-      "body": "Mag: 4.3; Time Utc: 2026-12-11 12:22 UTC; Depth Km: 91.57",
-      "lat": 36.2849,
-      "lon": 71.1404,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5l9",
+      "title": "M 4.3 - 9 km ESE of Lopez Point, CA",
+      "subtitle": "9 km ESE of Lopez Point, CA",
+      "body": "Mag: 4.29; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.11",
+      "lat": 35.9936676025391,
+      "lon": -121.477668762207,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
       "color": "#f97316"
     },
     {
@@ -3564,15 +3582,6 @@
       "lat": 39.0178337097168,
       "lon": -123.479164123535,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477796",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 8 km NW of Pinnacles, CA",
-      "subtitle": "8 km NW of Pinnacles, CA",
-      "body": "Mag: 2.51; Time Utc: 2026-12-11 12:47 UTC; Depth Km: 7.39",
-      "lat": 36.5828323364258,
-      "lon": -121.212997436523,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476861",
       "color": "#22c55e"
     },
     {
