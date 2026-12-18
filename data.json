@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T01:00:55.108482+00:00",
+  "generated_at": "2026-12-18T02:00:58.255796+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -822,6 +822,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 277 km SSW of Ambon, Indonesia",
+      "subtitle": "277 km SSW of Ambon, Indonesia",
+      "body": "Mag: 4.5; Time Utc: 2026-12-18 01:40 UTC; Depth Km: 10",
+      "lat": -5.932,
+      "lon": 127.0568,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - Bonin Islands, Japan region",
       "subtitle": "Bonin Islands, Japan region",
       "body": "Mag: 4.5; Time Utc: 2026-12-17 16:53 UTC; Depth Km: 511.11",
@@ -990,15 +999,6 @@
       "lat": -23.1421,
       "lon": 179.0152,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lj",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - Kuril Islands",
-      "subtitle": "Kuril Islands",
-      "body": "Mag: 4.5; Time Utc: 2026-12-11 01:44 UTC; Depth Km: 10",
-      "lat": 46.2334,
-      "lon": 153.2088,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7",
       "color": "#f97316"
     },
     {
@@ -1425,6 +1425,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.8 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.8; Time Utc: 2026-12-17 22:45 UTC; Depth Km: 7.8",
+      "lat": 51.795,
+      "lon": 177.316,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyfesy",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 77 km ESE of Egegik, Alaska",
       "subtitle": "77 km ESE of Egegik, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-14 08:20 UTC; Depth Km: 134.1",
@@ -1503,6 +1512,15 @@
       "lat": 32.3667,
       "lon": -104.6628,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rn",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.6 - 233 km SE of Chiniak, Alaska",
+      "subtitle": "233 km SE of Chiniak, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-16 03:30 UTC; Depth Km: 14.3",
+      "lat": 56.335,
+      "lon": -149.238,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuwpte",
       "color": "#eab308"
     },
     {
@@ -1593,15 +1611,6 @@
       "lat": 18.0763,
       "lon": -65.3566,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345000",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 226 km SE of Chiniak, Alaska",
-      "subtitle": "226 km SE of Chiniak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-16 03:30 UTC; Depth Km: 5",
-      "lat": 56.423,
-      "lon": -149.247,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuwpte",
       "color": "#eab308"
     },
     {
@@ -2766,6 +2775,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 38 km SSW of Skwentna, Alaska",
+      "subtitle": "38 km SSW of Skwentna, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-16 02:54 UTC; Depth Km: 100.6",
+      "lat": 61.688,
+      "lon": -151.749,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuvlvc",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 229 km SE of Chiniak, Alaska",
       "subtitle": "229 km SE of Chiniak, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-15 22:27 UTC; Depth Km: 10",
@@ -2988,15 +3006,6 @@
       "lat": 57.926,
       "lon": -156.108,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvctwk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 38 km SSW of Skwentna, Alaska",
-      "subtitle": "38 km SSW of Skwentna, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-16 02:54 UTC; Depth Km: 101.5",
-      "lat": 61.685,
-      "lon": -151.75,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuvlvc",
       "color": "#22c55e"
     },
     {
@@ -3537,15 +3546,6 @@
       "lat": 17.7823333333333,
       "lon": -66.1445,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541718",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 18 km ESE of Naalehu, Hawaii",
-      "subtitle": "18 km ESE of Naalehu, Hawaii",
-      "body": "Mag: 2.54; Time Utc: 2026-12-11 01:43 UTC; Depth Km: 37.07",
-      "lat": 19.0146666666667,
-      "lon": -155.410833333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083302",
       "color": "#22c55e"
     },
     {
