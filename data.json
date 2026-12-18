@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T00:00:53.434443+00:00",
+  "generated_at": "2026-12-18T01:00:55.108482+00:00",
   "points": [
     {
       "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
@@ -39,11 +39,11 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.4 - 73 km ENE of Dingxi, China",
-      "subtitle": "73 km ENE of Dingxi, China",
+      "title": "M 5.4 - 74 km ENE of Dingxi, China",
+      "subtitle": "74 km ENE of Dingxi, China",
       "body": "Mag: 5.4; Time Utc: 2026-12-13 21:13 UTC; Depth Km: 10",
-      "lat": 35.8443,
-      "lon": 105.3684,
+      "lat": 35.844,
+      "lon": 105.37,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
       "color": "#dc2626"
     },
@@ -1209,15 +1209,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 67 km WNW of Arauco, Chile",
-      "subtitle": "67 km WNW of Arauco, Chile",
-      "body": "Mag: 4.3; Time Utc: 2026-12-11 00:33 UTC; Depth Km: 15.98",
-      "lat": -37.0366,
-      "lon": -74.0294,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hr",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.2 - 278 km WNW of Pangai, Tonga",
       "subtitle": "278 km WNW of Pangai, Tonga",
       "body": "Mag: 4.2; Time Utc: 2026-12-17 06:51 UTC; Depth Km: 320.88",
@@ -1287,15 +1278,6 @@
       "lat": 51.7802,
       "lon": 177.4319,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ju",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 26 km S of Marand, Iran",
-      "subtitle": "26 km S of Marand, Iran",
-      "body": "Mag: 4.2; Time Utc: 2026-12-11 00:49 UTC; Depth Km: 10",
-      "lat": 38.1933,
-      "lon": 45.7538,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ht",
       "color": "#f97316"
     },
     {
@@ -1443,15 +1425,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.9 - 0 km S of La Romana, Dominican Republic",
-      "subtitle": "0 km S of La Romana, Dominican Republic",
-      "body": "Mag: 3.85; Time Utc: 2026-12-11 00:35 UTC; Depth Km: 92",
-      "lat": 18.4195,
-      "lon": -68.9716,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345002",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.7 - 77 km ESE of Egegik, Alaska",
       "subtitle": "77 km ESE of Egegik, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-14 08:20 UTC; Depth Km: 134.1",
@@ -1530,6 +1503,15 @@
       "lat": 32.3667,
       "lon": -104.6628,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rn",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.6 - 277 km ESE of Attu Station, Alaska",
+      "subtitle": "277 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-16 00:54 UTC; Depth Km: 5",
+      "lat": 51.887,
+      "lon": 176.943,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yurlyt",
       "color": "#eab308"
     },
     {
@@ -1884,6 +1866,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - 70 km S of Akutan, Alaska",
+      "subtitle": "70 km S of Akutan, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-16 02:02 UTC; Depth Km: 20.1",
+      "lat": 53.508,
+      "lon": -165.643,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yutswz",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 145 km SSE of King Cove, Alaska",
       "subtitle": "145 km SSE of King Cove, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-14 19:35 UTC; Depth Km: 20",
@@ -2160,15 +2151,6 @@
       "lat": 65.217,
       "lon": -149.407,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yluewz",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 51 km NNE of Miches, Dominican Republic",
-      "subtitle": "51 km NNE of Miches, Dominican Republic",
-      "body": "Mag: 3.2; Time Utc: 2026-12-11 00:35 UTC; Depth Km: 10",
-      "lat": 19.4054,
-      "lon": -68.8398,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hs",
       "color": "#eab308"
     },
     {
@@ -2604,11 +2586,11 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 119 km SE of Chignik, Alaska",
-      "subtitle": "119 km SE of Chignik, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-16 02:24 UTC; Depth Km: 8.9",
-      "lat": 55.568,
-      "lon": -156.991,
+      "title": "M 2.9 - 117 km SE of Chignik, Alaska",
+      "subtitle": "117 km SE of Chignik, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-16 02:24 UTC; Depth Km: 6.6",
+      "lat": 55.586,
+      "lon": -157.017,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuulpz",
       "color": "#22c55e"
     },
@@ -3333,6 +3315,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 64 km W of Tyonek, Alaska",
+      "subtitle": "64 km W of Tyonek, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-16 01:06 UTC; Depth Km: 112.9",
+      "lat": 61.033,
+      "lon": -152.334,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yurvxx",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 70 km SSW of Adak, Alaska",
       "subtitle": "70 km SSW of Adak, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-15 07:58 UTC; Depth Km: 34.4",
@@ -3645,6 +3636,15 @@
       "lat": 56.254,
       "lon": -157.73,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvibqb",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 33 km SW of Akhiok, Alaska",
+      "subtitle": "33 km SW of Akhiok, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-16 01:38 UTC; Depth Km: 1.2",
+      "lat": 56.778,
+      "lon": -154.629,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yusydk",
       "color": "#22c55e"
     },
     {
