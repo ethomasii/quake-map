@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T18:00:53.950951+00:00",
+  "generated_at": "2026-12-18T19:00:59.531239+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -813,6 +813,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 123 km WSW of Gorontalo, Indonesia",
+      "subtitle": "123 km WSW of Gorontalo, Indonesia",
+      "body": "Mag: 4.5; Time Utc: 2026-12-18 18:03 UTC; Depth Km: 193.27",
+      "lat": 0.256,
+      "lon": 121.9855,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 48 km SE of San Pedro de Atacama, Chile",
       "subtitle": "48 km SE of San Pedro de Atacama, Chile",
       "body": "Mag: 4.5; Time Utc: 2026-12-18 10:29 UTC; Depth Km: 119.58",
@@ -1062,6 +1071,15 @@
       "lat": -37.1473,
       "lon": 176.7889,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pa",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - south of the Fiji Islands",
+      "subtitle": "south of the Fiji Islands",
+      "body": "Mag: 4.3; Time Utc: 2026-12-18 18:29 UTC; Depth Km: 393.15",
+      "lat": -24.6684,
+      "lon": -179.0011,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u751",
       "color": "#f97316"
     },
     {
