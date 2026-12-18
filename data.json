@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T15:01:03.305598+00:00",
+  "generated_at": "2026-12-18T16:01:00.862887+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -279,15 +279,6 @@
       "lat": 2.7403,
       "lon": 126.7571,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.0 - 104 km E of Tomioka, Japan",
-      "subtitle": "104 km E of Tomioka, Japan",
-      "body": "Mag: 5; Time Utc: 2026-12-11 15:53 UTC; Depth Km: 29.63",
-      "lat": 37.2411,
-      "lon": 142.1856,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
       "color": "#dc2626"
     },
     {
@@ -1224,15 +1215,6 @@
       "lat": 39.8139,
       "lon": 143.1896,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rv",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 116 km SSE of Palekastro, Greece",
-      "subtitle": "116 km SSE of Palekastro, Greece",
-      "body": "Mag: 4.2; Time Utc: 2026-12-11 15:13 UTC; Depth Km: 10",
-      "lat": 34.169,
-      "lon": 26.5086,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lw",
       "color": "#f97316"
     },
     {
@@ -2316,21 +2298,21 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.1 - 36 km S of Estacion Coahuila, B.C., MX",
+      "subtitle": "36 km S of Estacion Coahuila, B.C., MX",
+      "body": "Mag: 3.06; Time Utc: 2026-12-18 11:15 UTC; Depth Km: 0.32",
+      "lat": 31.874,
+      "lon": -114.98717,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591784",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 40 km N of Brenas, Puerto Rico",
       "subtitle": "40 km N of Brenas, Puerto Rico",
       "body": "Mag: 3.05; Time Utc: 2026-12-12 13:51 UTC; Depth Km: 45.7",
       "lat": 18.8373333333333,
       "lon": -66.337,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541453",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 40 km S of Estacion Coahuila, B.C., MX",
-      "subtitle": "40 km S of Estacion Coahuila, B.C., MX",
-      "body": "Mag: 3.02; Time Utc: 2026-12-18 11:15 UTC; Depth Km: 0.06",
-      "lat": 31.83733,
-      "lon": -114.9855,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591784",
       "color": "#eab308"
     },
     {
@@ -2520,15 +2502,6 @@
       "lat": 62.023,
       "lon": -149.836,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymxwgi",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 83 km ESE of Egegik, Alaska",
-      "subtitle": "83 km ESE of Egegik, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-11 15:29 UTC; Depth Km: 133.6",
-      "lat": 57.951,
-      "lon": -156.059,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymonom",
       "color": "#eab308"
     },
     {
@@ -3000,6 +2973,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 129 km NE of Chalkyitsik, Alaska",
+      "subtitle": "129 km NE of Chalkyitsik, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-18 15:07 UTC; Depth Km: 10",
+      "lat": 67.3945,
+      "lon": -141.4178,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72t",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 59 km N of Chickaloon, Alaska",
       "subtitle": "59 km N of Chickaloon, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-18 05:25 UTC; Depth Km: 23.4",
@@ -3315,6 +3297,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 15 km NNW of Old Harbor, Alaska",
+      "subtitle": "15 km NNW of Old Harbor, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-18 15:56 UTC; Depth Km: 42.8",
+      "lat": 57.326,
+      "lon": -153.407,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yznpep",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 136 km NE of Chalkyitsik, Alaska",
       "subtitle": "136 km NE of Chalkyitsik, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-18 02:17 UTC; Depth Km: 10",
@@ -3519,15 +3510,6 @@
       "lat": 61.27,
       "lon": -147.54,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncxwu",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 88 km SSE of Port Graham, Alaska",
-      "subtitle": "88 km SSE of Port Graham, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-11 15:08 UTC; Depth Km: 5",
-      "lat": 58.616,
-      "lon": -151.267,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymnvgr",
       "color": "#22c55e"
     },
     {
