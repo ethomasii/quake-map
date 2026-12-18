@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T14:00:58.532366+00:00",
+  "generated_at": "2026-12-18T15:01:03.305598+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -828,15 +828,6 @@
       "lat": -9.706,
       "lon": 107.9608,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.6 - 93 km WSW of Challapata, Bolivia",
-      "subtitle": "93 km WSW of Challapata, Bolivia",
-      "body": "Mag: 4.6; Time Utc: 2026-12-11 14:39 UTC; Depth Km: 208.34",
-      "lat": -19.1848,
-      "lon": -67.6071,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln",
       "color": "#f97316"
     },
     {
@@ -2343,6 +2334,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 6 km WNW of Loving, New Mexico",
+      "subtitle": "6 km WNW of Loving, New Mexico",
+      "body": "Mag: 3; Time Utc: 2026-12-18 13:33 UTC; Depth Km: 8.39",
+      "lat": 32.3149,
+      "lon": -104.152,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72i",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 98 km SSE of Perryville, Alaska",
       "subtitle": "98 km SSE of Perryville, Alaska",
       "body": "Mag: 3; Time Utc: 2026-12-17 14:50 UTC; Depth Km: 5",
@@ -2727,15 +2727,6 @@
       "lat": 69.531,
       "lon": -143.9981,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ti",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 100 km W of Akhiok, Alaska",
-      "subtitle": "100 km W of Akhiok, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-11 14:42 UTC; Depth Km: 10.9",
-      "lat": 56.858,
-      "lon": -155.817,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ymmyyo",
       "color": "#22c55e"
     },
     {
