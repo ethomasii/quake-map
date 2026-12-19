@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T00:00:51.634910+00:00",
+  "generated_at": "2026-12-19T01:00:52.944680+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -603,15 +603,6 @@
       "lat": 15.835,
       "lon": -94.057,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - Mauritius - Reunion region",
-      "subtitle": "Mauritius - Reunion region",
-      "body": "Mag: 4.8; Time Utc: 2026-12-12 00:38 UTC; Depth Km: 10",
-      "lat": -20.1383,
-      "lon": 66.5211,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wl",
       "color": "#f97316"
     },
     {
@@ -1299,15 +1290,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 108 km E of Miyako, Japan",
-      "subtitle": "108 km E of Miyako, Japan",
-      "body": "Mag: 4.2; Time Utc: 2026-12-12 00:51 UTC; Depth Km: 34.95",
-      "lat": 39.8139,
-      "lon": 143.1896,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rv",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 142 km NE of Chalkyitsik, Alaska",
       "subtitle": "142 km NE of Chalkyitsik, Alaska",
       "body": "Mag: 4.1; Time Utc: 2026-12-18 08:28 UTC; Depth Km: 10",
@@ -1359,15 +1341,6 @@
       "lat": 39.5949,
       "lon": 16.3928,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u631",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 36 km W of Adak, Alaska",
-      "subtitle": "36 km W of Adak, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-12 00:14 UTC; Depth Km: 5",
-      "lat": 51.871,
-      "lon": -177.1658,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rr",
       "color": "#f97316"
     },
     {
@@ -3198,15 +3171,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 36 km W of Adak, Alaska",
-      "subtitle": "36 km W of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-12 00:13 UTC; Depth Km: 5.3",
-      "lat": 51.9023,
-      "lon": -177.16,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y2",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 48 km S of Santa Isabel, Puerto Rico",
       "subtitle": "48 km S of Santa Isabel, Puerto Rico",
       "body": "Mag: 2.79; Time Utc: 2026-12-17 21:50 UTC; Depth Km: 29.23",
@@ -3510,15 +3474,6 @@
       "lat": 62.645,
       "lon": -151.223,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynwsse",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 34 km SE of Malaga, New Mexico",
-      "subtitle": "34 km SE of Malaga, New Mexico",
-      "body": "Mag: 2.7; Time Utc: 2026-12-12 00:50 UTC; Depth Km: 7.91",
-      "lat": 32.005,
-      "lon": -103.811,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yjjepy",
       "color": "#22c55e"
     },
     {
