@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T14:01:00.965373+00:00",
+  "generated_at": "2026-12-19T15:00:55.227813+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -558,15 +558,6 @@
       "lat": 52.339,
       "lon": -170.5318,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - Reykjanes Ridge",
-      "subtitle": "Reykjanes Ridge",
-      "body": "Mag: 4.8; Time Utc: 2026-12-12 14:02 UTC; Depth Km: 10",
-      "lat": 58.9085,
-      "lon": -31.2237,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3",
       "color": "#f97316"
     },
     {
@@ -1227,6 +1218,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.2 - 92 km S of Adak, Alaska",
+      "subtitle": "92 km S of Adak, Alaska",
+      "body": "Mag: 4.2; Time Utc: 2026-12-19 03:19 UTC; Depth Km: 12.8",
+      "lat": 51.058,
+      "lon": -176.418,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zakizs",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.2 - 123 km E of San Pedro de Atacama, Chile",
       "subtitle": "123 km E of San Pedro de Atacama, Chile",
       "body": "Mag: 4.2; Time Utc: 2026-12-17 23:20 UTC; Depth Km: 219.91",
@@ -1251,15 +1251,6 @@
       "lat": 39.9016,
       "lon": 140.8495,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ww",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.2 - 132 km ESE of McCarthy, Alaska",
-      "subtitle": "132 km ESE of McCarthy, Alaska",
-      "body": "Mag: 4.2; Time Utc: 2026-12-12 14:29 UTC; Depth Km: 5",
-      "lat": 61.1471,
-      "lon": -140.5278,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v8",
       "color": "#f97316"
     },
     {
@@ -1461,21 +1452,21 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 51 km NE of Chase, Alaska",
-      "subtitle": "51 km NE of Chase, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-12 14:22 UTC; Depth Km: 5",
-      "lat": 62.813,
-      "lon": -149.478,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoiihb",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
       "lat": 19.663,
       "lon": -67.0403,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-19 03:40 UTC; Depth Km: 5",
+      "lat": 50.195,
+      "lon": 177.321,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zalarf",
       "color": "#eab308"
     },
     {
@@ -4086,15 +4077,6 @@
       "lat": 61.146,
       "lon": -140.531,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yokdkv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 9 km NW of Minto, Alaska",
-      "subtitle": "9 km NW of Minto, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-12 14:33 UTC; Depth Km: 7.3",
-      "lat": 65.224,
-      "lon": -149.471,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoirej",
       "color": "#22c55e"
     },
     {
