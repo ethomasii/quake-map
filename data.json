@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-18T23:00:51.803518+00:00",
+  "generated_at": "2026-12-19T00:00:51.634910+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -255,6 +255,15 @@
       "color": "#dc2626"
     },
     {
+      "title": "M 5.0 - central Mid-Atlantic Ridge",
+      "subtitle": "central Mid-Atlantic Ridge",
+      "body": "Mag: 5; Time Utc: 2026-12-18 23:00 UTC; Depth Km: 10",
+      "lat": 1.0695,
+      "lon": -26.4298,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+      "color": "#dc2626"
+    },
+    {
       "title": "M 5.0 - 57 km WSW of Puerto Madero, Mexico",
       "subtitle": "57 km WSW of Puerto Madero, Mexico",
       "body": "Mag: 5; Time Utc: 2026-12-18 22:11 UTC; Depth Km: 86.06",
@@ -316,6 +325,15 @@
       "lon": 126.7571,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 17 km WSW of Charikar, Afghanistan",
+      "subtitle": "17 km WSW of Charikar, Afghanistan",
+      "body": "Mag: 4.9; Time Utc: 2026-12-18 23:21 UTC; Depth Km: 10",
+      "lat": 34.9484,
+      "lon": 69.0005,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 100 km SSE of Lorengau, Papua New Guinea",
@@ -1038,6 +1056,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 66 km ENE of Shikotan, Russia",
+      "subtitle": "66 km ENE of Shikotan, Russia",
+      "body": "Mag: 4.4; Time Utc: 2026-12-18 19:37 UTC; Depth Km: 63.81",
+      "lat": 43.9481,
+      "lon": 147.5264,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75d",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - 114 km S of Gambiran Satu, Indonesia",
       "subtitle": "114 km S of Gambiran Satu, Indonesia",
       "body": "Mag: 4.4; Time Utc: 2026-12-18 19:16 UTC; Depth Km: 48.88",
@@ -1398,6 +1425,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
+      "subtitle": "8 km ESE of Lopez Point, CA",
+      "body": "Mag: 3.92; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.14",
+      "lat": 35.9955,
+      "lon": -121.478666666667,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.9 - 6 km WSW of Kahaluu-Keauhou, Hawaii",
       "subtitle": "6 km WSW of Kahaluu-Keauhou, Hawaii",
       "body": "Mag: 3.91; Time Utc: 2026-12-15 22:24 UTC; Depth Km: 22.01",
@@ -1431,15 +1467,6 @@
       "lat": 51.1219,
       "lon": -176.4919,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yy",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
-      "subtitle": "8 km ESE of Lopez Point, CA",
-      "body": "Mag: 3.89; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.14",
-      "lat": 35.9955,
-      "lon": -121.478666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480136",
       "color": "#eab308"
     },
     {
@@ -1584,15 +1611,6 @@
       "lat": 55.524,
       "lon": -158.111,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqzfw",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 25 km N of Valpara\u00edso, Chile",
-      "subtitle": "25 km N of Valpara\u00edso, Chile",
-      "body": "Mag: 3.6; Time Utc: 2026-12-11 23:26 UTC; Depth Km: 25.71",
-      "lat": -32.8094,
-      "lon": -71.6702,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rf",
       "color": "#eab308"
     },
     {
@@ -2811,6 +2829,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 188 km SSW of Inuvik, Canada",
+      "subtitle": "188 km SSW of Inuvik, Canada",
+      "body": "Mag: 2.9; Time Utc: 2026-12-15 11:37 UTC; Depth Km: 8.6",
+      "lat": 66.936,
+      "lon": -136.111,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqwze",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-15 07:10 UTC; Depth Km: 6.5",
@@ -3528,6 +3555,15 @@
       "lat": 44.2668333333333,
       "lon": -120.896666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149842",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 27 km N of Chickaloon, Alaska",
+      "subtitle": "27 km N of Chickaloon, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-18 23:22 UTC; Depth Km: 27.3",
+      "lat": 62.042,
+      "lon": -148.473,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zaclxt",
       "color": "#22c55e"
     },
     {
