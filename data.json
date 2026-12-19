@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T13:00:59.434568+00:00",
+  "generated_at": "2026-12-19T14:01:00.965373+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -198,15 +198,6 @@
       "lat": -15.6923,
       "lon": -173.1255,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.2 - Reykjanes Ridge",
-      "subtitle": "Reykjanes Ridge",
-      "body": "Mag: 5.2; Time Utc: 2026-12-12 13:09 UTC; Depth Km: 10",
-      "lat": 58.9183,
-      "lon": -30.8203,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
       "color": "#dc2626"
     },
     {
@@ -576,15 +567,6 @@
       "lat": 58.9085,
       "lon": -31.2237,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - Reykjanes Ridge",
-      "subtitle": "Reykjanes Ridge",
-      "body": "Mag: 4.8; Time Utc: 2026-12-12 13:44 UTC; Depth Km: 10",
-      "lat": 58.8612,
-      "lon": -30.8914,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz",
       "color": "#f97316"
     },
     {
@@ -2469,15 +2451,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 40 km N of Brenas, Puerto Rico",
-      "subtitle": "40 km N of Brenas, Puerto Rico",
-      "body": "Mag: 3.05; Time Utc: 2026-12-12 13:51 UTC; Depth Km: 45.7",
-      "lat": 18.8373333333333,
-      "lon": -66.337,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541453",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 72 km N of San Juan, Puerto Rico",
       "subtitle": "72 km N of San Juan, Puerto Rico",
       "body": "Mag: 3.01; Time Utc: 2026-12-19 09:05 UTC; Depth Km: 25.14",
@@ -3450,15 +3423,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 47 km W of Petrolia, CA",
-      "subtitle": "47 km W of Petrolia, CA",
-      "body": "Mag: 2.68; Time Utc: 2026-12-12 13:06 UTC; Depth Km: 18.99",
-      "lat": 40.3385009765625,
-      "lon": -124.835334777832,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477301",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
       "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
       "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
@@ -3483,6 +3447,15 @@
       "lat": 44.2668333333333,
       "lon": -120.896666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149842",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 68 km ENE of Yakutat, Alaska",
+      "subtitle": "68 km ENE of Yakutat, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-19 13:12 UTC; Depth Km: 5",
+      "lat": 59.844,
+      "lon": -138.665,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbednj",
       "color": "#22c55e"
     },
     {
@@ -3780,6 +3753,15 @@
       "lat": 60.82,
       "lon": -149.825,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbcsgr",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 15 km E of Kalaoa, Hawaii",
+      "subtitle": "15 km E of Kalaoa, Hawaii",
+      "body": "Mag: 2.5; Time Utc: 2026-12-19 12:16 UTC; Depth Km: 37.48",
+      "lat": 19.7163,
+      "lon": -155.8372,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79z",
       "color": "#22c55e"
     },
     {
