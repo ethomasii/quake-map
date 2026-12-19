@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T05:00:55.384964+00:00",
+  "generated_at": "2026-12-19T06:01:04.551359+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -54,6 +54,15 @@
       "lat": 17.4092,
       "lon": 145.9585,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.5 - 56 km S of Champerico, Guatemala",
+      "subtitle": "56 km S of Champerico, Guatemala",
+      "body": "Mag: 5.5; Time Utc: 2026-12-19 04:56 UTC; Depth Km: 35",
+      "lat": 13.7809,
+      "lon": -91.9133,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
       "color": "#dc2626"
     },
     {
