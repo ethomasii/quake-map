@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T09:00:57.109036+00:00",
+  "generated_at": "2026-12-19T10:00:55.697970+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -462,15 +462,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.9 - 12 km ESE of Bukid, Philippines",
-      "subtitle": "12 km ESE of Bukid, Philippines",
-      "body": "Mag: 4.9; Time Utc: 2026-12-12 09:27 UTC; Depth Km: 207.32",
-      "lat": 5.5154,
-      "lon": 125.4989,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.8 - 296 km S of Sigatoka, Fiji",
       "subtitle": "296 km S of Sigatoka, Fiji",
       "body": "Mag: 4.8; Time Utc: 2026-12-18 10:13 UTC; Depth Km: 10",
@@ -684,6 +675,15 @@
       "lat": 38.9154,
       "lon": 14.5833,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.6 - 43 km SE of Astyp\u00e1laia, Greece",
+      "subtitle": "43 km SE of Astyp\u00e1laia, Greece",
+      "body": "Mag: 4.6; Time Utc: 2026-12-19 08:30 UTC; Depth Km: 127.87",
+      "lat": 36.2756,
+      "lon": 26.6955,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
       "color": "#f97316"
     },
     {
@@ -1134,15 +1134,6 @@
       "lat": 9.5029,
       "lon": -40.6723,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6i3",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina",
-      "subtitle": "90 km W of San Antonio de los Cobres, Argentina",
-      "body": "Mag: 4.4; Time Utc: 2026-12-12 09:37 UTC; Depth Km: 172.13",
-      "lat": -24.3403,
-      "lon": -67.1992,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3",
       "color": "#f97316"
     },
     {
@@ -2478,6 +2469,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.0 - 72 km N of San Juan, Puerto Rico",
+      "subtitle": "72 km N of San Juan, Puerto Rico",
+      "body": "Mag: 3.01; Time Utc: 2026-12-19 09:05 UTC; Depth Km: 25.14",
+      "lat": 19.12,
+      "lon": -66.1673333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541838",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.0 - 6 km WNW of Loving, New Mexico",
       "subtitle": "6 km WNW of Loving, New Mexico",
       "body": "Mag: 3; Time Utc: 2026-12-18 13:33 UTC; Depth Km: 8.39",
@@ -2718,6 +2718,15 @@
       "lat": 33.85417,
       "lon": -118.4865,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589800",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 75 km S of Ugashik, Alaska",
+      "subtitle": "75 km S of Ugashik, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-19 09:04 UTC; Depth Km: 85",
+      "lat": 56.834,
+      "lon": -157.404,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zavvyw",
       "color": "#22c55e"
     },
     {
@@ -3150,6 +3159,15 @@
       "lat": 37.541332244873,
       "lon": -118.80583190918,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479341",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 7 km ESE of Quilcene, Washington",
+      "subtitle": "7 km ESE of Quilcene, Washington",
+      "body": "Mag: 2.74; Time Utc: 2026-12-19 09:20 UTC; Depth Km: 19.86",
+      "lat": 47.8068351745605,
+      "lon": -122.781997680664,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714150352",
       "color": "#22c55e"
     },
     {
@@ -3672,15 +3690,6 @@
       "lat": 31.511,
       "lon": -103.845,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yktidp",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 77 km E of Maneadero, B.C., MX",
-      "subtitle": "77 km E of Maneadero, B.C., MX",
-      "body": "Mag: 2.6; Time Utc: 2026-12-12 09:16 UTC; Depth Km: 4.76",
-      "lat": 31.58817,
-      "lon": -115.76767,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589152",
       "color": "#22c55e"
     },
     {
