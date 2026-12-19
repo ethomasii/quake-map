@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T16:00:53.812881+00:00",
+  "generated_at": "2026-12-19T17:00:55.836211+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -651,6 +651,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.6 - 117 km SSW of Labuan, Indonesia",
+      "subtitle": "117 km SSW of Labuan, Indonesia",
+      "body": "Mag: 4.6; Time Utc: 2026-12-18 20:02 UTC; Depth Km: 18.31",
+      "lat": -7.3562,
+      "lon": 105.42,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.6 - south of the Fiji Islands",
       "subtitle": "south of the Fiji Islands",
       "body": "Mag: 4.6; Time Utc: 2026-12-18 06:52 UTC; Depth Km: 523.55",
@@ -774,15 +783,6 @@
       "lat": 8.372,
       "lon": 127.2791,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.6 - 54 km S of Shikotan, Russia",
-      "subtitle": "54 km S of Shikotan, Russia",
-      "body": "Mag: 4.6; Time Utc: 2026-12-12 16:57 UTC; Depth Km: 51.44",
-      "lat": 43.318,
-      "lon": 146.8204,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vw",
       "color": "#f97316"
     },
     {
@@ -1011,24 +1011,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - west of Macquarie Island",
-      "subtitle": "west of Macquarie Island",
-      "body": "Mag: 4.5; Time Utc: 2026-12-12 16:47 UTC; Depth Km: 10",
-      "lat": -59.016,
-      "lon": 148.7497,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wg",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 173 km N of Lospalos, Timor Leste",
-      "subtitle": "173 km N of Lospalos, Timor Leste",
-      "body": "Mag: 4.5; Time Utc: 2026-12-12 16:16 UTC; Depth Km: 388.99",
-      "lat": -6.9536,
-      "lon": 126.96,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 29 km ENE of Palekastro, Greece",
       "subtitle": "29 km ENE of Palekastro, Greece",
       "body": "Mag: 4.4; Time Utc: 2026-12-19 06:16 UTC; Depth Km: 10",
@@ -1116,6 +1098,15 @@
       "lat": 9.5029,
       "lon": -40.6723,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6i3",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 132 km N of Lae, Papua New Guinea",
+      "subtitle": "132 km N of Lae, Papua New Guinea",
+      "body": "Mag: 4.3; Time Utc: 2026-12-19 14:39 UTC; Depth Km: 183.34",
+      "lat": -5.5269,
+      "lon": 147.0957,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ae",
       "color": "#f97316"
     },
     {
@@ -1233,6 +1224,15 @@
       "lat": -20.2988,
       "lon": -177.9017,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wb",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.2 - 61 km WNW of La Ligua, Chile",
+      "subtitle": "61 km WNW of La Ligua, Chile",
+      "body": "Mag: 4.2; Time Utc: 2026-12-19 14:38 UTC; Depth Km: 35.45",
+      "lat": -32.2451,
+      "lon": -71.8391,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ad",
       "color": "#f97316"
     },
     {
@@ -1362,13 +1362,13 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.0 - 46 km WSW of Santa Cruz, Chile",
-      "subtitle": "46 km WSW of Santa Cruz, Chile",
-      "body": "Mag: 4; Time Utc: 2026-12-12 16:35 UTC; Depth Km: 37.56",
-      "lat": -34.7793,
-      "lon": -71.8452,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vs",
-      "color": "#f97316"
+      "title": "M 3.9 - 7 km SSE of Parkfield, CA",
+      "subtitle": "7 km SSE of Parkfield, CA",
+      "body": "Mag: 3.93; Time Utc: 2026-12-19 16:23 UTC; Depth Km: 6.26",
+      "lat": 35.8408317565918,
+      "lon": -120.391502380371,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
+      "color": "#eab308"
     },
     {
       "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
