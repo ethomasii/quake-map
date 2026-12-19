@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T21:00:54.902775+00:00",
+  "generated_at": "2026-12-19T22:00:58.479282+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -18,6 +18,15 @@
       "lat": -9.4871,
       "lon": 121.3981,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.8 - 34 km ESE of Erci\u015f, Turkey",
+      "subtitle": "34 km ESE of Erci\u015f, Turkey",
+      "body": "Mag: 5.8; Time Utc: 2026-12-19 21:36 UTC; Depth Km: 10",
+      "lat": 38.91,
+      "lon": 43.7259,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
       "color": "#dc2626"
     },
     {
@@ -135,15 +144,6 @@
       "lat": 59.3804,
       "lon": 163.9549,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.3 - south of the Fiji Islands",
-      "subtitle": "south of the Fiji Islands",
-      "body": "Mag: 5.3; Time Utc: 2026-12-12 21:52 UTC; Depth Km: 513.85",
-      "lat": -25.3125,
-      "lon": 179.7949,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
       "color": "#dc2626"
     },
     {
@@ -543,12 +543,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - 131 km WSW of Nikolski, Alaska",
-      "subtitle": "131 km WSW of Nikolski, Alaska",
-      "body": "Mag: 4.8; Time Utc: 2026-12-12 21:22 UTC; Depth Km: 48.68",
-      "lat": 52.339,
-      "lon": -170.5318,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn",
+      "title": "M 4.7 - 181 km SSW of Severo-Kuril\u2019sk, Russia",
+      "subtitle": "181 km SSW of Severo-Kuril\u2019sk, Russia",
+      "body": "Mag: 4.7; Time Utc: 2026-12-19 20:53 UTC; Depth Km: 61.97",
+      "lat": 49.1678,
+      "lon": 155.1675,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
       "color": "#f97316"
     },
     {
@@ -1092,15 +1092,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - central Mid-Atlantic Ridge",
-      "subtitle": "central Mid-Atlantic Ridge",
-      "body": "Mag: 4.4; Time Utc: 2026-12-12 21:51 UTC; Depth Km: 10",
-      "lat": 9.5029,
-      "lon": -40.6723,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6i3",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - 132 km N of Lae, Papua New Guinea",
       "subtitle": "132 km N of Lae, Papua New Guinea",
       "body": "Mag: 4.3; Time Utc: 2026-12-19 14:39 UTC; Depth Km: 183.34",
@@ -1215,6 +1206,15 @@
       "lat": 51.532,
       "lon": -176.8851,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61i",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.2 - 18 km WNW of Kalkan, Turkey",
+      "subtitle": "18 km WNW of Kalkan, Turkey",
+      "body": "Mag: 4.2; Time Utc: 2026-12-19 20:43 UTC; Depth Km: 42.7",
+      "lat": 36.3339,
+      "lon": 29.2311,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh",
       "color": "#f97316"
     },
     {
@@ -2844,15 +2844,6 @@
       "lat": 51.497,
       "lon": -179.996,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypcdqb",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 14 km NNW of Lee Vining, CA",
-      "subtitle": "14 km NNW of Lee Vining, CA",
-      "body": "Mag: 2.9; Time Utc: 2026-12-12 21:49 UTC; Depth Km: 10.82",
-      "lat": 38.0625,
-      "lon": -119.204330444336,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477451",
       "color": "#22c55e"
     },
     {
