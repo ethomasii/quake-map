@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T10:00:55.697970+00:00",
+  "generated_at": "2026-12-19T11:00:59.314520+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -831,6 +831,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 170 km ESE of Kimbe, Papua New Guinea",
+      "subtitle": "170 km ESE of Kimbe, Papua New Guinea",
+      "body": "Mag: 4.5; Time Utc: 2026-12-19 08:22 UTC; Depth Km: 10",
+      "lat": -6.181,
+      "lon": 151.5398,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 44 km SSE of Champerico, Guatemala",
       "subtitle": "44 km SSE of Champerico, Guatemala",
       "body": "Mag: 4.5; Time Utc: 2026-12-19 05:42 UTC; Depth Km: 35",
@@ -1587,6 +1596,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.6 - 6 km ENE of Simi Valley, CA",
+      "subtitle": "6 km ENE of Simi Valley, CA",
+      "body": "Mag: 3.57; Time Utc: 2026-12-19 10:34 UTC; Depth Km: 10.15",
+      "lat": 34.29783,
+      "lon": -118.68716,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592192",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.6 - 106 km NNE of Su\u00e1rez, Puerto Rico",
       "subtitle": "106 km NNE of Su\u00e1rez, Puerto Rico",
       "body": "Mag: 3.57; Time Utc: 2026-12-16 07:36 UTC; Depth Km: 57",
@@ -2016,6 +2034,15 @@
       "lat": 19.0865,
       "lon": -67.3178333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541638",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 43 km NW of Elfin Cove, Alaska",
+      "subtitle": "43 km NW of Elfin Cove, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-19 10:45 UTC; Depth Km: 1.8",
+      "lat": 58.419,
+      "lon": -136.949,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zazfoy",
       "color": "#eab308"
     },
     {
@@ -3477,6 +3504,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 41 km S of Halibut Cove, Alaska",
+      "subtitle": "41 km S of Halibut Cove, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-19 10:32 UTC; Depth Km: 0.1",
+      "lat": 59.229,
+      "lon": -151.103,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zayuse",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 27 km N of Chickaloon, Alaska",
       "subtitle": "27 km N of Chickaloon, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-18 23:22 UTC; Depth Km: 27.3",
@@ -3744,6 +3780,15 @@
       "lat": 39.0178337097168,
       "lon": -123.479164123535,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477796",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 22 km ENE of Yakutat, Alaska",
+      "subtitle": "22 km ENE of Yakutat, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-19 10:08 UTC; Depth Km: 14.7",
+      "lat": 59.61,
+      "lon": -139.348,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zaxzox",
       "color": "#22c55e"
     },
     {
