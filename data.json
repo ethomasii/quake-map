@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T17:00:55.836211+00:00",
+  "generated_at": "2026-12-19T18:00:52.478592+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1011,6 +1011,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 271 km ESE of Attu Station, Alaska",
+      "subtitle": "271 km ESE of Attu Station, Alaska",
+      "body": "Mag: 4.4; Time Utc: 2026-12-19 17:08 UTC; Depth Km: 10",
+      "lat": 51.6404,
+      "lon": 176.6493,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7au",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - 29 km ENE of Palekastro, Greece",
       "subtitle": "29 km ENE of Palekastro, Greece",
       "body": "Mag: 4.4; Time Utc: 2026-12-19 06:16 UTC; Depth Km: 10",
@@ -1452,15 +1461,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 197 km SSE of Unalaska, Alaska",
-      "subtitle": "197 km SSE of Unalaska, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-12 17:57 UTC; Depth Km: 22.1",
-      "lat": 52.243,
-      "lon": -165.389,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yopmtm",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
@@ -1620,15 +1620,6 @@
       "lat": 57.786,
       "lon": -152.92,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yptdzz",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
-      "subtitle": "26 km SE of La Romana, Dominican Republic",
-      "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
-      "lat": 18.236,
-      "lon": -68.8225,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541468",
       "color": "#eab308"
     },
     {
@@ -3135,12 +3126,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 7 km ESE of Quilcene, Washington",
-      "subtitle": "7 km ESE of Quilcene, Washington",
-      "body": "Mag: 2.74; Time Utc: 2026-12-19 09:20 UTC; Depth Km: 19.86",
-      "lat": 47.8068351745605,
-      "lon": -122.781997680664,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714150352",
+      "title": "M 2.7 - 57 km S of Whites City, New Mexico",
+      "subtitle": "57 km S of Whites City, New Mexico",
+      "body": "Mag: 2.7; Time Utc: 2026-12-19 15:19 UTC; Depth Km: 10",
+      "lat": 31.6598,
+      "lon": -104.4024,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7aj",
       "color": "#22c55e"
     },
     {
@@ -3438,6 +3429,15 @@
       "lat": 44.2668333333333,
       "lon": -120.896666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149842",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 8 km WSW of Manhattan Beach, CA",
+      "subtitle": "8 km WSW of Manhattan Beach, CA",
+      "body": "Mag: 2.6; Time Utc: 2026-12-19 17:31 UTC; Depth Km: 10.27",
+      "lat": 33.8465,
+      "lon": -118.48867,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592392",
       "color": "#22c55e"
     },
     {
@@ -4071,21 +4071,21 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.5 - 52 km ESE of Pedro Bay, Alaska",
-      "subtitle": "52 km ESE of Pedro Bay, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-12 17:11 UTC; Depth Km: 125.3",
-      "lat": 59.667,
-      "lon": -153.199,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yonyeh",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.5 - 7 km N of Avenal, CA",
       "subtitle": "7 km N of Avenal, CA",
       "body": "Mag: 2.49; Time Utc: 2026-12-15 03:38 UTC; Depth Km: 8.22",
       "lat": 36.0691680908203,
       "lon": -120.129837036133,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478421",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 6 km ESE of Quilcene, Washington",
+      "subtitle": "6 km ESE of Quilcene, Washington",
+      "body": "Mag: 2.47; Time Utc: 2026-12-19 09:20 UTC; Depth Km: 22.28",
+      "lat": 47.8053333333333,
+      "lon": -122.788833333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714150352",
       "color": "#22c55e"
     },
     {
