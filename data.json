@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T18:00:52.478592+00:00",
+  "generated_at": "2026-12-19T19:01:00.681521+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -783,6 +783,15 @@
       "lat": 8.372,
       "lon": 127.2791,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - Kermadec Islands, New Zealand",
+      "subtitle": "Kermadec Islands, New Zealand",
+      "body": "Mag: 4.5; Time Utc: 2026-12-19 18:29 UTC; Depth Km: 213.82",
+      "lat": -29.0162,
+      "lon": -178.6966,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
       "color": "#f97316"
     },
     {
@@ -1773,15 +1782,6 @@
       "lat": 51.5153,
       "lon": 179.9984,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xf",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 143 km NNE of Cruz Bay, U.S. Virgin Islands",
-      "subtitle": "143 km NNE of Cruz Bay, U.S. Virgin Islands",
-      "body": "Mag: 3.38; Time Utc: 2026-12-12 18:23 UTC; Depth Km: 29.42",
-      "lat": 19.5331666666667,
-      "lon": -64.2766666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541478",
       "color": "#eab308"
     },
     {
@@ -4059,15 +4059,6 @@
       "lat": 60.892,
       "lon": -149.786,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypeyfx",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 20 km NW of Susitna, Alaska",
-      "subtitle": "20 km NW of Susitna, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-12 18:31 UTC; Depth Km: 55.1",
-      "lat": 61.678,
-      "lon": -150.769,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoqqeh",
       "color": "#22c55e"
     },
     {
