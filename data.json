@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T11:00:59.314520+00:00",
+  "generated_at": "2026-12-19T12:00:57.521040+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -111,15 +111,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.4 - 199 km NW of Tobelo, Indonesia",
-      "subtitle": "199 km NW of Tobelo, Indonesia",
-      "body": "Mag: 5.4; Time Utc: 2026-12-12 11:20 UTC; Depth Km: 51.34",
-      "lat": 2.803,
-      "lon": 126.5693,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 5.3 - 45 km SSE of Champerico, Guatemala",
       "subtitle": "45 km SSE of Champerico, Guatemala",
       "body": "Mag: 5.3; Time Utc: 2026-12-19 04:12 UTC; Depth Km: 35",
@@ -216,15 +207,6 @@
       "lat": 58.9183,
       "lon": -30.8203,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.2 - 129 km ENE of Moc\u00edmboa, Mozambique",
-      "subtitle": "129 km ENE of Moc\u00edmboa, Mozambique",
-      "body": "Mag: 5.2; Time Utc: 2026-12-12 11:17 UTC; Depth Km: 10",
-      "lat": -10.8544,
-      "lon": 41.4425,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
       "color": "#dc2626"
     },
     {
@@ -3738,6 +3720,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 17 km S of Rancho Palos Verdes, CA",
+      "subtitle": "17 km S of Rancho Palos Verdes, CA",
+      "body": "Mag: 2.57; Time Utc: 2026-12-19 11:34 UTC; Depth Km: 1.9",
+      "lat": 33.59633,
+      "lon": -118.36133,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 8 km SSW of Holtville, CA",
       "subtitle": "8 km SSW of Holtville, CA",
       "body": "Mag: 2.56; Time Utc: 2026-12-17 22:40 UTC; Depth Km: 15.55",
@@ -4122,15 +4113,6 @@
       "lat": 59.847,
       "lon": -153.167,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoevzz",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 79 km N of Chickaloon, Alaska",
-      "subtitle": "79 km N of Chickaloon, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-12 11:26 UTC; Depth Km: 36.3",
-      "lat": 62.502,
-      "lon": -148.295,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoclbw",
       "color": "#22c55e"
     },
     {
