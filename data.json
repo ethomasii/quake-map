@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T01:00:52.944680+00:00",
+  "generated_at": "2026-12-19T02:01:00.640699+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -315,15 +315,6 @@
       "lat": 21.783,
       "lon": 143.9904,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.0 - 178 km NW of Tobelo, Indonesia",
-      "subtitle": "178 km NW of Tobelo, Indonesia",
-      "body": "Mag: 5; Time Utc: 2026-12-12 01:20 UTC; Depth Km: 35",
-      "lat": 2.7403,
-      "lon": 126.7571,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
       "color": "#dc2626"
     },
     {
@@ -837,6 +828,15 @@
       "lat": -9.706,
       "lon": 107.9608,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 123 km SW of Puerto Madero, Mexico",
+      "subtitle": "123 km SW of Puerto Madero, Mexico",
+      "body": "Mag: 4.5; Time Utc: 2026-12-18 22:05 UTC; Depth Km: 10",
+      "lat": 13.9309,
+      "lon": -93.2239,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
       "color": "#f97316"
     },
     {
@@ -1443,15 +1443,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.8 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.8; Time Utc: 2026-12-17 22:45 UTC; Depth Km: 7.8",
-      "lat": 51.795,
-      "lon": 177.316,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyfesy",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.7 - 77 km ESE of Egegik, Alaska",
       "subtitle": "77 km ESE of Egegik, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-14 08:20 UTC; Depth Km: 134.1",
@@ -1512,6 +1503,15 @@
       "lat": 19.663,
       "lon": -67.0403,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.6; Time Utc: 2026-12-17 22:45 UTC; Depth Km: 10",
+      "lat": 51.8354,
+      "lon": 177.3311,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xn",
       "color": "#eab308"
     },
     {
@@ -2289,6 +2289,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.1 - 242 km W of Adak, Alaska",
+      "subtitle": "242 km W of Adak, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-17 01:21 UTC; Depth Km: 78.3",
+      "lat": 51.592,
+      "lon": 179.89,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywojqn",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 11 km NNW of Guffey, Colorado",
       "subtitle": "11 km NNW of Guffey, Colorado",
       "body": "Mag: 3.1; Time Utc: 2026-12-15 08:58 UTC; Depth Km: 5",
@@ -2691,15 +2700,6 @@
       "lat": 51.877,
       "lon": 177.201,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypilbk",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 85 km WSW of Karluk, Alaska",
-      "subtitle": "85 km WSW of Karluk, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-12 01:15 UTC; Depth Km: 5",
-      "lat": 57.372,
-      "lon": -155.838,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynibyb",
       "color": "#eab308"
     },
     {
