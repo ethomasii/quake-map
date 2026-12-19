@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T22:00:58.479282+00:00",
+  "generated_at": "2026-12-19T23:01:00.464647+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -777,6 +777,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 105 km SSE of Lata, Solomon Islands",
+      "subtitle": "105 km SSE of Lata, Solomon Islands",
+      "body": "Mag: 4.5; Time Utc: 2026-12-19 21:56 UTC; Depth Km: 74.97",
+      "lat": -11.6288,
+      "lon": 166.0975,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - Kermadec Islands, New Zealand",
       "subtitle": "Kermadec Islands, New Zealand",
       "body": "Mag: 4.5; Time Utc: 2026-12-19 18:29 UTC; Depth Km: 213.82",
@@ -1263,15 +1272,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.2 - 23 km NNE of Semboku, Japan",
-      "subtitle": "23 km NNE of Semboku, Japan",
-      "body": "Mag: 4.2; Time Utc: 2026-12-12 22:09 UTC; Depth Km: 10",
-      "lat": 39.9016,
-      "lon": 140.8495,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ww",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.1 - 142 km NE of Chalkyitsik, Alaska",
       "subtitle": "142 km NE of Chalkyitsik, Alaska",
       "body": "Mag: 4.1; Time Utc: 2026-12-18 08:28 UTC; Depth Km: 10",
@@ -1416,6 +1416,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.7 - 0 km SSW of Magas Arriba, Puerto Rico",
+      "subtitle": "0 km SSW of Magas Arriba, Puerto Rico",
+      "body": "Mag: 3.7; Time Utc: 2026-12-19 21:39 UTC; Depth Km: 12",
+      "lat": 18.0128,
+      "lon": -66.7703,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026353000",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 77 km ESE of Egegik, Alaska",
       "subtitle": "77 km ESE of Egegik, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-14 08:20 UTC; Depth Km: 134.1",
@@ -1440,15 +1449,6 @@
       "lat": 54.1954,
       "lon": -162.2964,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61l",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.7 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-12 22:59 UTC; Depth Km: 10",
-      "lat": 51.5047,
-      "lon": -179.9761,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xd",
       "color": "#eab308"
     },
     {
@@ -3654,6 +3654,15 @@
       "lat": 57.612,
       "lon": -156.104,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 4 km SSE of P\u0101hala, Hawaii",
+      "subtitle": "4 km SSE of P\u0101hala, Hawaii",
+      "body": "Mag: 2.58; Time Utc: 2026-12-19 22:08 UTC; Depth Km: 31.59",
+      "lat": 19.16233253479,
+      "lon": -155.460662841797,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086972",
       "color": "#22c55e"
     },
     {
