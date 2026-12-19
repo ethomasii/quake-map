@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T19:01:00.681521+00:00",
+  "generated_at": "2026-12-19T20:00:52.512703+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1011,15 +1011,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 268 km NW of Abepura, Indonesia",
-      "subtitle": "268 km NW of Abepura, Indonesia",
-      "body": "Mag: 4.5; Time Utc: 2026-12-12 19:38 UTC; Depth Km: 10",
-      "lat": -1.1657,
-      "lon": 138.6842,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 271 km ESE of Attu Station, Alaska",
       "subtitle": "271 km ESE of Attu Station, Alaska",
       "body": "Mag: 4.4; Time Utc: 2026-12-19 17:08 UTC; Depth Km: 10",
@@ -1236,12 +1227,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 287 km WNW of Houma, Tonga",
-      "subtitle": "287 km WNW of Houma, Tonga",
-      "body": "Mag: 4.3; Time Utc: 2026-12-12 19:16 UTC; Depth Km: 527.07",
-      "lat": -20.2988,
-      "lon": -177.9017,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wb",
+      "title": "M 4.2 - 220 km E of Levuka, Fiji",
+      "subtitle": "220 km E of Levuka, Fiji",
+      "body": "Mag: 4.2; Time Utc: 2026-12-19 19:28 UTC; Depth Km: 585.77",
+      "lat": -17.7595,
+      "lon": -178.6238,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b9",
       "color": "#f97316"
     },
     {
@@ -1380,15 +1371,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 3.9 - 7 km SSE of Parkfield, CA",
-      "subtitle": "7 km SSE of Parkfield, CA",
-      "body": "Mag: 3.93; Time Utc: 2026-12-19 16:23 UTC; Depth Km: 6.26",
-      "lat": 35.8408317565918,
-      "lon": -120.391502380371,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
       "subtitle": "8 km ESE of Lopez Point, CA",
       "body": "Mag: 3.92; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.14",
@@ -1431,6 +1413,15 @@
       "lat": 51.1219,
       "lon": -176.4919,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yy",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.8 - 7 km SSE of Parkfield, CA",
+      "subtitle": "7 km SSE of Parkfield, CA",
+      "body": "Mag: 3.82; Time Utc: 2026-12-19 16:23 UTC; Depth Km: 6.26",
+      "lat": 35.8408317565918,
+      "lon": -120.391502380371,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
       "color": "#eab308"
     },
     {
@@ -3126,6 +3117,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 94 km N of Yakutat, Alaska",
+      "subtitle": "94 km N of Yakutat, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-19 18:44 UTC; Depth Km: 5",
+      "lat": 60.3765,
+      "lon": -140.0437,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b5",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 57 km S of Whites City, New Mexico",
       "subtitle": "57 km S of Whites City, New Mexico",
       "body": "Mag: 2.7; Time Utc: 2026-12-19 15:19 UTC; Depth Km: 10",
@@ -3663,15 +3663,6 @@
       "lat": 57.612,
       "lon": -156.104,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 22 km NNW of Toyah, Texas",
-      "subtitle": "22 km NNW of Toyah, Texas",
-      "body": "Mag: 2.6; Time Utc: 2026-12-12 19:00 UTC; Depth Km: 4.61",
-      "lat": 31.511,
-      "lon": -103.845,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yktidp",
       "color": "#22c55e"
     },
     {
