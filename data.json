@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T02:01:00.640699+00:00",
+  "generated_at": "2026-12-19T03:00:51.645133+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1254,12 +1254,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 96 km WSW of San Antonio de los Cobres, Argentina",
-      "subtitle": "96 km WSW of San Antonio de los Cobres, Argentina",
-      "body": "Mag: 4.3; Time Utc: 2026-12-12 02:03 UTC; Depth Km: 184.73",
-      "lat": -24.477,
-      "lon": -67.2237,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s4",
+      "title": "M 4.2 - 123 km E of San Pedro de Atacama, Chile",
+      "subtitle": "123 km E of San Pedro de Atacama, Chile",
+      "body": "Mag: 4.2; Time Utc: 2026-12-17 23:20 UTC; Depth Km: 219.91",
+      "lat": -22.9123,
+      "lon": -66.9967,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xi",
       "color": "#f97316"
     },
     {
@@ -1650,15 +1650,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 23 km SSW of Larsen Bay, Alaska",
-      "subtitle": "23 km SSW of Larsen Bay, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-12 02:20 UTC; Depth Km: 53.2",
-      "lat": 57.341,
-      "lon": -154.094,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynkfsm",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 26 km SE of La Romana, Dominican Republic",
       "subtitle": "26 km SE of La Romana, Dominican Republic",
       "body": "Mag: 3.44; Time Utc: 2026-12-12 17:48 UTC; Depth Km: 60.13",
@@ -1836,15 +1827,6 @@
       "lat": 19.5331666666667,
       "lon": -64.2766666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541478",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 39 km ESE of Boca de Yuma, Dominican Republic",
-      "subtitle": "39 km ESE of Boca de Yuma, Dominican Republic",
-      "body": "Mag: 3.38; Time Utc: 2026-12-12 02:07 UTC; Depth Km: 124.94",
-      "lat": 18.207,
-      "lon": -68.2836666666667,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541418",
       "color": "#eab308"
     },
     {
@@ -3162,15 +3144,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 Explosion - Prva Iskra Factory Explosion - 0 km NNE of Bari\u010d, Serbia",
-      "subtitle": "Prva Iskra Factory Explosion - 0 km NNE of Bari\u010d, Serbia",
-      "body": "Mag: 2.8; Time Utc: 2026-12-12 02:40 UTC; Depth Km: 0",
-      "lat": 44.657,
-      "lon": 20.2615,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5tx",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 48 km S of Santa Isabel, Puerto Rico",
       "subtitle": "48 km S of Santa Isabel, Puerto Rico",
       "body": "Mag: 2.79; Time Utc: 2026-12-17 21:50 UTC; Depth Km: 29.23",
@@ -3549,6 +3522,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 11 km WSW of Halibut Cove, Alaska",
+      "subtitle": "11 km WSW of Halibut Cove, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-17 04:20 UTC; Depth Km: 42",
+      "lat": 59.553,
+      "lon": -151.416,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywuiwk",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 38 km SSW of Nanwalek, Alaska",
       "subtitle": "38 km SSW of Nanwalek, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-16 20:14 UTC; Depth Km: 53.4",
@@ -3843,15 +3825,6 @@
       "lat": 31.642,
       "lon": -104.382,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ytbeyv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 12 km SSE of Homer, Alaska",
-      "subtitle": "12 km SSE of Homer, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-17 04:20 UTC; Depth Km: 42.3",
-      "lat": 59.546,
-      "lon": -151.429,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywuiwk",
       "color": "#22c55e"
     },
     {
