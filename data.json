@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T07:00:59.152573+00:00",
+  "generated_at": "2026-12-19T08:00:58.766318+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -615,15 +615,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - 29 km SW of San Luque\u00f1o, Mexico",
-      "subtitle": "29 km SW of San Luque\u00f1o, Mexico",
-      "body": "Mag: 4.8; Time Utc: 2026-12-12 07:59 UTC; Depth Km: 81.95",
-      "lat": 15.835,
-      "lon": -94.057,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.7 - 174 km SSE of Alo, Wallis and Futuna",
       "subtitle": "174 km SSE of Alo, Wallis and Futuna",
       "body": "Mag: 4.7; Time Utc: 2026-12-17 09:27 UTC; Depth Km: 418.97",
@@ -693,15 +684,6 @@
       "lat": 38.9154,
       "lon": 14.5833,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
-      "subtitle": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
-      "body": "Mag: 4.7; Time Utc: 2026-12-12 07:01 UTC; Depth Km: 38.48",
-      "lat": 39.5336,
-      "lon": 49.3624,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta",
       "color": "#f97316"
     },
     {
@@ -4122,15 +4104,6 @@
       "lat": 62.502,
       "lon": -148.295,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoclbw",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 143 km ESE of Chignik, Alaska",
-      "subtitle": "143 km ESE of Chignik, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-12 07:04 UTC; Depth Km: 2.5",
-      "lat": 55.975,
-      "lon": -156.16,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yntssx",
       "color": "#22c55e"
     },
     {
