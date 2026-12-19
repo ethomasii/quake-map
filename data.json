@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T20:00:52.512703+00:00",
+  "generated_at": "2026-12-19T21:00:54.902775+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -423,15 +423,6 @@
       "lat": -6.381,
       "lon": 143.5522,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 41 km WSW of Panguna, Papua New Guinea",
-      "subtitle": "41 km WSW of Panguna, Papua New Guinea",
-      "body": "Mag: 4.9; Time Utc: 2026-12-12 20:37 UTC; Depth Km: 124.72",
-      "lat": -6.4178,
-      "lon": 155.1248,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj",
       "color": "#f97316"
     },
     {
@@ -2673,6 +2664,15 @@
       "lat": 33.85417,
       "lon": -118.4865,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589800",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 58 km S of Whites City, New Mexico",
+      "subtitle": "58 km S of Whites City, New Mexico",
+      "body": "Mag: 2.9; Time Utc: 2026-12-19 20:08 UTC; Depth Km: 6.51",
+      "lat": 31.654,
+      "lon": -104.451,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yxrret",
       "color": "#22c55e"
     },
     {
