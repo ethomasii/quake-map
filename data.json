@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T08:00:56.046488+00:00",
+  "generated_at": "2026-12-20T09:00:59.986151+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -255,15 +255,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.1 - 15 km SW of Lata, Solomon Islands",
-      "subtitle": "15 km SW of Lata, Solomon Islands",
-      "body": "Mag: 5.1; Time Utc: 2026-12-13 08:39 UTC; Depth Km: 10",
-      "lat": -10.8235,
-      "lon": 165.6932,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 5.0 - central Mid-Atlantic Ridge",
       "subtitle": "central Mid-Atlantic Ridge",
       "body": "Mag: 5; Time Utc: 2026-12-18 23:00 UTC; Depth Km: 10",
@@ -309,13 +300,22 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.0 - 212 km ESE of Yigo Village, Guam",
-      "subtitle": "212 km ESE of Yigo Village, Guam",
-      "body": "Mag: 5; Time Utc: 2026-12-13 08:55 UTC; Depth Km: 10",
-      "lat": 13.0897,
-      "lon": 146.7936,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg",
-      "color": "#dc2626"
+      "title": "M 4.9 - 146 km WSW of Ternate, Indonesia",
+      "subtitle": "146 km WSW of Ternate, Indonesia",
+      "body": "Mag: 4.9; Time Utc: 2026-12-20 08:16 UTC; Depth Km: 35",
+      "lat": 0.5122,
+      "lon": 126.098,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.9 - southeast of Easter Island",
+      "subtitle": "southeast of Easter Island",
+      "body": "Mag: 4.9; Time Utc: 2026-12-20 08:01 UTC; Depth Km: 10",
+      "lat": -36.1957,
+      "lon": -100.3591,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 6 km E of Corinto, Nicaragua",
@@ -1119,15 +1119,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.4 - 29 km NW of Hihifo, Tonga",
-      "subtitle": "29 km NW of Hihifo, Tonga",
-      "body": "Mag: 4.4; Time Utc: 2026-12-13 08:58 UTC; Depth Km: 127.72",
-      "lat": -15.7564,
-      "lon": -173.9868,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zf",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.3 - 186 km W of Bandon, Oregon",
       "subtitle": "186 km W of Bandon, Oregon",
       "body": "Mag: 4.3; Time Utc: 2026-12-20 06:57 UTC; Depth Km: 10",
@@ -1497,15 +1488,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 96 km S of King Cove, Alaska",
-      "subtitle": "96 km S of King Cove, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-13 08:27 UTC; Depth Km: 9.53",
-      "lat": 54.1954,
-      "lon": -162.2964,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61l",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
       "subtitle": "128 km N of Isabela, Puerto Rico",
       "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
@@ -1629,15 +1611,6 @@
       "lat": 51.465,
       "lon": 176.225,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysmggv",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.5 - 9 km SSW of Port Lions, Alaska",
-      "subtitle": "9 km SSW of Port Lions, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-13 08:47 UTC; Depth Km: 47.3",
-      "lat": 57.786,
-      "lon": -152.92,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yptdzz",
       "color": "#eab308"
     },
     {
@@ -2550,15 +2523,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 59 km S of Whites City, New Mexico",
-      "subtitle": "59 km S of Whites City, New Mexico",
-      "body": "Mag: 3; Time Utc: 2026-12-13 08:44 UTC; Depth Km: 6.82",
-      "lat": 31.645,
-      "lon": -104.463,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylupuq",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
@@ -2955,15 +2919,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 179 km SSE of Unalaska, Alaska",
-      "subtitle": "179 km SSE of Unalaska, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-13 08:09 UTC; Depth Km: 10",
-      "lat": 52.3638,
-      "lon": -165.5764,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ez",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 48 km S of Santa Isabel, Puerto Rico",
       "subtitle": "48 km S of Santa Isabel, Puerto Rico",
       "body": "Mag: 2.79; Time Utc: 2026-12-17 21:50 UTC; Depth Km: 29.23",
@@ -3222,15 +3177,6 @@
       "lat": 51.136,
       "lon": 178.926,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypzgvk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 235 km WSW of Adak, Alaska",
-      "subtitle": "235 km WSW of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 08:08 UTC; Depth Km: 9.7",
-      "lat": 51.495,
-      "lon": -179.986,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yprwey",
       "color": "#22c55e"
     },
     {
