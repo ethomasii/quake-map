@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T03:00:54.658013+00:00",
+  "generated_at": "2026-12-20T04:00:57.483080+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1008,6 +1008,15 @@
       "lat": -4.0636,
       "lon": 129.1467,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - 108 km W of San Antonio de los Cobres, Argentina",
+      "subtitle": "108 km W of San Antonio de los Cobres, Argentina",
+      "body": "Mag: 4.4; Time Utc: 2026-12-20 03:19 UTC; Depth Km: 207.3",
+      "lat": -24.3063,
+      "lon": -67.3824,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d6",
       "color": "#f97316"
     },
     {
@@ -2154,15 +2163,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 12 km NNE of Cabazon, CA",
-      "subtitle": "12 km NNE of Cabazon, CA",
-      "body": "Mag: 3.14; Time Utc: 2026-12-13 03:54 UTC; Depth Km: 15.76",
-      "lat": 34.01767,
-      "lon": -116.738,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 238 km SE of Chiniak, Alaska",
       "subtitle": "238 km SE of Chiniak, Alaska",
       "body": "Mag: 3.1; Time Utc: 2026-12-18 03:40 UTC; Depth Km: 16.08",
@@ -2583,15 +2583,6 @@
       "lat": 51.646,
       "lon": 177.231,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypkuad",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 293 km ESE of Attu Station, Alaska",
-      "subtitle": "293 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-13 03:25 UTC; Depth Km: 11.4",
-      "lat": 51.877,
-      "lon": 177.201,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypilbk",
       "color": "#eab308"
     },
     {
@@ -3024,15 +3015,6 @@
       "lat": 51.4691,
       "lon": -179.9851,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e3",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-13 03:09 UTC; Depth Km: 74.27",
-      "lat": 51.8913,
-      "lon": 178.3748,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6pp",
       "color": "#22c55e"
     },
     {
@@ -3951,15 +3933,6 @@
       "lat": 51.5033,
       "lon": -179.9873,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6es",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 15 km NNW of Nanwalek, Alaska",
-      "subtitle": "15 km NNW of Nanwalek, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-13 03:38 UTC; Depth Km: 69.7",
-      "lat": 59.488,
-      "lon": -152.006,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypivxk",
       "color": "#22c55e"
     },
     {
