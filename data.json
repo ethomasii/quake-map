@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T15:01:00.718684+00:00",
+  "generated_at": "2026-12-20T16:00:52.791404+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1371,15 +1371,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.0 - 290 km ESE of Attu Station, Alaska",
-      "subtitle": "290 km ESE of Attu Station, Alaska",
-      "body": "Mag: 4; Time Utc: 2026-12-13 15:38 UTC; Depth Km: 5.6",
-      "lat": 51.85,
-      "lon": 177.134,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqgwmq",
-      "color": "#f97316"
-    },
-    {
       "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
       "subtitle": "8 km ESE of Lopez Point, CA",
       "body": "Mag: 3.92; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.14",
@@ -2406,6 +2397,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 11 km SSW of Tres Pinos, CA",
+      "subtitle": "11 km SSW of Tres Pinos, CA",
+      "body": "Mag: 2.9; Time Utc: 2026-12-20 15:15 UTC; Depth Km: 5.16",
+      "lat": 36.6985015869141,
+      "lon": -121.362831115723,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481171",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - 44 km NW of Valdez, Alaska",
       "subtitle": "44 km NW of Valdez, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-20 09:56 UTC; Depth Km: 16.5",
@@ -2568,15 +2568,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 116 km ESE of Akutan, Alaska",
-      "subtitle": "116 km ESE of Akutan, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-13 15:39 UTC; Depth Km: 19.2",
-      "lat": 53.716,
-      "lon": -164.155,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqgwxd",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 77 km N of San Juan, Puerto Rico",
       "subtitle": "77 km N of San Juan, Puerto Rico",
       "body": "Mag: 2.89; Time Utc: 2026-12-18 16:14 UTC; Depth Km: 23.05",
@@ -2736,33 +2727,6 @@
       "lat": 54.553,
       "lon": -159.9,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqjxnq",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 111 km ESE of Akutan, Alaska",
-      "subtitle": "111 km ESE of Akutan, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-13 15:50 UTC; Depth Km: 17",
-      "lat": 53.763,
-      "lon": -164.206,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqhgnj",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-13 15:41 UTC; Depth Km: 18",
-      "lat": 51.05,
-      "lon": 179.108,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqgyqq",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-13 15:37 UTC; Depth Km: 29.2",
-      "lat": 51.092,
-      "lon": 179.111,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqgvip",
       "color": "#22c55e"
     },
     {
@@ -3339,6 +3303,15 @@
       "lat": 35.9953346252441,
       "lon": -121.475166320801,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480151",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 4 km SSW of P\u0101hala, Hawaii",
+      "subtitle": "4 km SSW of P\u0101hala, Hawaii",
+      "body": "Mag: 2.51; Time Utc: 2026-12-20 15:15 UTC; Depth Km: 30.28",
+      "lat": 19.1713333129883,
+      "lon": -155.497497558594,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087152",
       "color": "#22c55e"
     },
     {
