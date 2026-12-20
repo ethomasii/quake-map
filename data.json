@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T07:01:05.175404+00:00",
+  "generated_at": "2026-12-20T08:00:56.046488+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -804,15 +804,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 64 km SW of Merizo Village, Guam",
-      "subtitle": "64 km SW of Merizo Village, Guam",
-      "body": "Mag: 4.6; Time Utc: 2026-12-13 07:52 UTC; Depth Km: 6.99",
-      "lat": 12.8571,
-      "lon": 144.2507,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 15 km SSE of Sh\u016bsh, Iran",
       "subtitle": "15 km SSE of Sh\u016bsh, Iran",
       "body": "Mag: 4.5; Time Utc: 2026-12-20 03:54 UTC; Depth Km: 10",
@@ -1134,6 +1125,15 @@
       "lat": -15.7564,
       "lon": -173.9868,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zf",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 186 km W of Bandon, Oregon",
+      "subtitle": "186 km W of Bandon, Oregon",
+      "body": "Mag: 4.3; Time Utc: 2026-12-20 06:57 UTC; Depth Km: 10",
+      "lat": 43.3418,
+      "lon": -126.683,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ds",
       "color": "#f97316"
     },
     {
@@ -1575,15 +1575,6 @@
       "lat": 51.5064,
       "lon": -179.9613,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61k",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 77 km SE of Perryville, Alaska",
-      "subtitle": "77 km SE of Perryville, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-13 07:42 UTC; Depth Km: 13.9",
-      "lat": 55.524,
-      "lon": -158.111,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqzfw",
       "color": "#eab308"
     },
     {
@@ -2145,15 +2136,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-13 07:14 UTC; Depth Km: 6.1",
-      "lat": 51.555,
-      "lon": 176.757,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqbbi",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 90 km SE of Boca de Yuma, Dominican Republic",
       "subtitle": "90 km SE of Boca de Yuma, Dominican Republic",
       "body": "Mag: 3.19; Time Utc: 2026-12-18 10:04 UTC; Depth Km: 42.87",
@@ -2574,15 +2556,6 @@
       "lat": 31.645,
       "lon": -104.463,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylupuq",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 8 km NNW of Harding-Birch Lakes, Alaska",
-      "subtitle": "8 km NNW of Harding-Birch Lakes, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-13 07:07 UTC; Depth Km: 5",
-      "lat": 64.438,
-      "lon": -146.689,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yppvjg",
       "color": "#eab308"
     },
     {
