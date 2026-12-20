@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T18:01:00.496937+00:00",
+  "generated_at": "2026-12-20T19:00:52.756439+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -261,15 +261,6 @@
       "lat": 16.248,
       "lon": -96.469,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.1 - 144 km ESE of Kimbe, Papua New Guinea",
-      "subtitle": "144 km ESE of Kimbe, Papua New Guinea",
-      "body": "Mag: 5.1; Time Utc: 2026-12-13 18:15 UTC; Depth Km: 10",
-      "lat": -6.1878,
-      "lon": 151.2795,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
       "color": "#dc2626"
     },
     {
@@ -1713,6 +1704,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - 101 km SSE of Atka, Alaska",
+      "subtitle": "101 km SSE of Atka, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-17 11:19 UTC; Depth Km: 5",
+      "lat": 51.428,
+      "lon": -173.41,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxiipv",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 20 km SSW of Petersville, Alaska",
       "subtitle": "20 km SSW of Petersville, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-16 22:13 UTC; Depth Km: 68.1",
@@ -1854,6 +1854,15 @@
       "lat": 58.419,
       "lon": -136.949,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zazfoy",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 128 km SSE of Perryville, Alaska",
+      "subtitle": "128 km SSE of Perryville, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-17 11:39 UTC; Depth Km: 5",
+      "lat": 54.835,
+      "lon": -158.415,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxizhx",
       "color": "#eab308"
     },
     {
@@ -2208,15 +2217,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 88 km SSE of Perryville, Alaska",
-      "subtitle": "88 km SSE of Perryville, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-17 11:39 UTC; Depth Km: 5",
-      "lat": 55.244,
-      "lon": -158.392,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxizhx",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 75 km WSW of Cantwell, Alaska",
       "subtitle": "75 km WSW of Cantwell, Alaska",
       "body": "Mag: 3; Time Utc: 2026-12-16 18:47 UTC; Depth Km: 114",
@@ -2415,15 +2415,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 84 km WNW of Karluk, Alaska",
-      "subtitle": "84 km WNW of Karluk, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-17 10:26 UTC; Depth Km: 38.3",
-      "lat": 57.89,
-      "lon": -155.736,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxgnyr",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 73 km SSE of Adak, Alaska",
       "subtitle": "73 km SSE of Adak, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-17 07:40 UTC; Depth Km: 20.7",
@@ -2559,6 +2550,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 16 km S of Rancho Palos Verdes, CA",
+      "subtitle": "16 km S of Rancho Palos Verdes, CA",
+      "body": "Mag: 2.88; Time Utc: 2026-12-19 11:34 UTC; Depth Km: 2.93",
+      "lat": 33.60067,
+      "lon": -118.36,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.86; Time Utc: 2026-12-14 02:21 UTC; Depth Km: 7.17",
@@ -2583,6 +2583,15 @@
       "lat": 55.377,
       "lon": -158.52,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxvcto",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 94 km S of Adak, Alaska",
+      "subtitle": "94 km S of Adak, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-17 12:10 UTC; Depth Km: 17.1",
+      "lat": 51.037,
+      "lon": -176.438,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxjzxq",
       "color": "#22c55e"
     },
     {
@@ -2694,15 +2703,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 236 km WSW of Adak, Alaska",
-      "subtitle": "236 km WSW of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-13 18:46 UTC; Depth Km: 10.9",
-      "lat": 51.482,
-      "lon": -179.992,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqndqr",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 48 km S of Santa Isabel, Puerto Rico",
       "subtitle": "48 km S of Santa Isabel, Puerto Rico",
       "body": "Mag: 2.79; Time Utc: 2026-12-17 21:50 UTC; Depth Km: 29.23",
@@ -2799,6 +2799,15 @@
       "lat": 67.4847,
       "lon": -141.2621,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y5",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 26 km ESE of Chignik, Alaska",
+      "subtitle": "26 km ESE of Chignik, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-17 10:56 UTC; Depth Km: 60.1",
+      "lat": 56.181,
+      "lon": -158.029,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxholt",
       "color": "#22c55e"
     },
     {
@@ -3036,11 +3045,11 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 8 km WSW of Manhattan Beach, CA",
-      "subtitle": "8 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 2.6; Time Utc: 2026-12-19 17:31 UTC; Depth Km: 10.27",
-      "lat": 33.8465,
-      "lon": -118.48867,
+      "title": "M 2.6 - 8 km WSW of Hermosa Beach, CA",
+      "subtitle": "8 km WSW of Hermosa Beach, CA",
+      "body": "Mag: 2.6; Time Utc: 2026-12-19 17:31 UTC; Depth Km: 11.05",
+      "lat": 33.843,
+      "lon": -118.48783,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592392",
       "color": "#22c55e"
     },
@@ -3243,15 +3252,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 17 km S of Rancho Palos Verdes, CA",
-      "subtitle": "17 km S of Rancho Palos Verdes, CA",
-      "body": "Mag: 2.57; Time Utc: 2026-12-19 11:34 UTC; Depth Km: 1.9",
-      "lat": 33.59633,
-      "lon": -118.36133,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 8 km SSW of Holtville, CA",
       "subtitle": "8 km SSW of Holtville, CA",
       "body": "Mag: 2.56; Time Utc: 2026-12-17 22:40 UTC; Depth Km: 15.55",
@@ -3294,15 +3294,6 @@
       "lat": 17.9585,
       "lon": -66.9286666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541653",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 10 km W of Boonville, CA",
-      "subtitle": "10 km W of Boonville, CA",
-      "body": "Mag: 2.51; Time Utc: 2026-12-13 18:20 UTC; Depth Km: 2.45",
-      "lat": 39.0178337097168,
-      "lon": -123.479164123535,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477796",
       "color": "#22c55e"
     },
     {
@@ -3387,12 +3378,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.5 - 60 km W of Nanwalek, Alaska",
-      "subtitle": "60 km W of Nanwalek, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-17 10:48 UTC; Depth Km: 83.6",
-      "lat": 59.335,
-      "lon": -152.985,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxhgxg",
+      "title": "M 2.5 - 47 km W of Anchor Point, Alaska",
+      "subtitle": "47 km W of Anchor Point, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-17 11:10 UTC; Depth Km: 87.8",
+      "lat": 59.807,
+      "lon": -152.676,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxhzxs",
       "color": "#22c55e"
     },
     {
@@ -3564,15 +3555,6 @@
       "lat": 51.495,
       "lon": 179.965,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqrgle",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 235 km W of Adak, Alaska",
-      "subtitle": "235 km W of Adak, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-13 18:39 UTC; Depth Km: 8",
-      "lat": 51.562,
-      "lon": 179.992,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqmwyf",
       "color": "#22c55e"
     },
     {
