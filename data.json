@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T16:00:52.791404+00:00",
+  "generated_at": "2026-12-20T17:00:57.503342+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -678,15 +678,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - 19 km WNW of \u014ctsuchi, Japan",
-      "subtitle": "19 km WNW of \u014ctsuchi, Japan",
-      "body": "Mag: 4.7; Time Utc: 2026-12-13 16:53 UTC; Depth Km: 66.05",
-      "lat": 39.4607,
-      "lon": 141.7133,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.6 - 264 km W of Tual, Indonesia",
       "subtitle": "264 km W of Tual, Indonesia",
       "body": "Mag: 4.6; Time Utc: 2026-12-20 04:49 UTC; Depth Km: 73.31",
@@ -1344,6 +1335,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.0 - 293 km ESE of Attu Station, Alaska",
+      "subtitle": "293 km ESE of Attu Station, Alaska",
+      "body": "Mag: 4; Time Utc: 2026-12-20 07:14 UTC; Depth Km: 5",
+      "lat": 51.575,
+      "lon": 176.949,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcofig",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.0 - 140 km SSE of Perryville, Alaska",
       "subtitle": "140 km SSE of Perryville, Alaska",
       "body": "Mag: 4; Time Utc: 2026-12-17 12:58 UTC; Depth Km: 8.1",
@@ -1458,15 +1458,6 @@
       "lat": 57.933,
       "lon": -156.174,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrohei",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.7 - 106 km SSE of Sand Point, Alaska",
-      "subtitle": "106 km SSE of Sand Point, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-13 16:57 UTC; Depth Km: 22.9",
-      "lat": 54.478,
-      "lon": -159.769,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqjmve",
       "color": "#eab308"
     },
     {
@@ -1692,15 +1683,6 @@
       "lat": 18.8423333333333,
       "lon": -64.39,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541528",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-13 16:10 UTC; Depth Km: 3.6",
-      "lat": 51.323,
-      "lon": 177.426,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqhyjg",
       "color": "#eab308"
     },
     {
@@ -1998,15 +1980,6 @@
       "lat": 50.58,
       "lon": -173.698,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqkllq",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-13 16:34 UTC; Depth Km: 6.4",
-      "lat": 51.597,
-      "lon": 177.088,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqiswz",
       "color": "#eab308"
     },
     {
@@ -2349,15 +2322,6 @@
       "lat": 51.502,
       "lon": 179.988,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqufec",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 97 km SSE of Sand Point, Alaska",
-      "subtitle": "97 km SSE of Sand Point, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-13 16:58 UTC; Depth Km: 3.2",
-      "lat": 54.549,
-      "lon": -159.83,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqjnnb",
       "color": "#eab308"
     },
     {
@@ -3027,6 +2991,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 2 km W of P\u0101hala, Hawaii",
+      "subtitle": "2 km W of P\u0101hala, Hawaii",
+      "body": "Mag: 2.6; Time Utc: 2026-12-20 15:57 UTC; Depth Km: 30.7",
+      "lat": 19.2000007629395,
+      "lon": -155.504165649414,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087162",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 42 km NE of Pedro Bay, Alaska",
       "subtitle": "42 km NE of Pedro Bay, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-20 10:52 UTC; Depth Km: 166.1",
@@ -3609,6 +3582,15 @@
       "lat": 36.0691680908203,
       "lon": -120.129837036133,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478421",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 10 km NE of P\u0101hala, Hawaii",
+      "subtitle": "10 km NE of P\u0101hala, Hawaii",
+      "body": "Mag: 2.47; Time Utc: 2026-12-20 16:46 UTC; Depth Km: 30.92",
+      "lat": 19.2666664123535,
+      "lon": -155.405166625977,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087172",
       "color": "#22c55e"
     },
     {
