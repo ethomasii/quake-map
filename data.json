@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T20:00:53.879658+00:00",
+  "generated_at": "2026-12-20T21:01:01.038832+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1083,6 +1083,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.3 - 15 km NW of Do\u011fan\u015fehir, Turkey",
+      "subtitle": "15 km NW of Do\u011fan\u015fehir, Turkey",
+      "body": "Mag: 4.3; Time Utc: 2026-12-20 13:06 UTC; Depth Km: 10",
+      "lat": 38.1921,
+      "lon": 37.7608,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f5",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.3 - 186 km W of Bandon, Oregon",
       "subtitle": "186 km W of Bandon, Oregon",
       "body": "Mag: 4.3; Time Utc: 2026-12-20 06:57 UTC; Depth Km: 10",
@@ -1188,15 +1197,6 @@
       "lat": -8.4027,
       "lon": 122.619,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62h",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.3 - 52 km NW of Tom\u00e9, Chile",
-      "subtitle": "52 km NW of Tom\u00e9, Chile",
-      "body": "Mag: 4.3; Time Utc: 2026-12-13 20:31 UTC; Depth Km: 35.6",
-      "lat": -36.2784,
-      "lon": -73.3616,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p",
       "color": "#f97316"
     },
     {
@@ -1404,6 +1404,15 @@
       "lat": 35.8408317565918,
       "lon": -120.391502380371,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.7 - 66 km N of Petersville, Alaska",
+      "subtitle": "66 km N of Petersville, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-20 20:41 UTC; Depth Km: 123.5",
+      "lat": 63.091,
+      "lon": -150.743,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdpctg",
       "color": "#eab308"
     },
     {
@@ -2142,15 +2151,6 @@
       "lat": 54.4571,
       "lon": -160.1418,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66r",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 93 km NNE of Dawson City, Canada",
-      "subtitle": "93 km NNE of Dawson City, Canada",
-      "body": "Mag: 3.1; Time Utc: 2026-12-13 20:31 UTC; Depth Km: 5",
-      "lat": 64.792,
-      "lon": -138.494,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqqqgy",
       "color": "#eab308"
     },
     {
@@ -2964,24 +2964,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 95 km SSE of Sand Point, Alaska",
-      "subtitle": "95 km SSE of Sand Point, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 20:56 UTC; Depth Km: 6.1",
-      "lat": 54.517,
-      "lon": -160.057,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqrlwv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 102 km S of False Pass, Alaska",
-      "subtitle": "102 km S of False Pass, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 20:47 UTC; Depth Km: 28.9",
-      "lat": 53.944,
-      "lon": -163.602,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqrdyg",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
       "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
       "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
@@ -3231,6 +3213,15 @@
       "lat": 60.333,
       "lon": -151.556,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqxhof",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 79 km WNW of Kalaoa, Hawaii",
+      "subtitle": "79 km WNW of Kalaoa, Hawaii",
+      "body": "Mag: 2.59; Time Utc: 2026-12-20 20:26 UTC; Depth Km: 1.12",
+      "lat": 19.9643325805664,
+      "lon": -156.697998046875,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087227",
       "color": "#22c55e"
     },
     {
@@ -3555,15 +3546,6 @@
       "lat": 28.769,
       "lon": -99.038,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ymzafk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 238 km WSW of Adak, Alaska",
-      "subtitle": "238 km WSW of Adak, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-13 20:49 UTC; Depth Km: 14.7",
-      "lat": 51.495,
-      "lon": 179.965,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqrgle",
       "color": "#22c55e"
     },
     {
