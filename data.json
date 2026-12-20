@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T10:00:54.192900+00:00",
+  "generated_at": "2026-12-20T11:00:54.850727+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -570,6 +570,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.7 - southern Mid-Atlantic Ridge",
+      "subtitle": "southern Mid-Atlantic Ridge",
+      "body": "Mag: 4.7; Time Utc: 2026-12-20 09:44 UTC; Depth Km: 10",
+      "lat": -43.9571,
+      "lon": -16.2558,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.7 - Southwest Indian Ridge",
       "subtitle": "Southwest Indian Ridge",
       "body": "Mag: 4.7; Time Utc: 2026-12-20 04:03 UTC; Depth Km: 10",
@@ -1026,15 +1035,6 @@
       "lat": -6.5506,
       "lon": 128.169,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 110 km SW of Brisas Barra de Suchiate, Mexico",
-      "subtitle": "110 km SW of Brisas Barra de Suchiate, Mexico",
-      "body": "Mag: 4.5; Time Utc: 2026-12-13 10:34 UTC; Depth Km: 10",
-      "lat": 13.8559,
-      "lon": -92.98,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zs",
       "color": "#f97316"
     },
     {
@@ -1767,6 +1767,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - 92 km NNE of Su\u00e1rez, Puerto Rico",
+      "subtitle": "92 km NNE of Su\u00e1rez, Puerto Rico",
+      "body": "Mag: 3.32; Time Utc: 2026-12-20 10:18 UTC; Depth Km: 70.74",
+      "lat": 19.2378333333333,
+      "lon": -65.6188333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541938",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 147 km WNW of Port Orford, Oregon",
       "subtitle": "147 km WNW of Port Orford, Oregon",
       "body": "Mag: 3.3; Time Utc: 2026-12-20 00:04 UTC; Depth Km: 10",
@@ -1908,15 +1917,6 @@
       "lat": 51.836,
       "lon": 177.336,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqaqgq",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 296 km ESE of Attu Station, Alaska",
-      "subtitle": "296 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-13 10:49 UTC; Depth Km: 8.7",
-      "lat": 51.82,
-      "lon": 177.197,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypxgfi",
       "color": "#eab308"
     },
     {
@@ -2289,15 +2289,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-13 10:35 UTC; Depth Km: 9.8",
-      "lat": 51.612,
-      "lon": 177.388,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypwtxg",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "subtitle": "71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "body": "Mag: 3.09; Time Utc: 2026-12-16 21:33 UTC; Depth Km: 19.99",
@@ -2552,9 +2543,9 @@
     {
       "title": "M 2.9 - 44 km NW of Valdez, Alaska",
       "subtitle": "44 km NW of Valdez, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-20 09:56 UTC; Depth Km: 16.6",
-      "lat": 61.367,
-      "lon": -147.021,
+      "body": "Mag: 2.9; Time Utc: 2026-12-20 09:56 UTC; Depth Km: 16.5",
+      "lat": 61.365,
+      "lon": -147.019,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zctpln",
       "color": "#22c55e"
     },
@@ -3207,6 +3198,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 42 km NE of Pedro Bay, Alaska",
+      "subtitle": "42 km NE of Pedro Bay, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-20 10:52 UTC; Depth Km: 166.1",
+      "lat": 60.03,
+      "lon": -153.53,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcvldb",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 106 km SSE of Perryville, Alaska",
       "subtitle": "106 km SSE of Perryville, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-20 04:02 UTC; Depth Km: 5",
@@ -3789,15 +3789,6 @@
       "lat": 51.503,
       "lon": 179.996,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdsdi",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 46 km NNW of Petersville, Alaska",
-      "subtitle": "46 km NNW of Petersville, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-13 10:38 UTC; Depth Km: 108.4",
-      "lat": 62.902,
-      "lon": -151.012,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypwvua",
       "color": "#22c55e"
     },
     {
