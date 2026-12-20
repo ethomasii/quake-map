@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T19:00:52.756439+00:00",
+  "generated_at": "2026-12-20T20:00:53.879658+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -126,15 +126,6 @@
       "lat": 35.844,
       "lon": 105.37,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.4 - 266 km ESE of Attu Station, Alaska",
-      "subtitle": "266 km ESE of Attu Station, Alaska",
-      "body": "Mag: 5.4; Time Utc: 2026-12-13 19:45 UTC; Depth Km: 10",
-      "lat": 51.7446,
-      "lon": 176.6626,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d",
       "color": "#dc2626"
     },
     {
@@ -2568,6 +2559,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - 31 km S of Perryville, Alaska",
+      "subtitle": "31 km S of Perryville, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-20 19:30 UTC; Depth Km: 87.1",
+      "lat": 55.632,
+      "lon": -159.218,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdmtsv",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 119 km SE of McCarthy, Alaska",
       "subtitle": "119 km SE of McCarthy, Alaska",
       "body": "Mag: 2.8; Time Utc: 2026-12-18 10:16 UTC; Depth Km: 8.3",
@@ -3294,6 +3294,15 @@
       "lat": 17.9585,
       "lon": -66.9286666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541653",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 40 km WNW of Ninilchik, Alaska",
+      "subtitle": "40 km WNW of Ninilchik, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-20 19:07 UTC; Depth Km: 97.9",
+      "lat": 60.229,
+      "lon": -152.298,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdlzkw",
       "color": "#22c55e"
     },
     {
