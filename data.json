@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-19T23:01:00.464647+00:00",
+  "generated_at": "2026-12-20T00:01:02.731081+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -543,6 +543,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.7 - 57 km SW of Port-Vila, Vanuatu",
+      "subtitle": "57 km SW of Port-Vila, Vanuatu",
+      "body": "Mag: 4.7; Time Utc: 2026-12-19 22:17 UTC; Depth Km: 35",
+      "lat": -18.1242,
+      "lon": 167.9554,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.7 - 181 km SSW of Severo-Kuril\u2019sk, Russia",
       "subtitle": "181 km SSW of Severo-Kuril\u2019sk, Russia",
       "body": "Mag: 4.7; Time Utc: 2026-12-19 20:53 UTC; Depth Km: 61.97",
@@ -1011,6 +1020,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 102 km NE of Kuji, Japan",
+      "subtitle": "102 km NE of Kuji, Japan",
+      "body": "Mag: 4.4; Time Utc: 2026-12-19 21:31 UTC; Depth Km: 53.07",
+      "lat": 40.8317,
+      "lon": 142.6349,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bm",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - 271 km ESE of Attu Station, Alaska",
       "subtitle": "271 km ESE of Attu Station, Alaska",
       "body": "Mag: 4.4; Time Utc: 2026-12-19 17:08 UTC; Depth Km: 10",
@@ -1377,6 +1395,15 @@
       "lat": 19.551,
       "lon": -156.016,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085267",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.9 - 289 km W of Adak, Alaska",
+      "subtitle": "289 km W of Adak, Alaska",
+      "body": "Mag: 3.9; Time Utc: 2026-12-19 20:05 UTC; Depth Km: 91.6",
+      "lat": 51.64,
+      "lon": 179.195,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbrxcc",
       "color": "#eab308"
     },
     {
@@ -1920,15 +1947,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-13 01:10 UTC; Depth Km: 12.3",
-      "lat": 51.531,
-      "lon": 177.044,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypdxjd",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 20 km WNW of Aguadilla, Puerto Rico",
       "subtitle": "20 km WNW of Aguadilla, Puerto Rico",
       "body": "Mag: 3.29; Time Utc: 2026-12-13 12:27 UTC; Depth Km: 21.18",
@@ -2154,24 +2172,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 297 km ESE of Attu Station, Alaska",
-      "subtitle": "297 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-13 02:17 UTC; Depth Km: 12.4",
-      "lat": 51.857,
-      "lon": 177.245,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypgdzh",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 298 km ESE of Attu Station, Alaska",
-      "subtitle": "298 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-13 01:17 UTC; Depth Km: 7.3",
-      "lat": 51.726,
-      "lon": 177.159,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypeeae",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 90 km SE of Boca de Yuma, Dominican Republic",
       "subtitle": "90 km SE of Boca de Yuma, Dominican Republic",
       "body": "Mag: 3.19; Time Utc: 2026-12-18 10:04 UTC; Depth Km: 42.87",
@@ -2376,6 +2376,15 @@
       "lat": 51.5171,
       "lon": -179.9727,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yu",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 297 km ESE of Attu Station, Alaska",
+      "subtitle": "297 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-13 01:10 UTC; Depth Km: 10",
+      "lat": 51.5381,
+      "lon": 176.979,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6pg",
       "color": "#eab308"
     },
     {
@@ -2628,6 +2637,15 @@
       "lat": 51.877,
       "lon": 177.201,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypilbk",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-13 01:17 UTC; Depth Km: 10",
+      "lat": 51.6889,
+      "lon": 177.2302,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ph",
       "color": "#eab308"
     },
     {
@@ -3072,6 +3090,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.8 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-13 03:09 UTC; Depth Km: 74.27",
+      "lat": 51.8913,
+      "lon": 178.3748,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6pp",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.8 - 59 km S of Whites City, New Mexico",
       "subtitle": "59 km S of Whites City, New Mexico",
       "body": "Mag: 2.8; Time Utc: 2026-12-13 00:57 UTC; Depth Km: 5.02",
@@ -3378,12 +3405,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 03:09 UTC; Depth Km: 60.6",
-      "lat": 51.794,
-      "lon": 178.355,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yphwmt",
+      "title": "M 2.7 - 297 km ESE of Attu Station, Alaska",
+      "subtitle": "297 km ESE of Attu Station, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-13 02:17 UTC; Depth Km: 12.04",
+      "lat": 51.8837,
+      "lon": 177.2655,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6pj",
       "color": "#22c55e"
     },
     {
@@ -3420,6 +3447,15 @@
       "lat": 44.2668333333333,
       "lon": -120.896666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149842",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 32 km WNW of Karluk, Alaska",
+      "subtitle": "32 km WNW of Karluk, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-19 23:50 UTC; Depth Km: 69.2",
+      "lat": 57.706,
+      "lon": -154.943,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbzjqm",
       "color": "#22c55e"
     },
     {
@@ -3645,15 +3681,6 @@
       "lat": 51.511,
       "lon": -179.993,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yphgcv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 78 km E of Ugashik, Alaska",
-      "subtitle": "78 km E of Ugashik, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-12 23:35 UTC; Depth Km: 108.8",
-      "lat": 57.612,
-      "lon": -156.104,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet",
       "color": "#22c55e"
     },
     {
