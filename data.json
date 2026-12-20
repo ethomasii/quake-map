@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T22:00:59.427558+00:00",
+  "generated_at": "2026-12-20T23:00:58.591636+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -234,15 +234,6 @@
       "lat": -7.5759,
       "lon": 156.0153,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.1 - 5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
-      "subtitle": "5 km NE of San Andr\u00e9s Paxtl\u00e1n, Mexico",
-      "body": "Mag: 5.1; Time Utc: 2026-12-13 22:09 UTC; Depth Km: 10",
-      "lat": 16.248,
-      "lon": -96.469,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
       "color": "#dc2626"
     },
     {
@@ -777,15 +768,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 21 km ENE of Bagacay, Philippines",
-      "subtitle": "21 km ENE of Bagacay, Philippines",
-      "body": "Mag: 4.6; Time Utc: 2026-12-13 22:03 UTC; Depth Km: 85.83",
-      "lat": 13.0392,
-      "lon": 124.3263,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 101 km W of El Aguilar, Argentina",
       "subtitle": "101 km W of El Aguilar, Argentina",
       "body": "Mag: 4.5; Time Utc: 2026-12-20 14:41 UTC; Depth Km: 203.27",
@@ -999,6 +981,15 @@
       "lat": 28.3407,
       "lon": 128.0916,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - Banda Sea",
+      "subtitle": "Banda Sea",
+      "body": "Mag: 4.4; Time Utc: 2026-12-20 22:33 UTC; Depth Km: 198.64",
+      "lat": -6.429,
+      "lon": 129.1208,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7hy",
       "color": "#f97316"
     },
     {
@@ -1830,15 +1821,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-13 22:07 UTC; Depth Km: 6.1",
-      "lat": 51.86,
-      "lon": 177.391,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtvyb",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 73 km N of San Juan, Puerto Rico",
       "subtitle": "73 km N of San Juan, Puerto Rico",
       "body": "Mag: 3.23; Time Utc: 2026-12-18 20:56 UTC; Depth Km: 26.53",
@@ -2343,15 +2325,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 237 km WSW of Adak, Alaska",
-      "subtitle": "237 km WSW of Adak, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-13 22:18 UTC; Depth Km: 3.4",
-      "lat": 51.502,
-      "lon": 179.988,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqufec",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 15 km NW of Pinnacles, CA",
       "subtitle": "15 km NW of Pinnacles, CA",
       "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
@@ -2547,15 +2520,6 @@
       "lat": 52.503,
       "lon": -165.48,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqzkaw",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 8 km NNW of Minto, Alaska",
-      "subtitle": "8 km NNW of Minto, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-13 22:06 UTC; Depth Km: 6.2",
-      "lat": 65.225,
-      "lon": -149.385,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtuqv",
       "color": "#22c55e"
     },
     {
@@ -2970,15 +2934,6 @@
       "lat": 42.246,
       "lon": -126.06,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u628",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 80 km SE of Unalaska, Alaska",
-      "subtitle": "80 km SE of Unalaska, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 22:53 UTC; Depth Km: 17.5",
-      "lat": 53.303,
-      "lon": -165.791,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqvjqg",
       "color": "#22c55e"
     },
     {
