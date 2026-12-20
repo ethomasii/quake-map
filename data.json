@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T04:00:57.483080+00:00",
+  "generated_at": "2026-12-20T05:01:02.273791+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -318,6 +318,15 @@
       "color": "#dc2626"
     },
     {
+      "title": "M 4.9 - Southwest Indian Ridge",
+      "subtitle": "Southwest Indian Ridge",
+      "body": "Mag: 4.9; Time Utc: 2026-12-20 04:01 UTC; Depth Km: 10",
+      "lat": -31.247,
+      "lon": 58.4951,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.9 - 294 km E of Levuka, Fiji",
       "subtitle": "294 km E of Levuka, Fiji",
       "body": "Mag: 4.9; Time Utc: 2026-12-19 14:43 UTC; Depth Km: 525.17",
@@ -540,6 +549,15 @@
       "lat": -21.2741,
       "lon": -176.7433,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.7 - Southwest Indian Ridge",
+      "subtitle": "Southwest Indian Ridge",
+      "body": "Mag: 4.7; Time Utc: 2026-12-20 04:03 UTC; Depth Km: 10",
+      "lat": -31.17,
+      "lon": 58.5184,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
       "color": "#f97316"
     },
     {
@@ -777,12 +795,12 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 96 km ENE of Barcelona, Philippines",
-      "subtitle": "96 km ENE of Barcelona, Philippines",
-      "body": "Mag: 4.6; Time Utc: 2026-12-13 04:16 UTC; Depth Km: 10",
-      "lat": 8.372,
-      "lon": 127.2791,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4",
+      "title": "M 4.5 - 15 km SSE of Sh\u016bsh, Iran",
+      "subtitle": "15 km SSE of Sh\u016bsh, Iran",
+      "body": "Mag: 4.5; Time Utc: 2026-12-20 03:54 UTC; Depth Km: 10",
+      "lat": 32.0558,
+      "lon": 48.2911,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
       "color": "#f97316"
     },
     {
@@ -1434,6 +1452,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.7 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-20 03:43 UTC; Depth Km: 40.4",
+      "lat": 51.4,
+      "lon": 178.72,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zchduu",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 0 km SSW of Magas Arriba, Puerto Rico",
       "subtitle": "0 km SSW of Magas Arriba, Puerto Rico",
       "body": "Mag: 3.7; Time Utc: 2026-12-19 21:39 UTC; Depth Km: 12",
@@ -1521,15 +1548,6 @@
       "lat": 51.887,
       "lon": 176.943,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yurlyt",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-14 01:09 UTC; Depth Km: 9",
-      "lat": 51.793,
-      "lon": 177.25,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqzxau",
       "color": "#eab308"
     },
     {
@@ -1623,6 +1641,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - 109 km S of Atka, Alaska",
+      "subtitle": "109 km S of Atka, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-20 04:00 UTC; Depth Km: 0",
+      "lat": 51.214,
+      "lon": -174.298,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zchtoa",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.4 - 134 km SSE of Akhiok, Alaska",
       "subtitle": "134 km SSE of Akhiok, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-18 10:38 UTC; Depth Km: 19.1",
@@ -1701,6 +1728,15 @@
       "lat": 51.096,
       "lon": -172.728,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yruuue",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-14 01:09 UTC; Depth Km: 10",
+      "lat": 51.7076,
+      "lon": 177.3031,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66m",
       "color": "#eab308"
     },
     {
@@ -1911,15 +1947,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - 218 km WSW of Adak, Alaska",
-      "subtitle": "218 km WSW of Adak, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-13 04:23 UTC; Depth Km: 9.24",
-      "lat": 50.8154,
-      "lon": -179.283,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yv",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 20 km WNW of Aguadilla, Puerto Rico",
       "subtitle": "20 km WNW of Aguadilla, Puerto Rico",
       "body": "Mag: 3.29; Time Utc: 2026-12-13 12:27 UTC; Depth Km: 21.18",
@@ -2070,15 +2097,6 @@
       "lat": 19.4171666666667,
       "lon": -67.1946666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541588",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 93 km SSE of Sand Point, Alaska",
-      "subtitle": "93 km SSE of Sand Point, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-14 02:17 UTC; Depth Km: 20",
-      "lat": 54.516,
-      "lon": -160.164,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrcers",
       "color": "#eab308"
     },
     {
@@ -2268,6 +2286,15 @@
       "lat": 51.522,
       "lon": 179.978,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrxvjj",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 100 km SSE of Sand Point, Alaska",
+      "subtitle": "100 km SSE of Sand Point, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-14 02:17 UTC; Depth Km: 35",
+      "lat": 54.4571,
+      "lon": -160.1418,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66r",
       "color": "#eab308"
     },
     {
@@ -2574,15 +2601,6 @@
       "lat": 31.627,
       "lon": -104.34,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylpprj",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-13 04:36 UTC; Depth Km: 4.7",
-      "lat": 51.646,
-      "lon": 177.231,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypkuad",
       "color": "#eab308"
     },
     {
@@ -3225,15 +3243,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 236 km WSW of Adak, Alaska",
-      "subtitle": "236 km WSW of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-14 02:31 UTC; Depth Km: 12.6",
-      "lat": 51.507,
-      "lon": -179.996,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrcqjd",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 136 km W of Gold Beach, Oregon",
       "subtitle": "136 km W of Gold Beach, Oregon",
       "body": "Mag: 2.7; Time Utc: 2026-12-13 23:36 UTC; Depth Km: 10",
@@ -3339,6 +3348,15 @@
       "lat": 44.2668333333333,
       "lon": -120.896666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149842",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 106 km SSE of Perryville, Alaska",
+      "subtitle": "106 km SSE of Perryville, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-20 04:02 UTC; Depth Km: 5",
+      "lat": 54.983,
+      "lon": -158.711,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zchutl",
       "color": "#22c55e"
     },
     {
@@ -3519,6 +3537,15 @@
       "lat": 54.2113,
       "lon": -162.2656,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67n",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 237 km WSW of Adak, Alaska",
+      "subtitle": "237 km WSW of Adak, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-14 02:31 UTC; Depth Km: 10",
+      "lat": 51.496,
+      "lon": 179.9814,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67h",
       "color": "#22c55e"
     },
     {
