@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T11:00:54.850727+00:00",
+  "generated_at": "2026-12-20T12:01:01.513800+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1560,15 +1560,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 233 km WSW of Adak, Alaska",
-      "subtitle": "233 km WSW of Adak, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-13 11:30 UTC; Depth Km: 10.13",
-      "lat": 51.5064,
-      "lon": -179.9613,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61k",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - 6 km ENE of Simi Valley, CA",
       "subtitle": "6 km ENE of Simi Valley, CA",
       "body": "Mag: 3.57; Time Utc: 2026-12-19 10:34 UTC; Depth Km: 10.15",
@@ -1755,15 +1746,6 @@
       "lat": 51.466,
       "lon": 177.337,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdebj",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 290 km ESE of Attu Station, Alaska",
-      "subtitle": "290 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-13 11:01 UTC; Depth Km: 8.9",
-      "lat": 51.958,
-      "lon": 177.198,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypxqfq",
       "color": "#eab308"
     },
     {
@@ -2277,15 +2259,6 @@
       "lat": 51.835,
       "lon": 177.142,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypzygw",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-13 11:36 UTC; Depth Km: 11.2",
-      "lat": 51.89,
-      "lon": 177.371,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypyuop",
       "color": "#eab308"
     },
     {
@@ -2928,6 +2901,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.7 - 29 km WNW of Whites City, New Mexico",
+      "subtitle": "29 km WNW of Whites City, New Mexico",
+      "body": "Mag: 2.7; Time Utc: 2026-12-20 10:13 UTC; Depth Km: 4.05",
+      "lat": 32.3151,
+      "lon": -104.6394,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7el",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.7 - 58 km W of Anchor Point, Alaska",
       "subtitle": "58 km W of Anchor Point, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-20 09:10 UTC; Depth Km: 105.3",
@@ -3159,15 +3141,6 @@
       "lat": 54.202,
       "lon": -162.294,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdocz",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 11:50 UTC; Depth Km: 21.3",
-      "lat": 51.136,
-      "lon": 178.926,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypzgvk",
       "color": "#22c55e"
     },
     {
@@ -3429,15 +3402,6 @@
       "lat": 52.563,
       "lon": -169.486,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqamuw",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 15 km NNW of H\u0101w\u012b, Hawaii",
-      "subtitle": "15 km NNW of H\u0101w\u012b, Hawaii",
-      "body": "Mag: 2.6; Time Utc: 2026-12-13 11:54 UTC; Depth Km: 34.55",
-      "lat": 20.3703333333333,
-      "lon": -155.886,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084182",
       "color": "#22c55e"
     },
     {
