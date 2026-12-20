@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T02:00:56.250732+00:00",
+  "generated_at": "2026-12-20T03:00:54.658013+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1470,15 +1470,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.6 - 154 km WSW of Nikolski, Alaska",
-      "subtitle": "154 km WSW of Nikolski, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-19 22:24 UTC; Depth Km: 22.3",
-      "lat": 52.243,
-      "lon": -170.833,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbwnvx",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.6 - Rat Islands, Aleutian Islands, Alaska",
       "subtitle": "Rat Islands, Aleutian Islands, Alaska",
       "body": "Mag: 3.6; Time Utc: 2026-12-19 03:40 UTC; Depth Km: 5",
@@ -1755,6 +1746,15 @@
       "lat": 43.0419,
       "lon": -126.2546,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cb",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - 155 km WSW of Nikolski, Alaska",
+      "subtitle": "155 km WSW of Nikolski, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-19 22:24 UTC; Depth Km: 35",
+      "lat": 52.2852,
+      "lon": -170.8936,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ca",
       "color": "#eab308"
     },
     {
@@ -2124,15 +2124,6 @@
       "lat": 51.555,
       "lon": 176.757,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqbbi",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 81 km SSE of King Cove, Alaska",
-      "subtitle": "81 km SSE of King Cove, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-13 02:25 UTC; Depth Km: 7.2",
-      "lat": 54.4226,
-      "lon": -161.6967,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yr",
       "color": "#eab308"
     },
     {
@@ -3342,15 +3333,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 297 km ESE of Attu Station, Alaska",
-      "subtitle": "297 km ESE of Attu Station, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 02:17 UTC; Depth Km: 12.04",
-      "lat": 51.8837,
-      "lon": 177.2655,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6pj",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
       "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
       "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
@@ -3600,15 +3582,6 @@
       "lat": 56.989,
       "lon": -154.465,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypmrla",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 235 km W of Adak, Alaska",
-      "subtitle": "235 km W of Adak, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-13 02:50 UTC; Depth Km: 8.7",
-      "lat": 51.511,
-      "lon": -179.993,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yphgcv",
       "color": "#22c55e"
     },
     {
@@ -3987,15 +3960,6 @@
       "lat": 59.488,
       "lon": -152.006,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypivxk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 236 km W of Adak, Alaska",
-      "subtitle": "236 km W of Adak, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-13 02:51 UTC; Depth Km: 10.1",
-      "lat": 51.509,
-      "lon": 179.995,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yphhkl",
       "color": "#22c55e"
     },
     {
