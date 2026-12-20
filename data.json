@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T13:01:02.567472+00:00",
+  "generated_at": "2026-12-20T14:01:03.342177+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -162,6 +162,15 @@
       "lat": 59.3804,
       "lon": 163.9549,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.2 - 185 km NE of Neiafu, Tonga",
+      "subtitle": "185 km NE of Neiafu, Tonga",
+      "body": "Mag: 5.2; Time Utc: 2026-12-20 13:09 UTC; Depth Km: 10",
+      "lat": -17.6194,
+      "lon": -172.5998,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
       "color": "#dc2626"
     },
     {
@@ -678,15 +687,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.7 - 43 km NNW of Malfa, Italy",
-      "subtitle": "43 km NNW of Malfa, Italy",
-      "body": "Mag: 4.7; Time Utc: 2026-12-13 13:27 UTC; Depth Km: 299.12",
-      "lat": 38.9154,
-      "lon": 14.5833,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.6 - 264 km W of Tual, Indonesia",
       "subtitle": "264 km W of Tual, Indonesia",
       "body": "Mag: 4.6; Time Utc: 2026-12-20 04:49 UTC; Depth Km: 73.31",
@@ -1026,15 +1026,6 @@
       "lat": 28.3407,
       "lon": 128.0916,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.5 - 253 km NNE of Lospalos, Timor Leste",
-      "subtitle": "253 km NNE of Lospalos, Timor Leste",
-      "body": "Mag: 4.5; Time Utc: 2026-12-13 13:06 UTC; Depth Km: 304.53",
-      "lat": -6.5506,
-      "lon": 128.169,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h",
       "color": "#f97316"
     },
     {
@@ -1740,15 +1731,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-13 13:47 UTC; Depth Km: 1.5",
-      "lat": 51.466,
-      "lon": 177.337,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdebj",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.3 - 92 km NNE of Su\u00e1rez, Puerto Rico",
       "subtitle": "92 km NNE of Su\u00e1rez, Puerto Rico",
       "body": "Mag: 3.32; Time Utc: 2026-12-20 10:18 UTC; Depth Km: 70.74",
@@ -1881,15 +1863,6 @@
       "lat": 51.86,
       "lon": 177.391,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtvyb",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.3 - 266 km ESE of Attu Station, Alaska",
-      "subtitle": "266 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-13 13:28 UTC; Depth Km: 10",
-      "lat": 51.8494,
-      "lon": 176.747,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61q",
       "color": "#eab308"
     },
     {
@@ -2430,15 +2403,6 @@
       "lat": 51.899,
       "lon": 177.322,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqebxd",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 69 km ENE of Chignik, Alaska",
-      "subtitle": "69 km ENE of Chignik, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-13 13:01 UTC; Depth Km: 63.7",
-      "lat": 56.432,
-      "lon": -157.307,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqbqdg",
       "color": "#eab308"
     },
     {
@@ -3099,15 +3063,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 95 km S of King Cove, Alaska",
-      "subtitle": "95 km S of King Cove, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 13:59 UTC; Depth Km: 3.9",
-      "lat": 54.202,
-      "lon": -162.294,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqdocz",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
       "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
       "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
@@ -3429,6 +3384,15 @@
       "lat": 39.0178337097168,
       "lon": -123.479164123535,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477796",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 3 km WNW of Willow, Alaska",
+      "subtitle": "3 km WNW of Willow, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-20 13:38 UTC; Depth Km: 5",
+      "lat": 61.76,
+      "lon": -150.089,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdazyx",
       "color": "#22c55e"
     },
     {
