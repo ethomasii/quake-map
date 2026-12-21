@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T04:00:54.744597+00:00",
+  "generated_at": "2026-12-21T05:01:01.176306+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -219,15 +219,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.1 - 108 km WNW of Gizo, Solomon Islands",
-      "subtitle": "108 km WNW of Gizo, Solomon Islands",
-      "body": "Mag: 5.1; Time Utc: 2026-12-14 04:55 UTC; Depth Km: 95.48",
-      "lat": -7.5759,
-      "lon": 156.0153,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 5.0 - central Mid-Atlantic Ridge",
       "subtitle": "central Mid-Atlantic Ridge",
       "body": "Mag: 5; Time Utc: 2026-12-18 23:00 UTC; Depth Km: 10",
@@ -408,11 +399,11 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - 149 km NW of Puerto Villamil, Ecuador",
-      "subtitle": "149 km NW of Puerto Villamil, Ecuador",
+      "title": "M 4.8 - 150 km NW of Puerto Villamil, Ecuador",
+      "subtitle": "150 km NW of Puerto Villamil, Ecuador",
       "body": "Mag: 4.8; Time Utc: 2026-12-21 00:06 UTC; Depth Km: 10",
-      "lat": -0.1152,
-      "lon": -92.0143,
+      "lat": -0.0743,
+      "lon": -92.0008,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
       "color": "#f97316"
     },
@@ -1209,6 +1200,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.2 - 8 km NE of Lluta, Peru",
+      "subtitle": "8 km NE of Lluta, Peru",
+      "body": "Mag: 4.2; Time Utc: 2026-12-21 04:08 UTC; Depth Km: 119.9",
+      "lat": -15.9571,
+      "lon": -71.9557,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.2 - 18 km WNW of Kalkan, Turkey",
       "subtitle": "18 km WNW of Kalkan, Turkey",
       "body": "Mag: 4.2; Time Utc: 2026-12-19 20:43 UTC; Depth Km: 42.7",
@@ -1305,15 +1305,6 @@
       "lat": 50.999,
       "lon": -178.105,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytfenu",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 2 km WNW of San Cosmo Albanese, Italy",
-      "subtitle": "2 km WNW of San Cosmo Albanese, Italy",
-      "body": "Mag: 4.1; Time Utc: 2026-12-14 04:35 UTC; Depth Km: 21.97",
-      "lat": 39.5949,
-      "lon": 16.3928,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u631",
       "color": "#f97316"
     },
     {
@@ -1467,15 +1458,6 @@
       "lat": 57.933,
       "lon": -156.174,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrohei",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
-      "subtitle": "128 km N of Isabela, Puerto Rico",
-      "body": "Mag: 3.61; Time Utc: 2026-12-14 04:51 UTC; Depth Km: 32",
-      "lat": 19.663,
-      "lon": -67.0403,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000",
       "color": "#eab308"
     },
     {
@@ -2289,15 +2271,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 99 km S of King Cove, Alaska",
-      "subtitle": "99 km S of King Cove, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-14 04:55 UTC; Depth Km: 14.6",
-      "lat": 54.165,
-      "lon": -162.228,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrhlid",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 12 km WNW of Kalaoa, Hawaii",
       "subtitle": "12 km WNW of Kalaoa, Hawaii",
       "body": "Mag: 2.96; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 11.15",
@@ -2469,15 +2442,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 94 km SSE of Sand Point, Alaska",
-      "subtitle": "94 km SSE of Sand Point, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-14 04:14 UTC; Depth Km: 9.4",
-      "lat": 54.557,
-      "lon": -159.911,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrgbpg",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 77 km N of San Juan, Puerto Rico",
       "subtitle": "77 km N of San Juan, Puerto Rico",
       "body": "Mag: 2.89; Time Utc: 2026-12-18 16:14 UTC; Depth Km: 23.05",
@@ -2628,24 +2592,6 @@
       "lat": 51.512,
       "lon": -179.992,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdfbt",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 234 km WSW of Adak, Alaska",
-      "subtitle": "234 km WSW of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-14 04:55 UTC; Depth Km: 8.3",
-      "lat": 51.498,
-      "lon": -179.972,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrhliy",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 62 km SSW of Nikolski, Alaska",
-      "subtitle": "62 km SSW of Nikolski, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-14 04:02 UTC; Depth Km: 23.2",
-      "lat": 52.443,
-      "lon": -169.304,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrfrds",
       "color": "#22c55e"
     },
     {
@@ -2880,15 +2826,6 @@
       "lat": 51.469,
       "lon": 179.991,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrjzqc",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 99 km SSE of Sand Point, Alaska",
-      "subtitle": "99 km SSE of Sand Point, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-14 04:11 UTC; Depth Km: 19.3",
-      "lat": 54.512,
-      "lon": -159.916,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrfzhx",
       "color": "#22c55e"
     },
     {
