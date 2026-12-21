@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T02:00:58.401155+00:00",
+  "generated_at": "2026-12-21T03:00:55.861392+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -201,15 +201,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.2 - 77 km ENE of Hihifo, Tonga",
-      "subtitle": "77 km ENE of Hihifo, Tonga",
-      "body": "Mag: 5.2; Time Utc: 2026-12-14 02:09 UTC; Depth Km: 10",
-      "lat": -15.6923,
-      "lon": -173.1255,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 5.1 - 100 km W of El Aguilar, Argentina",
       "subtitle": "100 km W of El Aguilar, Argentina",
       "body": "Mag: 5.1; Time Utc: 2026-12-18 22:38 UTC; Depth Km: 202.82",
@@ -280,6 +271,15 @@
       "lon": -29.559,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 132 km NW of Neiafu, Tonga",
+      "subtitle": "132 km NW of Neiafu, Tonga",
+      "body": "Mag: 4.9; Time Utc: 2026-12-21 01:48 UTC; Depth Km: 205.11",
+      "lat": -17.842,
+      "lon": -174.9116,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 146 km WSW of Ternate, Indonesia",
@@ -993,6 +993,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.4 - 16 km SE of Aktash, Russia",
+      "subtitle": "16 km SE of Aktash, Russia",
+      "body": "Mag: 4.4; Time Utc: 2026-12-21 01:19 UTC; Depth Km: 10",
+      "lat": 50.2156,
+      "lon": 87.9249,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7in",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.4 - Banda Sea",
       "subtitle": "Banda Sea",
       "body": "Mag: 4.4; Time Utc: 2026-12-20 22:33 UTC; Depth Km: 198.64",
@@ -1578,15 +1587,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 112 km SE of Atka, Alaska",
-      "subtitle": "112 km SE of Atka, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-21 01:22 UTC; Depth Km: 20",
-      "lat": 51.543,
-      "lon": -172.95,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdynfw",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 26 km S of Denali National Park, Alaska",
       "subtitle": "26 km S of Denali National Park, Alaska",
       "body": "Mag: 3.4; Time Utc: 2026-12-20 21:04 UTC; Depth Km: 5",
@@ -1854,6 +1854,15 @@
       "lat": 19.0865,
       "lon": -67.3178333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541638",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.2 - 105 km SE of Atka, Alaska",
+      "subtitle": "105 km SE of Atka, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-21 01:22 UTC; Depth Km: 35",
+      "lat": 51.5724,
+      "lon": -173.0413,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ip",
       "color": "#eab308"
     },
     {
@@ -2145,15 +2154,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 100 km SSE of Sand Point, Alaska",
-      "subtitle": "100 km SSE of Sand Point, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-14 02:17 UTC; Depth Km: 35",
-      "lat": 54.4571,
-      "lon": -160.1418,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66r",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "subtitle": "71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "body": "Mag: 3.09; Time Utc: 2026-12-16 21:33 UTC; Depth Km: 19.99",
@@ -2187,6 +2187,15 @@
       "lat": 19.12,
       "lon": -66.1673333333333,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541838",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 57 km S of Whites City, New Mexico",
+      "subtitle": "57 km S of Whites City, New Mexico",
+      "body": "Mag: 3; Time Utc: 2026-12-19 20:08 UTC; Depth Km: 6.87",
+      "lat": 31.663,
+      "lon": -104.449,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yxrret",
       "color": "#eab308"
     },
     {
@@ -2307,15 +2316,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 15 km NW of Pinnacles, CA",
-      "subtitle": "15 km NW of Pinnacles, CA",
-      "body": "Mag: 2.99; Time Utc: 2026-12-14 02:07 UTC; Depth Km: 6.77",
-      "lat": 36.6254997253418,
-      "lon": -121.266502380371,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477976",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 3.0 - 12 km WNW of Kalaoa, Hawaii",
       "subtitle": "12 km WNW of Kalaoa, Hawaii",
       "body": "Mag: 2.96; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 11.15",
@@ -2358,15 +2358,6 @@
       "lat": 61.365,
       "lon": -147.019,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zctpln",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 58 km S of Whites City, New Mexico",
-      "subtitle": "58 km S of Whites City, New Mexico",
-      "body": "Mag: 2.9; Time Utc: 2026-12-19 20:08 UTC; Depth Km: 6.51",
-      "lat": 31.654,
-      "lon": -104.451,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yxrret",
       "color": "#22c55e"
     },
     {
@@ -2520,15 +2511,6 @@
       "lat": 33.60067,
       "lon": -118.36,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 15 km NW of Pinnacles, CA",
-      "subtitle": "15 km NW of Pinnacles, CA",
-      "body": "Mag: 2.86; Time Utc: 2026-12-14 02:21 UTC; Depth Km: 7.17",
-      "lat": 36.6254997253418,
-      "lon": -121.262496948242,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986",
       "color": "#22c55e"
     },
     {
@@ -3072,6 +3054,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 58 km S of Whites City, New Mexico",
+      "subtitle": "58 km S of Whites City, New Mexico",
+      "body": "Mag: 2.6; Time Utc: 2026-12-17 07:33 UTC; Depth Km: 7.59",
+      "lat": 31.645,
+      "lon": -104.386,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ytbeyv",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 11 km WSW of Halibut Cove, Alaska",
       "subtitle": "11 km WSW of Halibut Cove, Alaska",
       "body": "Mag: 2.6; Time Utc: 2026-12-17 04:20 UTC; Depth Km: 42",
@@ -3177,15 +3168,6 @@
       "lat": 54.2113,
       "lon": -162.2656,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67n",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 237 km WSW of Adak, Alaska",
-      "subtitle": "237 km WSW of Adak, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-14 02:31 UTC; Depth Km: 10",
-      "lat": 51.496,
-      "lon": 179.9814,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67h",
       "color": "#22c55e"
     },
     {
@@ -3366,15 +3348,6 @@
       "lat": 59.807,
       "lon": -152.676,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxhzxs",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 59 km S of Whites City, New Mexico",
-      "subtitle": "59 km S of Whites City, New Mexico",
-      "body": "Mag: 2.5; Time Utc: 2026-12-17 07:33 UTC; Depth Km: 6.1",
-      "lat": 31.642,
-      "lon": -104.382,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ytbeyv",
       "color": "#22c55e"
     },
     {
