@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T11:01:00.351055+00:00",
+  "generated_at": "2026-12-21T12:01:02.914282+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -714,15 +714,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 31 km NNW of Bima, Indonesia",
-      "subtitle": "31 km NNW of Bima, Indonesia",
-      "body": "Mag: 4.6; Time Utc: 2026-12-14 11:06 UTC; Depth Km: 10",
-      "lat": -8.2103,
-      "lon": 118.5908,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
       "subtitle": "85 km SSW of Finschhafen, Papua New Guinea",
       "body": "Mag: 4.5; Time Utc: 2026-12-21 04:11 UTC; Depth Km: 46.89",
@@ -1373,9 +1364,9 @@
     {
       "title": "M 3.8 - 7 km SSE of Parkfield, CA",
       "subtitle": "7 km SSE of Parkfield, CA",
-      "body": "Mag: 3.82; Time Utc: 2026-12-19 16:23 UTC; Depth Km: 6.26",
-      "lat": 35.8408317565918,
-      "lon": -120.391502380371,
+      "body": "Mag: 3.82; Time Utc: 2026-12-19 16:23 UTC; Depth Km: 6.64",
+      "lat": 35.8436666666667,
+      "lon": -120.387666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
       "color": "#eab308"
     },
@@ -1602,15 +1593,6 @@
       "lat": 51.744,
       "lon": 177.255,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysvrzh",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 159 km SE of Atka, Alaska",
-      "subtitle": "159 km SE of Atka, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-14 11:35 UTC; Depth Km: 20",
-      "lat": 51.096,
-      "lon": -172.728,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yruuue",
       "color": "#eab308"
     },
     {
@@ -2811,15 +2793,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 77 km S of Nikolski, Alaska",
-      "subtitle": "77 km S of Nikolski, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-14 11:27 UTC; Depth Km: 19.3",
-      "lat": 52.242,
-      "lon": -168.91,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrunos",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
       "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
       "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
@@ -3384,24 +3357,6 @@
       "lat": 61.07,
       "lon": -149.765,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysuleb",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 97 km SE of False Pass, Alaska",
-      "subtitle": "97 km SE of False Pass, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-14 11:56 UTC; Depth Km: 8",
-      "lat": 54.169,
-      "lon": -162.476,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrvmai",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 94 km SE of False Pass, Alaska",
-      "subtitle": "94 km SE of False Pass, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-14 11:30 UTC; Depth Km: 11.8",
-      "lat": 54.183,
-      "lon": -162.51,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrupqv",
       "color": "#22c55e"
     },
     {
