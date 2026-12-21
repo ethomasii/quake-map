@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T09:00:57.229986+00:00",
+  "generated_at": "2026-12-21T10:00:53.745176+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -504,15 +504,6 @@
       "lat": -28.6303,
       "lon": 74.1408,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - Carlsberg Ridge",
-      "subtitle": "Carlsberg Ridge",
-      "body": "Mag: 4.8; Time Utc: 2026-12-14 09:00 UTC; Depth Km: 10",
-      "lat": 0.3862,
-      "lon": 67.2315,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
       "color": "#f97316"
     },
     {
@@ -3420,15 +3411,6 @@
       "lat": 56.082,
       "lon": -160.879,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrsvbb",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 72 km E of Nikolski, Alaska",
-      "subtitle": "72 km E of Nikolski, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-14 09:54 UTC; Depth Km: 46.7",
-      "lat": 52.824,
-      "lon": -167.804,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrrlcj",
       "color": "#22c55e"
     },
     {
