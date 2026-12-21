@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T01:00:56.349086+00:00",
+  "generated_at": "2026-12-21T02:00:58.401155+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1209,15 +1209,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.3 - 50 km ENE of Maumere, Indonesia",
-      "subtitle": "50 km ENE of Maumere, Indonesia",
-      "body": "Mag: 4.3; Time Utc: 2026-12-14 01:04 UTC; Depth Km: 180.08",
-      "lat": -8.4027,
-      "lon": 122.619,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62h",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.2 - 18 km WNW of Kalkan, Turkey",
       "subtitle": "18 km WNW of Kalkan, Turkey",
       "body": "Mag: 4.2; Time Utc: 2026-12-19 20:43 UTC; Depth Km: 42.7",
@@ -1380,11 +1371,11 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.9 - 137 km SE of Perryville, Alaska",
-      "subtitle": "137 km SE of Perryville, Alaska",
-      "body": "Mag: 3.9; Time Utc: 2026-12-21 00:46 UTC; Depth Km: 59.4",
-      "lat": 55.052,
-      "lon": -157.59,
+      "title": "M 3.9 - 131 km SE of Perryville, Alaska",
+      "subtitle": "131 km SE of Perryville, Alaska",
+      "body": "Mag: 3.9; Time Utc: 2026-12-21 00:45 UTC; Depth Km: 5",
+      "lat": 55.074,
+      "lon": -157.676,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxgsz",
       "color": "#eab308"
     },
@@ -1434,11 +1425,20 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.7 - 66 km N of Petersville, Alaska",
-      "subtitle": "66 km N of Petersville, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-20 20:41 UTC; Depth Km: 123.5",
-      "lat": 63.091,
-      "lon": -150.743,
+      "title": "M 3.7 - 7 km S of Guaymate, Dominican Republic",
+      "subtitle": "7 km S of Guaymate, Dominican Republic",
+      "body": "Mag: 3.72; Time Utc: 2026-12-20 18:45 UTC; Depth Km: 110",
+      "lat": 18.5186,
+      "lon": -68.976,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026354000",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.7 - 67 km N of Petersville, Alaska",
+      "subtitle": "67 km N of Petersville, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-20 20:41 UTC; Depth Km: 119.8",
+      "lat": 63.102,
+      "lon": -150.75,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdpctg",
       "color": "#eab308"
     },
@@ -1533,15 +1533,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 26 km SSE of Denali National Park, Alaska",
-      "subtitle": "26 km SSE of Denali National Park, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-20 21:04 UTC; Depth Km: 5",
-      "lat": 63.31,
-      "lon": -151.614,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdpwzg",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.5 - 70 km SSW of Kaktovik, Alaska",
       "subtitle": "70 km SSW of Kaktovik, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-20 09:36 UTC; Depth Km: 5",
@@ -1569,15 +1560,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-15 00:59 UTC; Depth Km: 4.3",
-      "lat": 51.416,
-      "lon": 176.957,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysvpkz",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.5 - 258 km SE of Attu Station, Alaska",
       "subtitle": "258 km SE of Attu Station, Alaska",
       "body": "Mag: 3.5; Time Utc: 2026-12-14 20:18 UTC; Depth Km: 5",
@@ -1596,12 +1578,21 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.4 - 1 km WNW of Guaymate, Dominican Republic",
-      "subtitle": "1 km WNW of Guaymate, Dominican Republic",
-      "body": "Mag: 3.4; Time Utc: 2026-12-20 18:45 UTC; Depth Km: 136.62",
-      "lat": 18.5908,
-      "lon": -68.9894,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7gw",
+      "title": "M 3.4 - 112 km SE of Atka, Alaska",
+      "subtitle": "112 km SE of Atka, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-21 01:22 UTC; Depth Km: 20",
+      "lat": 51.543,
+      "lon": -172.95,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdynfw",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.4 - 26 km S of Denali National Park, Alaska",
+      "subtitle": "26 km S of Denali National Park, Alaska",
+      "body": "Mag: 3.4; Time Utc: 2026-12-20 21:04 UTC; Depth Km: 5",
+      "lat": 63.305,
+      "lon": -151.623,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdpwzg",
       "color": "#eab308"
     },
     {
@@ -1692,24 +1683,6 @@
       "lat": 51.096,
       "lon": -172.728,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yruuue",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-14 01:09 UTC; Depth Km: 10",
-      "lat": 51.7076,
-      "lon": 177.3031,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66m",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 70 km NE of Cruz Bay, U.S. Virgin Islands",
-      "subtitle": "70 km NE of Cruz Bay, U.S. Virgin Islands",
-      "body": "Mag: 3.4; Time Utc: 2026-12-14 01:03 UTC; Depth Km: 16.61",
-      "lat": 18.8423333333333,
-      "lon": -64.39,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541528",
       "color": "#eab308"
     },
     {
@@ -1827,6 +1800,15 @@
       "lat": 51.54,
       "lon": 177.076,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytmnok",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 3.3; Time Utc: 2026-12-15 00:59 UTC; Depth Km: 6.44",
+      "lat": 51.4273,
+      "lon": 176.9294,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ur",
       "color": "#eab308"
     },
     {
@@ -2118,15 +2100,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 293 km ESE of Attu Station, Alaska",
-      "subtitle": "293 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-15 00:27 UTC; Depth Km: 3.8",
-      "lat": 51.839,
-      "lon": 177.166,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysunns",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 152 km W of Ferndale, California",
       "subtitle": "152 km W of Ferndale, California",
       "body": "Mag: 3.1; Time Utc: 2026-12-14 23:27 UTC; Depth Km: 10",
@@ -2289,15 +2262,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 284 km ESE of Attu Station, Alaska",
-      "subtitle": "284 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-15 00:40 UTC; Depth Km: 7",
-      "lat": 52.065,
-      "lon": 177.172,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysuyww",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 297 km ESE of Attu Station, Alaska",
       "subtitle": "297 km ESE of Attu Station, Alaska",
       "body": "Mag: 3; Time Utc: 2026-12-15 00:20 UTC; Depth Km: 4.2",
@@ -2370,12 +2334,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 8 km WSW of Manhattan Beach, CA",
-      "subtitle": "8 km WSW of Manhattan Beach, CA",
-      "body": "Mag: 2.93; Time Utc: 2026-12-14 01:00 UTC; Depth Km: 11.32",
-      "lat": 33.85417,
-      "lon": -118.4865,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589800",
+      "title": "M 2.9 - 106 km SE of Perryville, Alaska",
+      "subtitle": "106 km SE of Perryville, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-21 00:58 UTC; Depth Km: 5",
+      "lat": 55.238,
+      "lon": -157.944,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxqvb",
       "color": "#22c55e"
     },
     {
@@ -2493,6 +2457,15 @@
       "lat": 51.794,
       "lon": 177.385,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ythyst",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.9 - 286 km ESE of Attu Station, Alaska",
+      "subtitle": "286 km ESE of Attu Station, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-15 00:40 UTC; Depth Km: 9.91",
+      "lat": 52.052,
+      "lon": 177.1947,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76e",
       "color": "#22c55e"
     },
     {
@@ -2655,6 +2628,15 @@
       "lat": 53.093,
       "lon": -166.8,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytrpef",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 286 km ESE of Attu Station, Alaska",
+      "subtitle": "286 km ESE of Attu Station, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-15 00:27 UTC; Depth Km: 9.82",
+      "lat": 51.8925,
+      "lon": 177.0942,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76b",
       "color": "#22c55e"
     },
     {
@@ -2973,6 +2955,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.6 - 3 km N of Quebradillas, Puerto Rico",
+      "subtitle": "3 km N of Quebradillas, Puerto Rico",
+      "body": "Mag: 2.6; Time Utc: 2026-12-21 00:56 UTC; Depth Km: 16.2",
+      "lat": 18.5071666666667,
+      "lon": -66.9428333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541993",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.6 - 7 km E of Hilo, Hawaii",
       "subtitle": "7 km E of Hilo, Hawaii",
       "body": "Mag: 2.6; Time Utc: 2026-12-20 17:52 UTC; Depth Km: 46.59",
@@ -3213,15 +3204,6 @@
       "lat": 19.16233253479,
       "lon": -155.460662841797,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75086972",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 1 km NNW of Redwood Valley, CA",
-      "subtitle": "1 km NNW of Redwood Valley, CA",
-      "body": "Mag: 2.58; Time Utc: 2026-12-14 01:10 UTC; Depth Km: 5.46",
-      "lat": 39.2701683044434,
-      "lon": -123.207168579102,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477956",
       "color": "#22c55e"
     },
     {
@@ -3528,15 +3510,6 @@
       "lat": 52.824,
       "lon": -167.804,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrrlcj",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 69 km ESE of Akutan, Alaska",
-      "subtitle": "69 km ESE of Akutan, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-14 01:24 UTC; Depth Km: 43.9",
-      "lat": 53.798,
-      "lon": -164.882,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrajzv",
       "color": "#22c55e"
     },
     {
