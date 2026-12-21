@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T15:00:59.825449+00:00",
+  "generated_at": "2026-12-21T16:00:55.154937+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -714,6 +714,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 20 km SE of \u014cfunato, Japan",
+      "subtitle": "20 km SE of \u014cfunato, Japan",
+      "body": "Mag: 4.5; Time Utc: 2026-12-21 13:15 UTC; Depth Km: 56.68",
+      "lat": 38.9596,
+      "lon": 141.9074,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
       "subtitle": "85 km SSW of Finschhafen, Papua New Guinea",
       "body": "Mag: 4.5; Time Utc: 2026-12-21 04:11 UTC; Depth Km: 46.89",
@@ -1164,6 +1173,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.2 - 56 km WNW of Lebu, Chile",
+      "subtitle": "56 km WNW of Lebu, Chile",
+      "body": "Mag: 4.2; Time Utc: 2026-12-21 13:35 UTC; Depth Km: 10",
+      "lat": -37.349,
+      "lon": -74.202,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lu",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.2 - 8 km NE of Lluta, Peru",
       "subtitle": "8 km NE of Lluta, Peru",
       "body": "Mag: 4.2; Time Utc: 2026-12-21 04:08 UTC; Depth Km: 119.9",
@@ -1224,6 +1242,15 @@
       "lat": -19.1166,
       "lon": -176.9054,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ra",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.1 - 53 km WNW of Lebu, Chile",
+      "subtitle": "53 km WNW of Lebu, Chile",
+      "body": "Mag: 4.1; Time Utc: 2026-12-21 13:45 UTC; Depth Km: 10",
+      "lat": -37.4066,
+      "lon": -74.1972,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lw",
       "color": "#f97316"
     },
     {
@@ -2547,15 +2574,6 @@
       "lat": 51.518,
       "lon": -179.95,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yshcnr",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 235 km W of Adak, Alaska",
-      "subtitle": "235 km W of Adak, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-14 15:47 UTC; Depth Km: 4.9",
-      "lat": 51.512,
-      "lon": -179.992,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdfbt",
       "color": "#22c55e"
     },
     {
