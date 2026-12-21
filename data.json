@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-20T23:00:58.591636+00:00",
+  "generated_at": "2026-12-21T00:01:01.427295+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1080,6 +1080,15 @@
       "lat": -7.7127,
       "lon": 128.9909,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gp",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 94 km E of Ollag\u00fce, Chile",
+      "subtitle": "94 km E of Ollag\u00fce, Chile",
+      "body": "Mag: 4.3; Time Utc: 2026-12-20 20:42 UTC; Depth Km: 188.01",
+      "lat": -21.2464,
+      "lon": -67.3412,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7h9",
       "color": "#f97316"
     },
     {
@@ -2928,15 +2937,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 136 km W of Gold Beach, Oregon",
-      "subtitle": "136 km W of Gold Beach, Oregon",
-      "body": "Mag: 2.7; Time Utc: 2026-12-13 23:36 UTC; Depth Km: 10",
-      "lat": 42.246,
-      "lon": -126.06,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u628",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
       "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
       "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
@@ -3186,15 +3186,6 @@
       "lat": 51.496,
       "lon": 179.9814,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67h",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 14 km WSW of Cohoe, Alaska",
-      "subtitle": "14 km WSW of Cohoe, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-13 23:51 UTC; Depth Km: 67",
-      "lat": 60.333,
-      "lon": -151.556,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqxhof",
       "color": "#22c55e"
     },
     {
