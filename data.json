@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T07:01:04.861957+00:00",
+  "generated_at": "2026-12-21T08:00:51.925035+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -966,15 +966,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.5 - 98 km NW of Amagi, Japan",
-      "subtitle": "98 km NW of Amagi, Japan",
-      "body": "Mag: 4.5; Time Utc: 2026-12-14 07:01 UTC; Depth Km: 142.7",
-      "lat": 28.3407,
-      "lon": 128.0916,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.4 - 16 km SE of Aktash, Russia",
       "subtitle": "16 km SE of Aktash, Russia",
       "body": "Mag: 4.4; Time Utc: 2026-12-21 01:19 UTC; Depth Km: 10",
@@ -1416,6 +1407,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.7 - 8 km SSE of Houston, Alaska",
+      "subtitle": "8 km SSE of Houston, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-21 07:34 UTC; Depth Km: 54.1",
+      "lat": 61.554,
+      "lon": -149.771,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zekxnz",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 67 km N of Petersville, Alaska",
       "subtitle": "67 km N of Petersville, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-20 20:41 UTC; Depth Km: 119.8",
@@ -1575,15 +1575,6 @@
       "lat": 55.869,
       "lon": -153.166,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzcykl",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.4 - 283 km ESE of Attu Station, Alaska",
-      "subtitle": "283 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.4; Time Utc: 2026-12-18 06:24 UTC; Depth Km: 5.2",
-      "lat": 51.709,
-      "lon": 176.903,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyumwh",
       "color": "#eab308"
     },
     {
@@ -2196,6 +2187,15 @@
       "lat": 32.3149,
       "lon": -104.152,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72i",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 287 km ESE of Attu Station, Alaska",
+      "subtitle": "287 km ESE of Attu Station, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-18 06:24 UTC; Depth Km: 10",
+      "lat": 51.7827,
+      "lon": 177.0285,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u73y",
       "color": "#eab308"
     },
     {
