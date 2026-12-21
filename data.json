@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T03:00:55.861392+00:00",
+  "generated_at": "2026-12-21T04:00:54.744597+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -405,15 +405,6 @@
       "lat": -23.9656,
       "lon": 37.7045,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - South Sandwich Islands region",
-      "subtitle": "South Sandwich Islands region",
-      "body": "Mag: 4.9; Time Utc: 2026-12-14 03:07 UTC; Depth Km: 10",
-      "lat": -60.3389,
-      "lon": -25.0963,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v",
       "color": "#f97316"
     },
     {
@@ -2307,15 +2298,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 86 km SE of Chiniak, Alaska",
-      "subtitle": "86 km SE of Chiniak, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-14 03:00 UTC; Depth Km: 24.1",
-      "lat": 57.169,
-      "lon": -151.102,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 12 km WNW of Kalaoa, Hawaii",
       "subtitle": "12 km WNW of Kalaoa, Hawaii",
       "body": "Mag: 2.96; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 11.15",
@@ -3159,15 +3141,6 @@
       "lat": 53.83,
       "lon": -162.662,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysftso",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 94 km S of King Cove, Alaska",
-      "subtitle": "94 km S of King Cove, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-14 03:43 UTC; Depth Km: 2.07",
-      "lat": 54.2113,
-      "lon": -162.2656,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67n",
       "color": "#22c55e"
     },
     {
