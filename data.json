@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T14:01:06.309166+00:00",
+  "generated_at": "2026-12-21T15:00:59.825449+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -189,15 +189,6 @@
       "lat": -60.2123,
       "lon": -27.3185,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.2 - 103 km SE of Vilyuchinsk, Russia",
-      "subtitle": "103 km SE of Vilyuchinsk, Russia",
-      "body": "Mag: 5.2; Time Utc: 2026-12-14 14:53 UTC; Depth Km: 47.51",
-      "lat": 52.29,
-      "lon": 159.5108,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
       "color": "#dc2626"
     },
     {
@@ -1947,6 +1938,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.1 - 20 km N of Petersville, Alaska",
+      "subtitle": "20 km N of Petersville, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-21 14:17 UTC; Depth Km: 82.7",
+      "lat": 62.676,
+      "lon": -150.772,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeyjbs",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 21 km WNW of Anchor Point, Alaska",
       "subtitle": "21 km WNW of Anchor Point, Alaska",
       "body": "Mag: 3.1; Time Utc: 2026-12-21 13:31 UTC; Depth Km: 89.2",
@@ -2091,15 +2091,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-14 14:28 UTC; Depth Km: 15.2",
-      "lat": 52.075,
-      "lon": 177.52,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysaoru",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "subtitle": "71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "body": "Mag: 3.09; Time Utc: 2026-12-16 21:33 UTC; Depth Km: 19.99",
@@ -2124,6 +2115,15 @@
       "lat": 31.874,
       "lon": -114.98717,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591784",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 1 km N of Magas Arriba, Puerto Rico",
+      "subtitle": "1 km N of Magas Arriba, Puerto Rico",
+      "body": "Mag: 3.03; Time Utc: 2026-12-21 14:00 UTC; Depth Km: 13.88",
+      "lat": 18.0298333333333,
+      "lon": -66.7708333333333,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541998",
       "color": "#eab308"
     },
     {
@@ -2403,15 +2403,6 @@
       "lat": 58.986,
       "lon": -154.131,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdpdl",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 177 km S of False Pass, Alaska",
-      "subtitle": "177 km S of False Pass, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-14 14:51 UTC; Depth Km: 18.1",
-      "lat": 53.267,
-      "lon": -163.156,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysbiiu",
       "color": "#22c55e"
     },
     {
