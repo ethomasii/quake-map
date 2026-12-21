@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T05:01:01.176306+00:00",
+  "generated_at": "2026-12-21T06:01:01.203808+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -756,6 +756,15 @@
       "lat": -30.6321,
       "lon": -67.9471,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
+      "subtitle": "85 km SSW of Finschhafen, Papua New Guinea",
+      "body": "Mag: 4.5; Time Utc: 2026-12-21 04:11 UTC; Depth Km: 46.89",
+      "lat": -7.2934,
+      "lon": 147.6117,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
       "color": "#f97316"
     },
     {
@@ -1857,6 +1866,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 100 km S of Adak, Alaska",
+      "subtitle": "100 km S of Adak, Alaska",
+      "body": "Mag: 3.2; Time Utc: 2026-12-17 12:30 UTC; Depth Km: 12.1",
+      "lat": 50.977,
+      "lon": -176.445,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxkrkr",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 128 km SSE of Perryville, Alaska",
       "subtitle": "128 km SSE of Perryville, Alaska",
       "body": "Mag: 3.2; Time Utc: 2026-12-17 11:39 UTC; Depth Km: 5",
@@ -2658,15 +2676,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 57 km S of Whites City, New Mexico",
-      "subtitle": "57 km S of Whites City, New Mexico",
-      "body": "Mag: 2.7; Time Utc: 2026-12-19 15:19 UTC; Depth Km: 10",
-      "lat": 31.6598,
-      "lon": -104.4024,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7aj",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 129 km NE of Chalkyitsik, Alaska",
       "subtitle": "129 km NE of Chalkyitsik, Alaska",
       "body": "Mag: 2.7; Time Utc: 2026-12-18 15:07 UTC; Depth Km: 10",
@@ -2691,6 +2700,15 @@
       "lat": 67.4847,
       "lon": -141.2621,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y5",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 81 km S of Adak, Alaska",
+      "subtitle": "81 km S of Adak, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-17 13:53 UTC; Depth Km: 13.8",
+      "lat": 51.146,
+      "lon": -176.469,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxnlzh",
       "color": "#22c55e"
     },
     {
@@ -3159,6 +3177,24 @@
       "lat": 17.9585,
       "lon": -66.9286666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541653",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 21 km ENE of Susitna North, Alaska",
+      "subtitle": "21 km ENE of Susitna North, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-21 05:04 UTC; Depth Km: 44.1",
+      "lat": 62.201,
+      "lon": -149.449,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zefxfz",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 94 km ENE of Chignik, Alaska",
+      "subtitle": "94 km ENE of Chignik, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-21 05:01 UTC; Depth Km: 81.9",
+      "lat": 56.559,
+      "lon": -156.953,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zefuoc",
       "color": "#22c55e"
     },
     {
