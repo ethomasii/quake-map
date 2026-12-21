@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T00:01:01.427295+00:00",
+  "generated_at": "2026-12-21T01:00:56.349086+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -414,6 +414,15 @@
       "lat": -60.3389,
       "lon": -25.0963,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.8 - 149 km NW of Puerto Villamil, Ecuador",
+      "subtitle": "149 km NW of Puerto Villamil, Ecuador",
+      "body": "Mag: 4.8; Time Utc: 2026-12-21 00:06 UTC; Depth Km: 10",
+      "lat": -0.1152,
+      "lon": -92.0143,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
       "color": "#f97316"
     },
     {
@@ -1371,6 +1380,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.9 - 137 km SE of Perryville, Alaska",
+      "subtitle": "137 km SE of Perryville, Alaska",
+      "body": "Mag: 3.9; Time Utc: 2026-12-21 00:46 UTC; Depth Km: 59.4",
+      "lat": 55.052,
+      "lon": -157.59,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxgsz",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.9 - 288 km W of Adak, Alaska",
       "subtitle": "288 km W of Adak, Alaska",
       "body": "Mag: 3.9; Time Utc: 2026-12-19 20:05 UTC; Depth Km: 98.03",
@@ -1956,15 +1974,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 294 km ESE of Attu Station, Alaska",
-      "subtitle": "294 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-14 21:02 UTC; Depth Km: 1.7",
-      "lat": 51.454,
-      "lon": 176.854,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysnrmq",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 288 km WSW of Adak, Alaska",
       "subtitle": "288 km WSW of Adak, Alaska",
       "body": "Mag: 3.2; Time Utc: 2026-12-14 20:11 UTC; Depth Km: 20.3",
@@ -2523,15 +2532,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 168 km SSE of Unalaska, Alaska",
-      "subtitle": "168 km SSE of Unalaska, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-14 00:53 UTC; Depth Km: 5",
-      "lat": 52.503,
-      "lon": -165.48,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqzkaw",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 77 km N of San Juan, Puerto Rico",
       "subtitle": "77 km N of San Juan, Puerto Rico",
       "body": "Mag: 2.89; Time Utc: 2026-12-18 16:14 UTC; Depth Km: 23.05",
@@ -2655,6 +2655,15 @@
       "lat": 53.093,
       "lon": -166.8,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytrpef",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - Rat Islands, Aleutian Islands, Alaska",
+      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-14 21:02 UTC; Depth Km: 5.23",
+      "lat": 51.4174,
+      "lon": 176.9607,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nm",
       "color": "#22c55e"
     },
     {
@@ -3528,15 +3537,6 @@
       "lat": 53.798,
       "lon": -164.882,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrajzv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 14 km SSE of Pearsall, Texas",
-      "subtitle": "14 km SSE of Pearsall, Texas",
-      "body": "Mag: 2.5; Time Utc: 2026-12-14 00:00 UTC; Depth Km: 7.35",
-      "lat": 28.769,
-      "lon": -99.038,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ymzafk",
       "color": "#22c55e"
     },
     {
