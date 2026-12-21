@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T16:00:55.154937+00:00",
+  "generated_at": "2026-12-21T17:01:00.760212+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -705,15 +705,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - Mariana Islands region",
-      "subtitle": "Mariana Islands region",
-      "body": "Mag: 4.6; Time Utc: 2026-12-14 16:20 UTC; Depth Km: 62.42",
-      "lat": 19.6776,
-      "lon": 146.1037,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 20 km SE of \u014cfunato, Japan",
       "subtitle": "20 km SE of \u014cfunato, Japan",
       "body": "Mag: 4.5; Time Utc: 2026-12-21 13:15 UTC; Depth Km: 56.68",
@@ -1044,6 +1035,15 @@
       "lat": -7.7127,
       "lon": 128.9909,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gp",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 65 km S of Jurm, Afghanistan",
+      "subtitle": "65 km S of Jurm, Afghanistan",
+      "body": "Mag: 4.3; Time Utc: 2026-12-21 06:35 UTC; Depth Km: 103.51",
+      "lat": 36.2748,
+      "lon": 70.8368,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k0",
       "color": "#f97316"
     },
     {
@@ -1992,6 +1992,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.1 - 92 km S of Sand Point, Alaska",
+      "subtitle": "92 km S of Sand Point, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-17 19:08 UTC; Depth Km: 5.5",
+      "lat": 54.509,
+      "lon": -160.482,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxxylg",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 133 km SSE of Perryville, Alaska",
       "subtitle": "133 km SSE of Perryville, Alaska",
       "body": "Mag: 3.1; Time Utc: 2026-12-17 17:43 UTC; Depth Km: 5",
@@ -2361,6 +2370,15 @@
       "color": "#22c55e"
     },
     {
+      "title": "M 2.9 - 117 km SSE of Sand Point, Alaska",
+      "subtitle": "117 km SSE of Sand Point, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-16 04:20 UTC; Depth Km: 11.5",
+      "lat": 54.318,
+      "lon": -160.041,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuyicw",
+      "color": "#22c55e"
+    },
+    {
       "title": "M 2.9 - 117 km SE of Chignik, Alaska",
       "subtitle": "117 km SE of Chignik, Alaska",
       "body": "Mag: 2.9; Time Utc: 2026-12-16 02:24 UTC; Depth Km: 6.6",
@@ -2421,15 +2439,6 @@
       "lat": 52.052,
       "lon": 177.1947,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76e",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 62 km SE of Kokhanok, Alaska",
-      "subtitle": "62 km SE of Kokhanok, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-14 15:59 UTC; Depth Km: 133.7",
-      "lat": 58.986,
-      "lon": -154.131,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdpdl",
       "color": "#22c55e"
     },
     {
@@ -2772,24 +2781,6 @@
       "lat": 58.438,
       "lon": -155.811,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysrkdg",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 236 km WSW of Adak, Alaska",
-      "subtitle": "236 km WSW of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-14 16:51 UTC; Depth Km: 19.2",
-      "lat": 51.491,
-      "lon": -179.998,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysfigy",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 230 km WSW of Adak, Alaska",
-      "subtitle": "230 km WSW of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-14 16:10 UTC; Depth Km: 15.1",
-      "lat": 51.497,
-      "lon": -179.905,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysdytj",
       "color": "#22c55e"
     },
     {
