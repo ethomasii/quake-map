@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T06:01:01.203808+00:00",
+  "generated_at": "2026-12-21T07:01:04.861957+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -387,15 +387,6 @@
       "lat": 5.6486,
       "lon": 125.4073,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 236 km E of Inhambane, Mozambique",
-      "subtitle": "236 km E of Inhambane, Mozambique",
-      "body": "Mag: 4.9; Time Utc: 2026-12-14 06:41 UTC; Depth Km: 10",
-      "lat": -23.9656,
-      "lon": 37.7045,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
       "color": "#f97316"
     },
     {
@@ -1344,15 +1335,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.0 - 176 km W of Port McNeill, Canada",
-      "subtitle": "176 km W of Port McNeill, Canada",
-      "body": "Mag: 4; Time Utc: 2026-12-14 06:18 UTC; Depth Km: 10",
-      "lat": 50.7403,
-      "lon": -129.5736,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63e",
-      "color": "#f97316"
-    },
-    {
       "title": "M 3.9 - 8 km ESE of Lopez Point, CA",
       "subtitle": "8 km ESE of Lopez Point, CA",
       "body": "Mag: 3.92; Time Utc: 2026-12-18 12:49 UTC; Depth Km: 8.14",
@@ -1697,9 +1679,9 @@
     {
       "title": "M 3.3 - 73 km WSW of Nanwalek, Alaska",
       "subtitle": "73 km WSW of Nanwalek, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-17 17:10 UTC; Depth Km: 73.2",
-      "lat": 59.059,
-      "lon": -153.069,
+      "body": "Mag: 3.3; Time Utc: 2026-12-17 17:10 UTC; Depth Km: 73.4",
+      "lat": 59.065,
+      "lon": -153.083,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxuabd",
       "color": "#eab308"
     },
@@ -2019,6 +2001,24 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.1 - 133 km SSE of Perryville, Alaska",
+      "subtitle": "133 km SSE of Perryville, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-17 17:43 UTC; Depth Km: 5",
+      "lat": 54.791,
+      "lon": -158.403,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxvcto",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.1 - 89 km S of Adak, Alaska",
+      "subtitle": "89 km S of Adak, Alaska",
+      "body": "Mag: 3.1; Time Utc: 2026-12-17 17:02 UTC; Depth Km: 11.6",
+      "lat": 51.072,
+      "lon": -176.502,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxtttw",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.1 - 102 km SSE of Sand Point, Alaska",
       "subtitle": "102 km SSE of Sand Point, Alaska",
       "body": "Mag: 3.1; Time Utc: 2026-12-17 10:15 UTC; Depth Km: 32.4",
@@ -2199,11 +2199,20 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 98 km SSE of Perryville, Alaska",
-      "subtitle": "98 km SSE of Perryville, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-17 14:50 UTC; Depth Km: 5",
-      "lat": 55.167,
-      "lon": -158.296,
+      "title": "M 3.0 - 15 km WSW of Big Lake, Alaska",
+      "subtitle": "15 km WSW of Big Lake, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-17 15:00 UTC; Depth Km: 46.7",
+      "lat": 61.454,
+      "lon": -150.214,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxprtc",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.0 - 95 km SSE of Perryville, Alaska",
+      "subtitle": "95 km SSE of Perryville, Alaska",
+      "body": "Mag: 3; Time Utc: 2026-12-17 14:50 UTC; Depth Km: 7.3",
+      "lat": 55.185,
+      "lon": -158.331,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxpinr",
       "color": "#eab308"
     },
@@ -2343,12 +2352,12 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - 16 km WSW of Big Lake, Alaska",
-      "subtitle": "16 km WSW of Big Lake, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-17 15:00 UTC; Depth Km: 51.4",
-      "lat": 61.453,
-      "lon": -150.219,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxprtc",
+      "title": "M 2.9 - 238 km WSW of Adak, Alaska",
+      "subtitle": "238 km WSW of Adak, Alaska",
+      "body": "Mag: 2.9; Time Utc: 2026-12-17 16:53 UTC; Depth Km: 6.7",
+      "lat": 51.438,
+      "lon": 179.987,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxtlpn",
       "color": "#22c55e"
     },
     {
@@ -2493,15 +2502,6 @@
       "lat": 60.607,
       "lon": -141.503,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzcfuq",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 71 km SSE of Perryville, Alaska",
-      "subtitle": "71 km SSE of Perryville, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-17 17:43 UTC; Depth Km: 11.1",
-      "lat": 55.377,
-      "lon": -158.52,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxvcto",
       "color": "#22c55e"
     },
     {
@@ -2838,15 +2838,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.7 - 237 km WSW of Adak, Alaska",
-      "subtitle": "237 km WSW of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-14 06:11 UTC; Depth Km: 9.2",
-      "lat": 51.469,
-      "lon": 179.991,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrjzqc",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.7 - 23 km ENE of Honaunau-Napoopoo, Hawaii",
       "subtitle": "23 km ENE of Honaunau-Napoopoo, Hawaii",
       "body": "Mag: 2.66; Time Utc: 2026-12-18 04:12 UTC; Depth Km: 25.9",
@@ -2979,6 +2970,15 @@
       "lat": 67.3909,
       "lon": -141.2271,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xt",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.6 - 67 km SSE of Adak, Alaska",
+      "subtitle": "67 km SSE of Adak, Alaska",
+      "body": "Mag: 2.6; Time Utc: 2026-12-17 16:07 UTC; Depth Km: 22.5",
+      "lat": 51.307,
+      "lon": -176.271,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxrybb",
       "color": "#22c55e"
     },
     {
@@ -3177,6 +3177,15 @@
       "lat": 17.9585,
       "lon": -66.9286666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541653",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 58 km NW of Eureka Roadhouse, Alaska",
+      "subtitle": "58 km NW of Eureka Roadhouse, Alaska",
+      "body": "Mag: 2.5; Time Utc: 2026-12-21 06:15 UTC; Depth Km: 1",
+      "lat": 62.338,
+      "lon": -147.885,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeigur",
       "color": "#22c55e"
     },
     {
