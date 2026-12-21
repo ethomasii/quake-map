@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T08:00:51.925035+00:00",
+  "generated_at": "2026-12-21T09:00:57.229986+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -216,6 +216,15 @@
       "lat": -7.8869,
       "lon": 120.3596,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1",
+      "color": "#dc2626"
+    },
+    {
+      "title": "M 5.0 - 8 km NE of La Cocha, Argentina",
+      "subtitle": "8 km NE of La Cocha, Argentina",
+      "body": "Mag: 5; Time Utc: 2026-12-21 07:23 UTC; Depth Km: 10",
+      "lat": -27.7143,
+      "lon": -65.5325,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
       "color": "#dc2626"
     },
     {
@@ -507,15 +516,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - 211 km SSE of Tateyama, Japan",
-      "subtitle": "211 km SSE of Tateyama, Japan",
-      "body": "Mag: 4.8; Time Utc: 2026-12-14 08:56 UTC; Depth Km: 52.91",
-      "lat": 33.2576,
-      "lon": 140.8369,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.7 - 60 km E of Madang, Papua New Guinea",
       "subtitle": "60 km E of Madang, Papua New Guinea",
       "body": "Mag: 4.7; Time Utc: 2026-12-20 10:40 UTC; Depth Km: 143.92",
@@ -738,15 +738,6 @@
       "lat": -8.2103,
       "lon": 118.5908,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.6 - 45 km W of San Agust\u00edn de Valle F\u00e9rtil, Argentina",
-      "subtitle": "45 km W of San Agust\u00edn de Valle F\u00e9rtil, Argentina",
-      "body": "Mag: 4.6; Time Utc: 2026-12-14 08:49 UTC; Depth Km: 10",
-      "lat": -30.6321,
-      "lon": -67.9471,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
       "color": "#f97316"
     },
     {
@@ -1440,15 +1431,6 @@
       "lat": 18.0128,
       "lon": -66.7703,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026353000",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.7 - 77 km ESE of Egegik, Alaska",
-      "subtitle": "77 km ESE of Egegik, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-14 08:20 UTC; Depth Km: 134.1",
-      "lat": 57.933,
-      "lon": -156.174,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrohei",
       "color": "#eab308"
     },
     {
@@ -2484,6 +2466,15 @@
       "lat": 33.60067,
       "lon": -118.36,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592224",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.8 - 7 km S of Houston, Alaska",
+      "subtitle": "7 km S of Houston, Alaska",
+      "body": "Mag: 2.8; Time Utc: 2026-12-21 08:16 UTC; Depth Km: 58.4",
+      "lat": 61.562,
+      "lon": -149.807,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zemhzn",
       "color": "#22c55e"
     },
     {
