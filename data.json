@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-21T10:00:53.745176+00:00",
+  "generated_at": "2026-12-21T11:01:00.351055+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -63,15 +63,6 @@
       "lat": 27.4159,
       "lon": 138.92,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.7 - 46 km ENE of Ossora, Russia",
-      "subtitle": "46 km ENE of Ossora, Russia",
-      "body": "Mag: 5.7; Time Utc: 2026-12-14 10:08 UTC; Depth Km: 10",
-      "lat": 59.4069,
-      "lon": 163.8266,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
       "color": "#dc2626"
     },
     {
@@ -1053,6 +1044,15 @@
       "lat": -7.7127,
       "lon": 128.9909,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gp",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 162 km SE of Attu Station, Alaska",
+      "subtitle": "162 km SE of Attu Station, Alaska",
+      "body": "Mag: 4.3; Time Utc: 2026-12-21 05:03 UTC; Depth Km: 35",
+      "lat": 51.7655,
+      "lon": 174.7845,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7jd",
       "color": "#f97316"
     },
     {
@@ -3402,15 +3402,6 @@
       "lat": 54.183,
       "lon": -162.51,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrupqv",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 22 km ENE of Nelson Lagoon, Alaska",
-      "subtitle": "22 km ENE of Nelson Lagoon, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-14 10:36 UTC; Depth Km: 158.2",
-      "lat": 56.082,
-      "lon": -160.879,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrsvbb",
       "color": "#22c55e"
     },
     {
