@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T04:01:01.060083+00:00",
+  "generated_at": "2026-12-22T05:01:00.548622+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -516,6 +516,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.7 - 56 km ESE of Neiafu, Tonga",
+      "subtitle": "56 km ESE of Neiafu, Tonga",
+      "body": "Mag: 4.7; Time Utc: 2026-12-22 03:46 UTC; Depth Km: 10",
+      "lat": -18.7536,
+      "lon": -173.463,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.7 - 60 km E of Madang, Papua New Guinea",
       "subtitle": "60 km E of Madang, Papua New Guinea",
       "body": "Mag: 4.7; Time Utc: 2026-12-20 10:40 UTC; Depth Km: 143.92",
@@ -711,6 +720,15 @@
       "lat": -22.9821,
       "lon": -66.6082,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.5 - 53 km WSW of Carahue, Chile",
+      "subtitle": "53 km WSW of Carahue, Chile",
+      "body": "Mag: 4.5; Time Utc: 2026-12-22 02:20 UTC; Depth Km: 32.09",
+      "lat": -38.8972,
+      "lon": -73.7341,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
       "color": "#f97316"
     },
     {
@@ -1179,15 +1197,6 @@
       "lat": 51.5043,
       "lon": -176.4916,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ay",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.3 - 27 km N of Murghob, Tajikistan",
-      "subtitle": "27 km N of Murghob, Tajikistan",
-      "body": "Mag: 4.3; Time Utc: 2026-12-15 04:55 UTC; Depth Km: 142.53",
-      "lat": 38.4143,
-      "lon": 73.9144,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m",
       "color": "#f97316"
     },
     {
