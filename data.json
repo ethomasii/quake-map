@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T14:01:16.435126+00:00",
+  "generated_at": "2026-12-22T15:01:06.243040+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -180,15 +180,6 @@
       "lat": -35.9789,
       "lon": -100.7414,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
-      "color": "#dc2626"
-    },
-    {
-      "title": "M 5.2 - South Sandwich Islands region",
-      "subtitle": "South Sandwich Islands region",
-      "body": "Mag: 5.2; Time Utc: 2026-12-15 14:11 UTC; Depth Km: 113.69",
-      "lat": -60.2123,
-      "lon": -27.3185,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
       "color": "#dc2626"
     },
     {
@@ -414,15 +405,6 @@
       "lat": 8.7919,
       "lon": 126.5443,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.9 - 271 km SSW of Pagar Alam, Indonesia",
-      "subtitle": "271 km SSW of Pagar Alam, Indonesia",
-      "body": "Mag: 4.9; Time Utc: 2026-12-15 14:05 UTC; Depth Km: 10",
-      "lat": -6.2893,
-      "lon": 102.2964,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
       "color": "#f97316"
     },
     {
@@ -1263,6 +1245,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.1 - 68 km WNW of Happy Valley, Alaska",
+      "subtitle": "68 km WNW of Happy Valley, Alaska",
+      "body": "Mag: 4.1; Time Utc: 2026-12-22 14:26 UTC; Depth Km: 128.8",
+      "lat": 60.108,
+      "lon": -152.927,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgurkd",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.1 - 53 km WNW of Lebu, Chile",
       "subtitle": "53 km WNW of Lebu, Chile",
       "body": "Mag: 4.1; Time Utc: 2026-12-21 13:45 UTC; Depth Km: 10",
@@ -1686,6 +1677,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.3 - 38 km SSE of La Tirana, Chile",
+      "subtitle": "38 km SSE of La Tirana, Chile",
+      "body": "Mag: 3.3; Time Utc: 2026-12-22 04:39 UTC; Depth Km: 52.02",
+      "lat": -20.6438,
+      "lon": -69.4771,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u6",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 122 km SSE of Ugashik, Alaska",
       "subtitle": "122 km SSE of Ugashik, Alaska",
       "body": "Mag: 3.3; Time Utc: 2026-12-21 18:18 UTC; Depth Km: 23",
@@ -1890,15 +1890,6 @@
       "lat": 53.4514,
       "lon": -159.6817,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yz",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 274 km ESE of Attu Station, Alaska",
-      "subtitle": "274 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-15 14:30 UTC; Depth Km: 3.6",
-      "lat": 51.86,
-      "lon": 176.874,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytwqte",
       "color": "#eab308"
     },
     {
