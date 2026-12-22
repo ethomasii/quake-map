@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T07:00:57.713410+00:00",
+  "generated_at": "2026-12-22T08:00:56.692922+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1362,6 +1362,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.9 - 271 km W of Adak, Alaska",
+      "subtitle": "271 km W of Adak, Alaska",
+      "body": "Mag: 3.9; Time Utc: 2026-12-21 07:37 UTC; Depth Km: 81.59",
+      "lat": 51.5569,
+      "lon": 179.4645,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nj",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.9 - 131 km SE of Perryville, Alaska",
       "subtitle": "131 km SE of Perryville, Alaska",
       "body": "Mag: 3.9; Time Utc: 2026-12-21 00:45 UTC; Depth Km: 5",
@@ -1431,15 +1440,6 @@
       "lat": 51.443,
       "lon": -174.948,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmdmd",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.7 - 279 km WSW of Adak, Alaska",
-      "subtitle": "279 km WSW of Adak, Alaska",
-      "body": "Mag: 3.7; Time Utc: 2026-12-21 07:37 UTC; Depth Km: 34.3",
-      "lat": 51.27,
-      "lon": 179.453,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zelafh",
       "color": "#eab308"
     },
     {
@@ -2433,15 +2433,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.9 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-15 07:10 UTC; Depth Km: 6.5",
-      "lat": 51.794,
-      "lon": 177.385,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ythyst",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.9 - 155 km W of Adak, Alaska",
       "subtitle": "155 km W of Adak, Alaska",
       "body": "Mag: 2.89; Time Utc: 2026-12-20 15:20 UTC; Depth Km: 6.45",
@@ -2646,6 +2637,15 @@
       "lat": 37.541332244873,
       "lon": -118.80583190918,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479341",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 67 km N of Petersville, Alaska",
+      "subtitle": "67 km N of Petersville, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-22 07:49 UTC; Depth Km: 123.4",
+      "lat": 63.091,
+      "lon": -150.531,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zghkyd",
       "color": "#22c55e"
     },
     {
@@ -3051,15 +3051,6 @@
       "lat": 61.033,
       "lon": -152.334,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yurvxx",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.6 - 70 km SSW of Adak, Alaska",
-      "subtitle": "70 km SSW of Adak, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-15 07:58 UTC; Depth Km: 34.4",
-      "lat": 51.284,
-      "lon": -177.014,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytjoif",
       "color": "#22c55e"
     },
     {
