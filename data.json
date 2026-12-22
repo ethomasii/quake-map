@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T08:00:56.692922+00:00",
+  "generated_at": "2026-12-22T09:00:55.941304+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -504,15 +504,6 @@
       "lat": 28.5992,
       "lon": 142.6265,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.8 - 48 km E of Ossora, Russia",
-      "subtitle": "48 km E of Ossora, Russia",
-      "body": "Mag: 4.8; Time Utc: 2026-12-15 08:08 UTC; Depth Km: 27.73",
-      "lat": 59.2538,
-      "lon": 163.9162,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
       "color": "#f97316"
     },
     {
@@ -1578,15 +1569,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.5 - 282 km WSW of Adak, Alaska",
-      "subtitle": "282 km WSW of Adak, Alaska",
-      "body": "Mag: 3.5; Time Utc: 2026-12-15 08:17 UTC; Depth Km: 1.6",
-      "lat": 50.948,
-      "lon": 179.579,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytkfml",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.4 - 6 km ENE of Simi Valley, CA",
       "subtitle": "6 km ENE of Simi Valley, CA",
       "body": "Mag: 3.44; Time Utc: 2026-12-19 10:34 UTC; Depth Km: 9.45",
@@ -2088,15 +2070,6 @@
       "lat": 50.948,
       "lon": -176.394,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yweopl",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - 11 km NNW of Guffey, Colorado",
-      "subtitle": "11 km NNW of Guffey, Colorado",
-      "body": "Mag: 3.1; Time Utc: 2026-12-15 08:58 UTC; Depth Km: 5",
-      "lat": 38.8506,
-      "lon": -105.5613,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ai",
       "color": "#eab308"
     },
     {
@@ -2790,24 +2763,6 @@
       "lat": 51.464,
       "lon": 179.978,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytumvk",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 43 km ENE of Pedro Bay, Alaska",
-      "subtitle": "43 km ENE of Pedro Bay, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-15 08:52 UTC; Depth Km: 149.1",
-      "lat": 59.905,
-      "lon": -153.359,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 75 km SE of Unalaska, Alaska",
-      "subtitle": "75 km SE of Unalaska, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-15 08:40 UTC; Depth Km: 25.6",
-      "lat": 53.353,
-      "lon": -165.798,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytkzqe",
       "color": "#22c55e"
     },
     {
