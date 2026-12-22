@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T12:01:00.706032+00:00",
+  "generated_at": "2026-12-22T13:01:10.431922+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -705,6 +705,15 @@
       "color": "#f97316"
     },
     {
+      "title": "M 4.5 - 203 km ESE of Ust\u2019-Kamchatsk Staryy, Russia",
+      "subtitle": "203 km ESE of Ust\u2019-Kamchatsk Staryy, Russia",
+      "body": "Mag: 4.5; Time Utc: 2026-12-22 11:33 UTC; Depth Km: 10",
+      "lat": 55.5117,
+      "lon": 165.4691,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
+      "color": "#f97316"
+    },
+    {
       "title": "M 4.5 - 53 km WSW of Carahue, Chile",
       "subtitle": "53 km WSW of Carahue, Chile",
       "body": "Mag: 4.5; Time Utc: 2026-12-22 02:20 UTC; Depth Km: 32.09",
@@ -1299,15 +1308,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.1 - 156 km S of False Pass, Alaska",
-      "subtitle": "156 km S of False Pass, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-15 12:18 UTC; Depth Km: 24.13",
-      "lat": 53.454,
-      "lon": -163.1921,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bj",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.0 - 293 km ESE of Attu Station, Alaska",
       "subtitle": "293 km ESE of Attu Station, Alaska",
       "body": "Mag: 4; Time Utc: 2026-12-20 07:14 UTC; Depth Km: 5",
@@ -1341,6 +1341,15 @@
       "lat": 19.551,
       "lon": -156.016,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085267",
+      "color": "#eab308"
+    },
+    {
+      "title": "M 3.9 - 83 km NNW of Arthurs Point, New Zealand",
+      "subtitle": "83 km NNW of Arthurs Point, New Zealand",
+      "body": "Mag: 3.9; Time Utc: 2026-12-22 09:13 UTC; Depth Km: 10",
+      "lat": -44.2958,
+      "lon": 168.2416,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v5",
       "color": "#eab308"
     },
     {
@@ -1416,6 +1425,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.7 - 43 km S of Ivanof Bay, Alaska",
+      "subtitle": "43 km S of Ivanof Bay, Alaska",
+      "body": "Mag: 3.7; Time Utc: 2026-12-22 10:18 UTC; Depth Km: 55.3",
+      "lat": 55.512,
+      "lon": -159.387,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgmjqz",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.7 - 98 km SSW of Atka, Alaska",
       "subtitle": "98 km SSW of Atka, Alaska",
       "body": "Mag: 3.7; Time Utc: 2026-12-21 21:11 UTC; Depth Km: 12.9",
@@ -1458,15 +1476,6 @@
       "lat": 18.0128,
       "lon": -66.7703,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026353000",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.6 - 43 km S of Ivanof Bay, Alaska",
-      "subtitle": "43 km S of Ivanof Bay, Alaska",
-      "body": "Mag: 3.6; Time Utc: 2026-12-22 10:18 UTC; Depth Km: 55.3",
-      "lat": 55.514,
-      "lon": -159.391,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgmjqz",
       "color": "#eab308"
     },
     {
@@ -2226,15 +2235,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 23 km ENE of Golfo de Santa Clara, Mexico",
-      "subtitle": "23 km ENE of Golfo de Santa Clara, Mexico",
-      "body": "Mag: 3; Time Utc: 2026-12-15 12:18 UTC; Depth Km: 10",
-      "lat": 31.7744,
-      "lon": -114.2734,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bi",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 82 km SSW of M\u0101kena, Hawaii",
       "subtitle": "82 km SSW of M\u0101kena, Hawaii",
       "body": "Mag: 2.98; Time Utc: 2026-12-20 20:26 UTC; Depth Km: 35.53",
@@ -2538,15 +2538,6 @@
       "lat": 56.4459,
       "lon": -149.1737,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fr",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.8 - 19 km SE of Atka, Alaska",
-      "subtitle": "19 km SE of Atka, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-15 12:19 UTC; Depth Km: 23.7",
-      "lat": 52.053,
-      "lon": -174.024,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytshce",
       "color": "#22c55e"
     },
     {
