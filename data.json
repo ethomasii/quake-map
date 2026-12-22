@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T02:01:00.486115+00:00",
+  "generated_at": "2026-12-22T03:01:00.171742+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -516,15 +516,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.8 - 68 km E of Ossora, Russia",
-      "subtitle": "68 km E of Ossora, Russia",
-      "body": "Mag: 4.8; Time Utc: 2026-12-15 02:54 UTC; Depth Km: 10",
-      "lat": 59.3096,
-      "lon": 164.2648,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.7 - 60 km E of Madang, Papua New Guinea",
       "subtitle": "60 km E of Madang, Papua New Guinea",
       "body": "Mag: 4.7; Time Utc: 2026-12-20 10:40 UTC; Depth Km: 143.92",
@@ -603,24 +594,6 @@
       "lat": 1.2987,
       "lon": 126.378,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - 14 km W of Sarangani, Philippines",
-      "subtitle": "14 km W of Sarangani, Philippines",
-      "body": "Mag: 4.7; Time Utc: 2026-12-15 02:25 UTC; Depth Km: 77.8",
-      "lat": 5.4061,
-      "lon": 125.3333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - 161 km ESE of Taira, Japan",
-      "subtitle": "161 km ESE of Taira, Japan",
-      "body": "Mag: 4.7; Time Utc: 2026-12-15 02:19 UTC; Depth Km: 10",
-      "lat": 26.1751,
-      "lon": 129.6835,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
       "color": "#f97316"
     },
     {
@@ -1992,15 +1965,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 274 km ESE of Attu Station, Alaska",
-      "subtitle": "274 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-15 02:57 UTC; Depth Km: 1.4",
-      "lat": 51.593,
-      "lon": 176.639,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysznmk",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 34 km SE of Mina, Nevada",
       "subtitle": "34 km SE of Mina, Nevada",
       "body": "Mag: 3.19; Time Utc: 2026-12-18 20:57 UTC; Depth Km: 8.05",
@@ -2181,15 +2145,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.1 - 286 km ESE of Attu Station, Alaska",
-      "subtitle": "286 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-15 02:24 UTC; Depth Km: 9.3",
-      "lat": 51.754,
-      "lon": 176.992,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysylbm",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.1 - 71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "subtitle": "71 km N of Tierras Nuevas Poniente, Puerto Rico",
       "body": "Mag: 3.09; Time Utc: 2026-12-16 21:33 UTC; Depth Km: 19.99",
@@ -2358,15 +2313,6 @@
       "lat": 31.7744,
       "lon": -114.2734,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bi",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.0 - 154 km NNW of Lorino, Russia",
-      "subtitle": "154 km NNW of Lorino, Russia",
-      "body": "Mag: 3; Time Utc: 2026-12-15 02:19 UTC; Depth Km: 10",
-      "lat": 66.698,
-      "lon": -173.428,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysygnz",
       "color": "#eab308"
     },
     {
@@ -3171,15 +3117,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.6 - 77 km ENE of Chalkyitsik, Alaska",
-      "subtitle": "77 km ENE of Chalkyitsik, Alaska",
-      "body": "Mag: 2.6; Time Utc: 2026-12-15 02:29 UTC; Depth Km: 1.6",
-      "lat": 66.826,
-      "lon": -142.008,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysypbl",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.6 - 156 km W of Adak, Alaska",
       "subtitle": "156 km W of Adak, Alaska",
       "body": "Mag: 2.57; Time Utc: 2026-12-19 19:47 UTC; Depth Km: 5.14",
@@ -3267,6 +3204,15 @@
       "lat": 17.9585,
       "lon": -66.9286666666667,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541653",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 57 km S of Whites City, New Mexico",
+      "subtitle": "57 km S of Whites City, New Mexico",
+      "body": "Mag: 2.5; Time Utc: 2026-12-22 01:41 UTC; Depth Km: 10.54",
+      "lat": 31.6534,
+      "lon": -104.3774,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ti",
       "color": "#22c55e"
     },
     {
@@ -3519,6 +3465,15 @@
       "lat": 65.22,
       "lon": -149.461,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytasvi",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.5 - 14 km E of Naalehu, Hawaii",
+      "subtitle": "14 km E of Naalehu, Hawaii",
+      "body": "Mag: 2.49; Time Utc: 2026-12-22 02:04 UTC; Depth Km: 34.43",
+      "lat": 19.0750007629395,
+      "lon": -155.443161010742,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087882",
       "color": "#22c55e"
     },
     {
