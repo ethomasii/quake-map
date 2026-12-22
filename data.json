@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T00:00:56.312841+00:00",
+  "generated_at": "2026-12-22T01:00:59.332893+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -1884,15 +1884,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.3 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.3; Time Utc: 2026-12-15 00:59 UTC; Depth Km: 6.44",
-      "lat": 51.4273,
-      "lon": 176.9294,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ur",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 73 km N of San Juan, Puerto Rico",
       "subtitle": "73 km N of San Juan, Puerto Rico",
       "body": "Mag: 3.23; Time Utc: 2026-12-18 20:56 UTC; Depth Km: 26.53",
@@ -2028,6 +2019,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.2 - 34 km SE of Mina, Nevada",
+      "subtitle": "34 km SE of Mina, Nevada",
+      "body": "Mag: 3.19; Time Utc: 2026-12-18 20:57 UTC; Depth Km: 8.05",
+      "lat": 38.175,
+      "lon": -117.8191,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928393",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.2 - 90 km SE of Boca de Yuma, Dominican Republic",
       "subtitle": "90 km SE of Boca de Yuma, Dominican Republic",
       "body": "Mag: 3.19; Time Utc: 2026-12-18 10:04 UTC; Depth Km: 42.87",
@@ -2043,15 +2043,6 @@
       "lat": 18.8993333333333,
       "lon": -65.909,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541618",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.2 - 35 km SE of Mina, Nevada",
-      "subtitle": "35 km SE of Mina, Nevada",
-      "body": "Mag: 3.16; Time Utc: 2026-12-18 20:57 UTC; Depth Km: 9.22",
-      "lat": 38.1779,
-      "lon": -117.8117,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928393",
       "color": "#eab308"
     },
     {
@@ -2406,15 +2397,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 297 km ESE of Attu Station, Alaska",
-      "subtitle": "297 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-15 00:20 UTC; Depth Km: 4.2",
-      "lat": 51.779,
-      "lon": 177.185,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysuhyg",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 12 km WNW of Kalaoa, Hawaii",
       "subtitle": "12 km WNW of Kalaoa, Hawaii",
       "body": "Mag: 2.96; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 11.15",
@@ -2574,15 +2556,6 @@
       "lat": 51.794,
       "lon": 177.385,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ythyst",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 286 km ESE of Attu Station, Alaska",
-      "subtitle": "286 km ESE of Attu Station, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-15 00:40 UTC; Depth Km: 9.91",
-      "lat": 52.052,
-      "lon": 177.1947,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76e",
       "color": "#22c55e"
     },
     {
@@ -2757,15 +2730,6 @@
       "color": "#22c55e"
     },
     {
-      "title": "M 2.8 - 286 km ESE of Attu Station, Alaska",
-      "subtitle": "286 km ESE of Attu Station, Alaska",
-      "body": "Mag: 2.8; Time Utc: 2026-12-15 00:27 UTC; Depth Km: 9.82",
-      "lat": 51.8925,
-      "lon": 177.0942,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76b",
-      "color": "#22c55e"
-    },
-    {
       "title": "M 2.8 - 48 km S of Santa Isabel, Puerto Rico",
       "subtitle": "48 km S of Santa Isabel, Puerto Rico",
       "body": "Mag: 2.79; Time Utc: 2026-12-17 21:50 UTC; Depth Km: 29.23",
@@ -2799,6 +2763,15 @@
       "lat": 37.541332244873,
       "lon": -118.80583190918,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479341",
+      "color": "#22c55e"
+    },
+    {
+      "title": "M 2.7 - 60 km S of Perryville, Alaska",
+      "subtitle": "60 km S of Perryville, Alaska",
+      "body": "Mag: 2.7; Time Utc: 2026-12-22 00:20 UTC; Depth Km: 3.7",
+      "lat": 55.372,
+      "lon": -159.26,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfsliz",
       "color": "#22c55e"
     },
     {
@@ -3573,15 +3546,6 @@
       "lat": 65.22,
       "lon": -149.461,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytasvi",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.5 - 18 km SSE of Anchorage, Alaska",
-      "subtitle": "18 km SSE of Anchorage, Alaska",
-      "body": "Mag: 2.5; Time Utc: 2026-12-15 00:25 UTC; Depth Km: 38.1",
-      "lat": 61.07,
-      "lon": -149.765,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysuleb",
       "color": "#22c55e"
     },
     {
