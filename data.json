@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T05:01:00.548622+00:00",
+  "generated_at": "2026-12-22T06:00:55.681971+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -594,15 +594,6 @@
       "lat": 5.446,
       "lon": 125.4266,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - 125 km WNW of Ternate, Indonesia",
-      "subtitle": "125 km WNW of Ternate, Indonesia",
-      "body": "Mag: 4.7; Time Utc: 2026-12-15 05:15 UTC; Depth Km: 39.52",
-      "lat": 1.2987,
-      "lon": 126.378,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
       "color": "#f97316"
     },
     {
@@ -1323,15 +1314,6 @@
       "lat": 53.454,
       "lon": -163.1921,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bj",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.1 - 141 km SW of Adak, Alaska",
-      "subtitle": "141 km SW of Adak, Alaska",
-      "body": "Mag: 4.1; Time Utc: 2026-12-15 05:46 UTC; Depth Km: 7.2",
-      "lat": 50.999,
-      "lon": -178.105,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytfenu",
       "color": "#f97316"
     },
     {
@@ -2844,15 +2826,6 @@
       "lat": 53.353,
       "lon": -165.798,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytkzqe",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 233 km W of Adak, Alaska",
-      "subtitle": "233 km W of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-15 05:16 UTC; Depth Km: 11.9",
-      "lat": 51.528,
-      "lon": -179.968,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yteedt",
       "color": "#22c55e"
     },
     {
