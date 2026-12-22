@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T13:01:10.431922+00:00",
+  "generated_at": "2026-12-22T14:01:16.435126+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -426,15 +426,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.9 - 3 km WNW of Nuing, Philippines",
-      "subtitle": "3 km WNW of Nuing, Philippines",
-      "body": "Mag: 4.9; Time Utc: 2026-12-15 13:11 UTC; Depth Km: 53.6",
-      "lat": 5.6486,
-      "lon": 125.4073,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.8 - 150 km NW of Puerto Villamil, Ecuador",
       "subtitle": "150 km NW of Puerto Villamil, Ecuador",
       "body": "Mag: 4.8; Time Utc: 2026-12-21 00:06 UTC; Depth Km: 10",
@@ -585,15 +576,6 @@
       "lat": 39.6885,
       "lon": 74.1655,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
-      "color": "#f97316"
-    },
-    {
-      "title": "M 4.7 - 6 km NW of Sarangani, Philippines",
-      "subtitle": "6 km NW of Sarangani, Philippines",
-      "body": "Mag: 4.7; Time Utc: 2026-12-15 13:01 UTC; Depth Km: 10.77",
-      "lat": 5.446,
-      "lon": 125.4266,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
       "color": "#f97316"
     },
     {
@@ -927,6 +909,15 @@
       "lat": 35.2901,
       "lon": 23.2459,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.4 - 130 km NNE of Ruteng, Indonesia",
+      "subtitle": "130 km NNE of Ruteng, Indonesia",
+      "body": "Mag: 4.4; Time Utc: 2026-12-22 12:48 UTC; Depth Km: 10",
+      "lat": -7.5189,
+      "lon": 120.9106,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vv",
       "color": "#f97316"
     },
     {
@@ -1677,6 +1668,15 @@
       "color": "#eab308"
     },
     {
+      "title": "M 3.4 - 28 km WNW of Ferndale, CA",
+      "subtitle": "28 km WNW of Ferndale, CA",
+      "body": "Mag: 3.35; Time Utc: 2026-12-22 12:58 UTC; Depth Km: 22.53",
+      "lat": 40.6935005187988,
+      "lon": -124.558334350586,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482006",
+      "color": "#eab308"
+    },
+    {
       "title": "M 3.3 - 92 km NNE of Su\u00e1rez, Puerto Rico",
       "subtitle": "92 km NNE of Su\u00e1rez, Puerto Rico",
       "body": "Mag: 3.32; Time Utc: 2026-12-20 10:18 UTC; Depth Km: 70.74",
@@ -2226,30 +2226,12 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.0 - 296 km ESE of Attu Station, Alaska",
-      "subtitle": "296 km ESE of Attu Station, Alaska",
-      "body": "Mag: 3; Time Utc: 2026-12-15 13:55 UTC; Depth Km: 6.6",
-      "lat": 51.912,
-      "lon": 177.272,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytvlxb",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.0 - 82 km SSW of M\u0101kena, Hawaii",
       "subtitle": "82 km SSW of M\u0101kena, Hawaii",
       "body": "Mag: 2.98; Time Utc: 2026-12-20 20:26 UTC; Depth Km: 35.53",
       "lat": 20.0096666666667,
       "lon": -156.8475,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087227",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 3.0 - 12 km WNW of Kalaoa, Hawaii",
-      "subtitle": "12 km WNW of Kalaoa, Hawaii",
-      "body": "Mag: 2.96; Time Utc: 2026-12-15 13:40 UTC; Depth Km: 11.15",
-      "lat": 19.7793333333333,
-      "lon": -156.090833333333,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085072",
       "color": "#22c55e"
     },
     {
@@ -2376,15 +2358,6 @@
       "lat": 55.572,
       "lon": -157.011,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yultcr",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.9 - 291 km WSW of Adak, Alaska",
-      "subtitle": "291 km WSW of Adak, Alaska",
-      "body": "Mag: 2.9; Time Utc: 2026-12-15 13:00 UTC; Depth Km: 19.4",
-      "lat": 51.079,
-      "lon": 179.369,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yttqjd",
       "color": "#22c55e"
     },
     {
@@ -2718,15 +2691,6 @@
       "lat": 57.401,
       "lon": -155.726,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yumszw",
-      "color": "#22c55e"
-    },
-    {
-      "title": "M 2.7 - 238 km WSW of Adak, Alaska",
-      "subtitle": "238 km WSW of Adak, Alaska",
-      "body": "Mag: 2.7; Time Utc: 2026-12-15 13:26 UTC; Depth Km: 10.8",
-      "lat": 51.464,
-      "lon": 179.978,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytumvk",
       "color": "#22c55e"
     },
     {
