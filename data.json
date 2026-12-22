@@ -1,6 +1,6 @@
 {
   "site_type": "map",
-  "generated_at": "2026-12-22T06:00:55.681971+00:00",
+  "generated_at": "2026-12-22T07:00:57.713410+00:00",
   "points": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -147,15 +147,6 @@
       "color": "#dc2626"
     },
     {
-      "title": "M 5.3 - 52 km ENE of Ossora, Russia",
-      "subtitle": "52 km ENE of Ossora, Russia",
-      "body": "Mag: 5.3; Time Utc: 2026-12-15 06:21 UTC; Depth Km: 10",
-      "lat": 59.3804,
-      "lon": 163.9549,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
-      "color": "#dc2626"
-    },
-    {
       "title": "M 5.2 - 185 km NE of Neiafu, Tonga",
       "subtitle": "185 km NE of Neiafu, Tonga",
       "body": "Mag: 5.2; Time Utc: 2026-12-20 13:09 UTC; Depth Km: 10",
@@ -280,6 +271,15 @@
       "lon": -29.559,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
       "color": "#dc2626"
+    },
+    {
+      "title": "M 4.9 - 41 km WSW of Carahue, Chile",
+      "subtitle": "41 km WSW of Carahue, Chile",
+      "body": "Mag: 4.9; Time Utc: 2026-12-22 05:42 UTC; Depth Km: 34.87",
+      "lat": -38.9123,
+      "lon": -73.5616,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
+      "color": "#f97316"
     },
     {
       "title": "M 4.9 - 176 km SE of Vilyuchinsk, Russia",
@@ -705,15 +705,6 @@
       "color": "#f97316"
     },
     {
-      "title": "M 4.6 - 97 km WSW of Abra Pampa, Argentina",
-      "subtitle": "97 km WSW of Abra Pampa, Argentina",
-      "body": "Mag: 4.6; Time Utc: 2026-12-15 06:43 UTC; Depth Km: 235.28",
-      "lat": -22.9821,
-      "lon": -66.6082,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
-      "color": "#f97316"
-    },
-    {
       "title": "M 4.5 - 53 km WSW of Carahue, Chile",
       "subtitle": "53 km WSW of Carahue, Chile",
       "body": "Mag: 4.5; Time Utc: 2026-12-22 02:20 UTC; Depth Km: 32.09",
@@ -1053,6 +1044,15 @@
       "lat": -7.7127,
       "lon": 128.9909,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gp",
+      "color": "#f97316"
+    },
+    {
+      "title": "M 4.3 - 82 km SSE of Adak, Alaska",
+      "subtitle": "82 km SSE of Adak, Alaska",
+      "body": "Mag: 4.3; Time Utc: 2026-12-22 06:14 UTC; Depth Km: 36.09",
+      "lat": 51.153,
+      "lon": -176.3839,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7un",
       "color": "#f97316"
     },
     {
@@ -1929,15 +1929,6 @@
       "color": "#eab308"
     },
     {
-      "title": "M 3.2 - 191 km SSE of Unalaska, Alaska",
-      "subtitle": "191 km SSE of Unalaska, Alaska",
-      "body": "Mag: 3.2; Time Utc: 2026-12-15 06:12 UTC; Depth Km: 17.8",
-      "lat": 52.275,
-      "lon": -165.485,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytgbbb",
-      "color": "#eab308"
-    },
-    {
       "title": "M 3.2 - 34 km SE of Mina, Nevada",
       "subtitle": "34 km SE of Mina, Nevada",
       "body": "Mag: 3.19; Time Utc: 2026-12-18 20:57 UTC; Depth Km: 8.05",
@@ -2106,15 +2097,6 @@
       "lat": 38.8506,
       "lon": -105.5613,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ai",
-      "color": "#eab308"
-    },
-    {
-      "title": "M 3.1 - Rat Islands, Aleutian Islands, Alaska",
-      "subtitle": "Rat Islands, Aleutian Islands, Alaska",
-      "body": "Mag: 3.1; Time Utc: 2026-12-15 06:59 UTC; Depth Km: 2.8",
-      "lat": 51.592,
-      "lon": 177.133,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ythpja",
       "color": "#eab308"
     },
     {
